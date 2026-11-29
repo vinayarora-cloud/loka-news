@@ -1,7 +1,18 @@
 {
-  "last_updated": "November 29, 2026 12:55 UTC",
-  "total_count": 203,
+  "last_updated": "November 29, 2026 22:27 UTC",
+  "total_count": 197,
   "articles": [
+    {
+      "title": "The Week That Will Show Washington’s AI Party Is Over",
+      "link": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-11-29T22:16:00+00:00",
+      "display_date": "Nov 29, 2026",
+      "summary": "Jensen Huang is set to return to the nation’s capital under the harsh scrutiny of congressional oversight and tighter regulation.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
     {
       "title": "ESG Today: Week in Review",
       "link": "https://www.esgtoday.com/esg-today-week-in-review-285/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-285",
@@ -11,6 +22,17 @@
       "summary": "This week in ESG news: COP31 ends without a final agreement over failure to address […]",
       "topics": [
         "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Legal regulator ‘looking at’ conduct of solicitors linked to Walliams and Brand - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPaW1ONFliaVZuRkJuX2c2Q3hmZXlJRmQzcGNobVgtY20tZDZfeWY1TkdzX2kteFNvTDl3Wk5tc19oS0N5U0tKSGhQS1E5YVpNdnR1TVAybWswVV9SdVl0QU1LTURPbXdaRVVvLWlxTnlzckkyamRZN3ZfWjhXc1NXa05SbWg?oc=5",
+      "source": "Financial Times",
+      "date": "2026-11-29T05:02:38+00:00",
+      "display_date": "Nov 29, 2026",
+      "summary": "Legal regulator ‘looking at’ conduct of solicitors linked to Walliams and Brand Financial Times",
+      "topics": [
+        "Regulatory Change"
       ]
     },
     {
@@ -158,17 +180,6 @@
       ]
     },
     {
-      "title": "Flight Centre hack victims safe to travel on DFAT advice - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQb0JlcFlscU91RENYVnNUNWl6S0NZRWJzNW5LZW5TenNKU3VkYm9DdkxnRm42S0c0cGMyTnRxY1dXVFhHOWxZUHR1RkVMME95YnNLaDZlRXNUSmttMmVwTDlvem13cFlaV0d5Nzk3SW56aWJKSDFsWlZXTmkzbnV2T1ZGaXNnejZIQ1YxYlpZQ2pUT3BsZTdGWDVpQlNkVW8yVWxhTVhnejJpbmtPQ0dzd2FyYUZ5N21XWjNFdS1lY2xXSHIxX3lPSFNtcFJCNWJmbDJoajcyUERSc2NCT0tDREwxVmdrNTJkWVBlTXVPRmdZcm9yeV9NclZUdjVxNXJ5bUEyVmFUengzSm9mZ3N0bjd3?oc=5",
-      "source": "The Australian",
-      "date": "2026-11-27T07:06:00+00:00",
-      "display_date": "Nov 27, 2026",
-      "summary": "Flight Centre hack victims safe to travel on DFAT advice The Australian",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "ACCC finds no evidence of misleading food label claims aired on Four Corners",
       "link": "https://www.abc.net.au/news/2026-11-27/accc-concludes-food-fraud-inquiries-after-four-corners-episode/107435478",
       "source": "ABC News Business (AU)",
@@ -202,12 +213,12 @@
       ]
     },
     {
-      "title": "The $500 Billion Sand Mining Industry Has a Regulation Problem - Bloomberg.com",
+      "title": "The $500 Billion Sand Mining Industry Has a Regulation Problem - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wZmZ0b3N2bk1xT1p1dUVpWXgySTh5RklZMDZVS05yYy02Nl9Bd1JhY0U5NExyRUl1bWh2Y0lQT2dyMW53bHJUYWFZcG1kMHdpMEt6NzBrUEZJNXZkaUtoeUV3?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-11-27T05:21:00+00:00",
       "display_date": "Nov 27, 2026",
-      "summary": "The $500 Billion Sand Mining Industry Has a Regulation Problem Bloomberg.com",
+      "summary": "The $500 Billion Sand Mining Industry Has a Regulation Problem Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -336,23 +347,12 @@
       ]
     },
     {
-      "title": "Dutch groups ask court to halt Meta smart glasses sales over privacy concerns - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTW1YMnQzOGZCbUZNd2loMlNOS203R0ZwcGg3STdSRTlXcnFraDRvNzFwcG5URDlGMDI4Skt3WDRybmVQUi1mUlBMSGwxakl4eEFkU1NtdEdWb3pHc0w5Z2l6cHA0dUloalM1ZkhJYTRTTzlIdVdSUG41ZkpxRElOMG5UUHdobklDckZCZUt3VkxqV1pOYW13b1c5MTBsaXhKcG1sUmhrNnFjdy00VG9OWWhGUDVjRGxINUZaUWdwck9uY2tNeGc?oc=5",
-      "source": "Reuters",
-      "date": "2026-11-26T11:51:47+00:00",
+      "title": "StanChart’s Crypto Custody Unit Suffers Data Breach - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPelp2M0xxeVgzWWkweXg0OWRHcllEdGluMFZmYjRpVnlvNERpVWNPNGJpc1liMEhOZFBKTldNOGI3b3A5aUdnWHktSTV3cTZiWThKZGJ0c1Z5Sk56amFQZmhEUEc3U041ODI2V2NCT3VmY2ppdFVjUWx2d0RRZHdtOUpIcEpTUzNfZWRLTmdwNUVINDFaUktROW9pRW9DbnVjS3dmUQ?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-11-26T12:24:38+00:00",
       "display_date": "Nov 26, 2026",
-      "summary": "Dutch groups ask court to halt Meta smart glasses sales over privacy concerns Reuters",
-      "topics": [
-        "Data Privacy"
-      ]
-    },
-    {
-      "title": "Flight Centre investigating mass cyber breach",
-      "link": "https://www.abc.net.au/news/2026-11-26/flight-centre-investigating-cyber-breach-passports-details/107432534",
-      "source": "ABC News Business (AU)",
-      "date": "2026-11-26T10:41:34+00:00",
-      "display_date": "Nov 26, 2026",
-      "summary": "The travel agency has apologised as it investigates a cyber breach believed to have exposed a significant number of customer records, including passport details.",
+      "summary": "StanChart’s Crypto Custody Unit Suffers Data Breach Bloomberg.com",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -432,17 +432,6 @@
       "summary": "ASIC probes KPMG pitch for $95m-a-year Macquarie audit AFR",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Flight Centre hit by cyber incident affecting ‘significant number’ of customers",
-      "link": "https://www.smh.com.au/business/companies/flight-centre-hit-by-cyber-incident-affecting-significant-number-of-customers-20261126-p61hmn.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-11-26T05:31:18+00:00",
-      "display_date": "Nov 26, 2026",
-      "summary": "The incident appears to affect the accommodation system used by Flight Centre and travel brands Travel Associates, Cruiseabout, and some independent agents.",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -644,17 +633,6 @@
       ]
     },
     {
-      "title": "HP Offers ‘Prudent’ Guidance Amid Rising Memory Costs",
-      "link": "https://www.wsj.com/business/earnings/hp-offers-prudent-guidance-amid-rising-memory-costs-37c67b9d?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-11-24T21:23:00+00:00",
-      "display_date": "Nov 24, 2026",
-      "summary": "The company posted a profit of $769 million in the fiscal fourth quarter and said it is taking a conservative approach to guidance amid high memory and storage costs.",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "OCC Announces Enforcement Actions for November 2026",
       "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-104.html",
       "source": "Office of the Comptroller of the Currency",
@@ -705,17 +683,6 @@
       "date": "2026-11-24T17:12:09+00:00",
       "display_date": "Nov 24, 2026",
       "summary": "New York City-based social responsibility-focused Amalgamated Bank announced the appointment of Sean Wright as its […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "Alberta gas flaring is rising again as Canada eases climate measures - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUGxNNjVRNTVIdVFTbTBFNHE4eDV0LVJCSjFYMi14YmtxVkxyeElKWXpDZ3NabEM2eG83TmlJV003Y2ZKUnVmcENNUnlQR2o0Vl83T2hrVkNfTzg3UTJwQnh3eVhuTDR6UVJUak9VcWxJVEdLR1pLbDVFaE1GOEpSMUFNbVlGSjFqTGRON2pyeGNPSEpYWTNlVUVCYTZrUEVKVngzZFpnTDVDXzdpQ05MbFdyNlU2TzM2?oc=5",
-      "source": "Reuters",
-      "date": "2026-11-24T16:42:06+00:00",
-      "display_date": "Nov 24, 2026",
-      "summary": "Alberta gas flaring is rising again as Canada eases climate measures Reuters",
       "topics": [
         "ESG & Sustainability"
       ]
@@ -920,17 +887,6 @@
       ]
     },
     {
-      "title": "EU Targets Ex-Russian Fighters in New Sanctions Package - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOb3BOOW80OGE5cU5jdk93ZkdEV1J0eVR5ZXVzRElKUGhjQzl3RGhOcXNfbllSS01raEhQc2FWM3ZFUUNLekFNQk41VkpDaW1LcUZ4dHJrQ3psaHpmUjlZSW55cVJsbUJWT09xcXY4MnR1NzljQU9MLUZ6LWZ5d29sZ2hfTUEwbHB5VHU4MlhPbFlzZkgybjhVcE8tandVLUoyNkZ1R0tlVmxDQQ?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-11-23T15:20:07+00:00",
-      "display_date": "Nov 23, 2026",
-      "summary": "EU Targets Ex-Russian Fighters in New Sanctions Package Bloomberg.com",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "Kandoo Car Credit Ltd enters administration",
       "link": "https://www.fca.org.uk/news/news-stories/kandoo-car-credit-ltd-enters-administration",
       "source": "FCA UK Regulatory News",
@@ -1004,28 +960,6 @@
       "date": "2026-11-23T05:07:26+00:00",
       "display_date": "Nov 23, 2026",
       "summary": "Today I want to return to a subject we raised last week: the prospect of whistleblowers directing their personal AI agents to research, draft, and submit misconduct reports to your internal hotline. Compliance professionals gave me some great feedback about how this could or coul...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "ACCC examining ‘cartel’ complaint in the building materials sector - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMijwJBVV95cUxQYTVLR3ByaU41V0U4TVlIVUtHY1FUM0Y4ejdDTk5BbTk3Zm9McVAxZVlMd2JTRXJhNzEtSTRDeXMtbnVDVVMwODFMdXp2b2czVGoybmRfMF9pUGRZQTdGQk40eHQ1Y0dWbk5UMk8yRmVPem5MckhfSlNkbng5bnhwMGdYMmZlRWdCTW1aaU5NRnpCamEtLW44dngtVm1iRldya0VQdU9iVlQ1VlVHTkl2NDJqTEgzRXFHaUJNWnZ6ZFNQUGNfMG5PRFhUS1QtYmVEcS1wWEVHeTMyZHFCNkJNanlhVTJJQ0lZVlpyYjhhM3BRUlFycFcyZ0pGSUJvcEx5aDZlMXd6N05raklkcV9N?oc=5",
-      "source": "The Australian",
-      "date": "2026-11-22T22:40:00+00:00",
-      "display_date": "Nov 22, 2026",
-      "summary": "ACCC examining ‘cartel’ complaint in the building materials sector The Australian",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Scott Bessent refuses to rule out Jensen Huang’s return to Nvidia - AFR",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQVVI2ZjRCaE9jRW5jaGFKanJOMlZiVHZjSjUxbnFyR09BOHpSVTBWNDMtNFVWTDd2bDB6OUlWdVR1cWdMTmZoWXR1cGJFS1NSblp3LW1fYkZ0TlNzRGwtUkVWcno5MFl2aEk1SUY4Tm5ZRWVKcU1ma2ZvbnptMU55TEVFREpMdzlPZXRLWnNRd1dzQ0lJS2JsS21xLVpLMnRUdzBNNWtuN2hta1V1WFpoTWpfZm44VnloOWlfbkxB?oc=5",
-      "source": "AFR",
-      "date": "2026-11-22T19:49:00+00:00",
-      "display_date": "Nov 22, 2026",
-      "summary": "Scott Bessent refuses to rule out Jensen Huang’s return to Nvidia AFR",
       "topics": [
         "Regulatory Change"
       ]
