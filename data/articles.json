@@ -1,7 +1,18 @@
 {
-  "last_updated": "November 29, 2026 01:01 UTC",
-  "total_count": 204,
+  "last_updated": "November 29, 2026 12:55 UTC",
+  "total_count": 203,
   "articles": [
+    {
+      "title": "ESG Today: Week in Review",
+      "link": "https://www.esgtoday.com/esg-today-week-in-review-285/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-285",
+      "source": "ESG Today",
+      "date": "2026-11-29T08:57:27+00:00",
+      "display_date": "Nov 29, 2026",
+      "summary": "This week in ESG news: COP31 ends without a final agreement over failure to address […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
     {
       "title": "Iran rial hits record low near 3 million per dollar as inflation, sanctions bite - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOVlV3UUQ5MlRjNWZ3b0VrRGVEa05LYXA4NEtwUjMyMTZlZlVLdWZtZWpkdUViLWNvem9QZU5kN2JuNnhwWHhCNmVuRU1xcllPV2FqZGlhbVRwVHItZ1BsMkNZR25FMXFnVXFrR1hVS0hVLUw4c3lleFp1NlM4RU5lTHRoUldFVE4zbllNbmtadFhuOEJ0ZmwxR09ob3pmY0VOWWF0MTYzdTNFUDB0Ml9HSXhDUllEd0g2c0hr?oc=5",
@@ -114,10 +125,21 @@
       ]
     },
     {
+      "title": "India orders tougher surveillance of packaged water, scrutiny set to cover PepsiCo, Coca-Cola - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWGpnUFlKQjNQWFVLc2puYVVuczBUMGxBUzh6WGtQZzBKQjY4bkJmSnBIV2I4dEhzS1JaRjd2LUhVNVN3MFJPamRNd3NCWUJHWWIwQXIxWUN1NDZ5XzhpWUxjQk9tRTJKbWJJdnpobHFTREIzUFhJdF92bWM1LUM0ZkdLWmVHenVOVXVXRmRRZGZNcjVDdXhrZUlQQmRsNkpZdmVlQmYxSzlYVlNOR2VhRW15Q1FYcWF1UDYwaVRpYWlaZkIxZ0hkcS1laUFDUjRpOWt2TUdsWEJDVFpKZVpxa2theW00dUE?oc=5",
+      "source": "Reuters",
+      "date": "2026-11-27T08:00:00+00:00",
+      "display_date": "Nov 27, 2026",
+      "summary": "India orders tougher surveillance of packaged water, scrutiny set to cover PepsiCo, Coca-Cola Reuters",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
+    {
       "title": "UK's Entain unit agrees to pay $123 million for breaching Australian anti-money laundering laws - Reuters",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPem1zM3VKYmxGRnR1OE5lUkFLRER6aGZuRVBUZU45NG5QM1Bpbm9rdW5GU3l3elZ2QTM3ZkxRT2pjMjRXTXhVNW9jMjlQSXZhc3dnc0pUT0dYMEJtMDQyOTUzcWxFWkVqMWtDajhBb2tXcU53ZC1MSS1LVFVJMWpVTy1NaDlWRVBxWnkxUGVxSFFiWW9BMnR3b0MzcHVlZnBZWnZxZWFGeWJZUW80YTZEQklxeXRTQXo3b0hOdU5wZ0twRF9ERUE?oc=5",
       "source": "Reuters",
-      "date": "2026-11-27T07:41:00+00:00",
+      "date": "2026-11-27T07:45:52+00:00",
       "display_date": "Nov 27, 2026",
       "summary": "UK's Entain unit agrees to pay $123 million for breaching Australian anti-money laundering laws Reuters",
       "topics": [
@@ -131,6 +153,17 @@
       "date": "2026-11-27T07:32:00+00:00",
       "display_date": "Nov 27, 2026",
       "summary": "Entain to settle AUSTRAC money-laundering case for $185m AFR",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Flight Centre hack victims safe to travel on DFAT advice - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMikgJBVV95cUxQb0JlcFlscU91RENYVnNUNWl6S0NZRWJzNW5LZW5TenNKU3VkYm9DdkxnRm42S0c0cGMyTnRxY1dXVFhHOWxZUHR1RkVMME95YnNLaDZlRXNUSmttMmVwTDlvem13cFlaV0d5Nzk3SW56aWJKSDFsWlZXTmkzbnV2T1ZGaXNnejZIQ1YxYlpZQ2pUT3BsZTdGWDVpQlNkVW8yVWxhTVhnejJpbmtPQ0dzd2FyYUZ5N21XWjNFdS1lY2xXSHIxX3lPSFNtcFJCNWJmbDJoajcyUERSc2NCT0tDREwxVmdrNTJkWVBlTXVPRmdZcm9yeV9NclZUdjVxNXJ5bUEyVmFUengzSm9mZ3N0bjd3?oc=5",
+      "source": "The Australian",
+      "date": "2026-11-27T07:06:00+00:00",
+      "display_date": "Nov 27, 2026",
+      "summary": "Flight Centre hack victims safe to travel on DFAT advice The Australian",
       "topics": [
         "AML & Sanctions"
       ]
@@ -306,7 +339,7 @@
       "title": "Dutch groups ask court to halt Meta smart glasses sales over privacy concerns - Reuters",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTW1YMnQzOGZCbUZNd2loMlNOS203R0ZwcGg3STdSRTlXcnFraDRvNzFwcG5URDlGMDI4Skt3WDRybmVQUi1mUlBMSGwxakl4eEFkU1NtdEdWb3pHc0w5Z2l6cHA0dUloalM1ZkhJYTRTTzlIdVdSUG41ZkpxRElOMG5UUHdobklDckZCZUt3VkxqV1pOYW13b1c5MTBsaXhKcG1sUmhrNnFjdy00VG9OWWhGUDVjRGxINUZaUWdwck9uY2tNeGc?oc=5",
       "source": "Reuters",
-      "date": "2026-11-26T11:44:00+00:00",
+      "date": "2026-11-26T11:51:47+00:00",
       "display_date": "Nov 26, 2026",
       "summary": "Dutch groups ask court to halt Meta smart glasses sales over privacy concerns Reuters",
       "topics": [
@@ -344,6 +377,17 @@
       "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows. Reports of investment fraud to Report Fraud that mention suspected use of AI have risen by nearly 400% in a...",
       "topics": [
         "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Business turns on Labor’s 2035 climate goal as pressures grow for emissions cuts - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQzZhbC1qSHVBR3V3NXlDbjI5OWVXNHN6eE5VcmpzY1o3cDF6TUpZVFBOX09QWlBHSm93QkE3TGppak9nS0g2dFJCYjdCcjlySXRaMFVDM0U1V3E2NkxoZVgwdGFMRVRmM0JqZUJqMmtnVkhGWGhBazZ0SUIyUU9WU3prQTZ5aVJaY0JFYzltZ0o2aEhzV0g3S05ST1l2SVZSUzNSTjhVelBrMHo5QVRwTnF1THlBNngwWkZnYzBzVlFZQnc2eUswZVFFZ25TY2h3WkYxc1czYUgwcVZYNmo0SUR1eEVDQ19LRl94RG14MW50VWFQTEpXdW4xZHNFWmRpSEpZN3VB?oc=5",
+      "source": "The Australian",
+      "date": "2026-11-26T08:57:00+00:00",
+      "display_date": "Nov 26, 2026",
+      "summary": "Business turns on Labor’s 2035 climate goal as pressures grow for emissions cuts The Australian",
+      "topics": [
+        "ESG & Sustainability"
       ]
     },
     {
@@ -402,17 +446,6 @@
       ]
     },
     {
-      "title": "India orders tougher surveillance of packaged water, scrutiny set to cover PepsiCo, Coca-Cola - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOWGpnUFlKQjNQWFVLc2puYVVuczBUMGxBUzh6WGtQZzBKQjY4bkJmSnBIV2I4dEhzS1JaRjd2LUhVNVN3MFJPamRNd3NCWUJHWWIwQXIxWUN1NDZ5XzhpWUxjQk9tRTJKbWJJdnpobHFTREIzUFhJdF92bWM1LUM0ZkdLWmVHenVOVXVXRmRRZGZNcjVDdXhrZUlQQmRsNkpZdmVlQmYxSzlYVlNOR2VhRW15Q1FYcWF1UDYwaVRpYWlaZkIxZ0hkcS1laUFDUjRpOWt2TUdsWEJDVFpKZVpxa2theW00dUE?oc=5",
-      "source": "Reuters",
-      "date": "2026-11-26T05:28:00+00:00",
-      "display_date": "Nov 26, 2026",
-      "summary": "India orders tougher surveillance of packaged water, scrutiny set to cover PepsiCo, Coca-Cola Reuters",
-      "topics": [
-        "Data Privacy"
-      ]
-    },
-    {
       "title": "Indonesian Nickel Trader Named Suspect in Money Laundering Probe - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQb3NlWndzUmpvMS0xczdNR2lRajNmdHprQThsX3FYaGxWbUQ5YmxUMTZ6Wk1iZ0FSeU9sOHZfY3h5cVFFUzQ4ZHdXSFd2dVZ6ZlNpZXNWcWVxZjc2T19wUkJYNTFrcktIRjExRjhIb2NqWlBLa3ZrMXBGa19BNUhQN3VESDF2eHM0STl0S2dYQjFQYXNCdzJ5UGcxczRjbzhTOHJpWUwzeDNxbUFWc2hNcHlmVlBIQQ?oc=5",
       "source": "Bloomberg",
@@ -424,14 +457,14 @@
       ]
     },
     {
-      "title": "‘Playing smart’: Dodgy Supercars teams threatened with $800k fine - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRzlvM2NTQnp1VHBneVdXM1NCWDU2aU5mV1BDOTU1Z1FiTVZZZDFTYjhEd1c0LVlDeUYzUlhiamhnenEtam1XcWZ1bUFYWEx2MzdZNmUzbzNUYXhZUUN4U0k1R2duOFdCbk1PMjNGd21FR2tPaVV1OVlmSDdhMXZSWnZyb3pVZjhQQTZqTUVxSS03VE9tQzdvN0tzZHA2c1ZYV2g4aHBHRmFYWWMwbGh2NUQ0VmdqZGYwUlRRc1VjMlBMUnN2dTg0MUpZbUFydFBkdWVkZmQweV9QNXNya1dINnhlaXFvazR6dHdwT2lXcWlNMllDb0ItSw?oc=5",
-      "source": "The Australian",
-      "date": "2026-11-26T03:48:00+00:00",
-      "display_date": "Nov 26, 2026",
-      "summary": "‘Playing smart’: Dodgy Supercars teams threatened with $800k fine The Australian",
+      "title": "Nvidia at Risk of Rating Cut by S&P Over Governance Concerns - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODhZc1ZaTjRJWFV2emVDd3pSLXljRGVsRXRaSGVTalU5TzFGRVNKdkYweHI5WkdnRGlRZ1c2Z2RuaHZrX1h4dlZzTXFxbkVRdnR4VUp6eFI4YWxmQ21FZUdwMWhlUHI0Q21TSGpxc2trdjFKd1Y0UW9SRTUxdVhFRkt1RVh2R0JuZDFRZG9JTDJRYzlHN1lSVHoxQUJUVU04V1JFSG1rM1pUZjFvQW00em1VWXQ4UQ?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-11-25T22:46:11+00:00",
+      "display_date": "Nov 25, 2026",
+      "summary": "Nvidia at Risk of Rating Cut by S&P Over Governance Concerns Bloomberg",
       "topics": [
-        "Enforcement Actions"
+        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -553,17 +586,6 @@
       "summary": "McCormick’s proposed sale of the Colman’s brand could remedy competition concerns following a probe into its planned $65 billion tie-up with Unilever Foods.",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "North Korea expels head of Swiss diplomatic office over sanctions - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdGRqME9hQnBvemMzdFZZMzNCVEtHSEtqYWRPTk8zbUt1SldhWXJxM3NxUFpzNGZsMW5HX0h0WllzMUpjQmJwS08yNzZGQnEzVW9ZREUtM2cxRUVOZmRPVldlLXMxTjU5R21yS2pPdWF2RnVPY2diRDVuZ0ROa3FvLUUzWElvZ2tPSDdPWjNiV3BlRFh3ai1lNTdyUGJ1YWJ5WlRQZ1h3eXQ1RWoyQm4ya053UWV5WmIwYUhzM01rZzVEb3ZYazZVX01PX2dUOXd6WHQ5VkthaGV0MU1LaG11d2xISG9DdjRBVFhLbk52RFY?oc=5",
-      "source": "The Australian",
-      "date": "2026-11-25T08:25:00+00:00",
-      "display_date": "Nov 25, 2026",
-      "summary": "North Korea expels head of Swiss diplomatic office over sanctions The Australian",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -799,17 +821,6 @@
       ]
     },
     {
-      "title": "BASF Sells Battery Recycling Business to Cylib",
-      "link": "https://www.esgtoday.com/basf-sells-battery-recycling-business-to-cylib/?utm_source=rss&utm_medium=rss&utm_campaign=basf-sells-battery-recycling-business-to-cylib",
-      "source": "ESG Today",
-      "date": "2026-11-24T11:14:48+00:00",
-      "display_date": "Nov 24, 2026",
-      "summary": "Sustainable battery recycling technology company cylib announced an agreement to acquire chemicals giant BASF’s Battery […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
       "title": "After Jensen Huang’s Return, Where Does Corporate Governance Go?",
       "link": "https://www.wsj.com/business/after-jensen-huangs-return-where-does-corporate-governance-go-8849b43c?mod=pls_whats_news_us_business_f",
       "source": "Wall Street Journal",
@@ -1015,17 +1026,6 @@
       "date": "2026-11-22T19:49:00+00:00",
       "display_date": "Nov 22, 2026",
       "summary": "Scott Bessent refuses to rule out Jensen Huang’s return to Nvidia AFR",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "US Firms Embrace Dynamic Pricing, Drawing Regulatory Attention - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPU3RZcGFiXy1IMnVNTzVGS3huZndPbi1YTHhjdmZibU9PWDJ1ODYwRHp4NnlNcXhmc0lKVmNTdkkxdHI1MVFjV1hWZ2JVM3diT0NXaHA1MGpxZVd3NGQ3cy16dms5NFp5enhibEVSMU1ZaTFhYl9hTUFmWlNCU1g5ZTYyNWFKQlZ3RzVVWUhQNFVQdFA2V1pUT2x2ek1PcjhZbmFfazBsczZHWk52cWFNSnlR?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-11-22T14:23:58+00:00",
-      "display_date": "Nov 22, 2026",
-      "summary": "US Firms Embrace Dynamic Pricing, Drawing Regulatory Attention Bloomberg.com",
       "topics": [
         "Regulatory Change"
       ]
@@ -1244,17 +1244,6 @@
       "topics": [
         "Regulatory Change",
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Bankrupt Dish Wireless Strikes $525 Million Settlement Deal With American Tower",
-      "link": "https://www.wsj.com/pro/bankruptcy/bankrupt-dish-wireless-strikes-525-million-settlement-deal-with-american-tower-63391fd1?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-11-18T20:39:00+00:00",
-      "display_date": "Nov 18, 2026",
-      "summary": "The EchoStar subsidiary said it is in talks to settle with other tower owners, but Crown Castle, which has the largest claim, says it hasn’t been contacted.",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
