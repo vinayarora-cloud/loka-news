@@ -1,14 +1,47 @@
 {
-  "last_updated": "November 29, 2026 22:27 UTC",
-  "total_count": 197,
+  "last_updated": "November 30, 2026 05:59 UTC",
+  "total_count": 198,
   "articles": [
+    {
+      "title": "Asian Stocks Rise as Chips Fuel Tech Rally",
+      "link": "https://www.wsj.com/finance/stocks/asian-stocks-rise-as-chips-fuel-tech-rally-61a52a99?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-11-30T02:42:00+00:00",
+      "display_date": "Nov 30, 2026",
+      "summary": "Asian equities started the week higher, tracking U.S. gains as the tech-stock rebound continued to gather steam.",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
     {
       "title": "The Week That Will Show Washington’s AI Party Is Over",
       "link": "https://www.wsj.com/tech/the-week-that-will-show-washingtons-ai-party-is-over-1500fe32?mod=pls_whats_news_us_business_f",
       "source": "Wall Street Journal",
-      "date": "2026-11-29T22:16:00+00:00",
-      "display_date": "Nov 29, 2026",
+      "date": "2026-11-30T01:35:00+00:00",
+      "display_date": "Nov 30, 2026",
       "summary": "Jensen Huang is set to return to the nation’s capital under the harsh scrutiny of congressional oversight and tighter regulation.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "International Criminal Court meets under cloud of US sanctions - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5",
+      "source": "Reuters",
+      "date": "2026-11-30T01:03:00+00:00",
+      "display_date": "Nov 30, 2026",
+      "summary": "International Criminal Court meets under cloud of US sanctions Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Salmon industry offers $20m in compensation for antibiotic use",
+      "link": "https://www.abc.net.au/news/2026-11-30/tas-abalone-salmon-tas-florfenicol-permit-application/107441328",
+      "source": "ABC News Business (AU)",
+      "date": "2026-11-30T00:19:52+00:00",
+      "display_date": "Nov 30, 2026",
+      "summary": "Tasmania's salmon industry is offering wild fisheries $20 million in compensation for the potential impact of its antibiotic use, but the Abalone Council is calling on a federal regulator to reject a permit request for the use of florfenicol.",
       "topics": [
         "Regulatory Change"
       ]
@@ -66,6 +99,17 @@
       "summary": "The European Union and United Kingdom have overtaken the US Office of Foreign Assets Control as key drivers of global sanctions growth. The post Europe more likely to impose sanctions than US, says study appeared first on Compliance Week .",
       "topics": [
         "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "OCC Appoints Receiver for United Fidelity Bank, Evansville, Indiana",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-106.html",
+      "source": "Office of the Comptroller of the Currency",
+      "date": "2026-11-27T22:55:41+00:00",
+      "display_date": "Nov 27, 2026",
+      "summary": "The Office of the Comptroller of the Currency (OCC) today appointed the Federal Deposit Insurance Corporation (FDIC) as receiver for United Fidelity Bank, F.S.B., Evansville, Indiana. As of September 30, 2026, the institution had approximately $5.9 billion in total assets.",
+      "topics": [
+        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -180,6 +224,17 @@
       ]
     },
     {
+      "title": "Australia sanctions alleged Iranian agents suspected of directing antisemitic attacks - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHBtblZnbWZBQUo5LVNGb2sxQkpHOFdJTGI0YlozM0YxUGh0bnZkLWZOeWJrMFBoX0h3aGNkTEtCVVA3Zjg0WEpuYi1MdjBEa2dKVDg3Rk5yWFJCNEs1NDFnYTRrVmpJeVQ1Y1lMR0daaDItcWczSEhzT3VfVTRxVno4Zm9HVGdTN2RDT2NtYmk5NlZqTGJnekNMSTI5dERMY1dZaFpFUy1IM01aVUFjbzI3MDEteXFNS2FvaEhFLTJhZnBvRTVRbzln?oc=5",
+      "source": "Reuters",
+      "date": "2026-11-27T06:11:25+00:00",
+      "display_date": "Nov 27, 2026",
+      "summary": "Australia sanctions alleged Iranian agents suspected of directing antisemitic attacks Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
       "title": "ACCC finds no evidence of misleading food label claims aired on Four Corners",
       "link": "https://www.abc.net.au/news/2026-11-27/accc-concludes-food-fraud-inquiries-after-four-corners-episode/107435478",
       "source": "ABC News Business (AU)",
@@ -213,12 +268,12 @@
       ]
     },
     {
-      "title": "The $500 Billion Sand Mining Industry Has a Regulation Problem - Bloomberg",
+      "title": "The $500 Billion Sand Mining Industry Has a Regulation Problem - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1wZmZ0b3N2bk1xT1p1dUVpWXgySTh5RklZMDZVS05yYy02Nl9Bd1JhY0U5NExyRUl1bWh2Y0lQT2dyMW53bHJUYWFZcG1kMHdpMEt6NzBrUEZJNXZkaUtoeUV3?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-11-27T05:21:00+00:00",
       "display_date": "Nov 27, 2026",
-      "summary": "The $500 Billion Sand Mining Industry Has a Regulation Problem Bloomberg",
+      "summary": "The $500 Billion Sand Mining Industry Has a Regulation Problem Bloomberg.com",
       "topics": [
         "Regulatory Change"
       ]
@@ -243,28 +298,6 @@
       "summary": "TPG begs judge to forgive ‘inadvertent’ ASIC lodgment fail AFR",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Australia sanctions alleged Iranian agents suspected of directing antisemitic attacks - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNSHBtblZnbWZBQUo5LVNGb2sxQkpHOFdJTGI0YlozM0YxUGh0bnZkLWZOeWJrMFBoX0h3aGNkTEtCVVA3Zjg0WEpuYi1MdjBEa2dKVDg3Rk5yWFJCNEs1NDFnYTRrVmpJeVQ1Y1lMR0daaDItcWczSEhzT3VfVTRxVno4Zm9HVGdTN2RDT2NtYmk5NlZqTGJnekNMSTI5dERMY1dZaFpFUy1IM01aVUFjbzI3MDEteXFNS2FvaEhFLTJhZnBvRTVRbzln?oc=5",
-      "source": "Reuters",
-      "date": "2026-11-27T03:17:00+00:00",
-      "display_date": "Nov 27, 2026",
-      "summary": "Australia sanctions alleged Iranian agents suspected of directing antisemitic attacks Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Media regulator raps ABC over ‘Jew’ answer in Hard Quiz episode",
-      "link": "https://www.smh.com.au/business/companies/media-regulator-raps-abc-over-jew-answer-in-hard-quiz-episode-20261127-p61hv1.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-11-27T02:52:18+00:00",
-      "display_date": "Nov 27, 2026",
-      "summary": "The media regulator investigated an episode of Hard Quiz over a question relating to The Social Network, a biopic about Mark Zuckerberg.",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -313,18 +346,6 @@
       ]
     },
     {
-      "title": "Black Friday AI warning",
-      "link": "https://www.abc.net.au/news/2026-11-27/asx-markets-business-news-live-updates/107430390",
-      "source": "ABC News Business (AU)",
-      "date": "2026-11-26T20:27:46+00:00",
-      "display_date": "Nov 26, 2026",
-      "summary": "Ahead of Victoria's election tomorrow, we have expert analysis on the economic impacts from Daniel Ziffer and Sequoia gets a grilling from the Senate, as did ASIC on how it handles whistleblower reports into the Big 4.",
-      "topics": [
-        "Enforcement Actions",
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "Authorities complete 2026 review of payments Memorandum of Understanding",
       "link": "https://www.fca.org.uk/news/statements/payments-authorities-mou-review-2026",
       "source": "FCA UK Regulatory News",
@@ -358,6 +379,17 @@
       ]
     },
     {
+      "title": "Dutch groups ask court to halt Meta smart glasses sales over privacy concerns - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTW1YMnQzOGZCbUZNd2loMlNOS203R0ZwcGg3STdSRTlXcnFraDRvNzFwcG5URDlGMDI4Skt3WDRybmVQUi1mUlBMSGwxakl4eEFkU1NtdEdWb3pHc0w5Z2l6cHA0dUloalM1ZkhJYTRTTzlIdVdSUG41ZkpxRElOMG5UUHdobklDckZCZUt3VkxqV1pOYW13b1c5MTBsaXhKcG1sUmhrNnFjdy00VG9OWWhGUDVjRGxINUZaUWdwck9uY2tNeGc?oc=5",
+      "source": "Reuters",
+      "date": "2026-11-26T11:51:47+00:00",
+      "display_date": "Nov 26, 2026",
+      "summary": "Dutch groups ask court to halt Meta smart glasses sales over privacy concerns Reuters",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
+    {
       "title": "North Korea expels Swiss diplomat over sanctions weeks after office reopening - Reuters",
       "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNUNWNUd3TUtJYTY3OEc0TGI5U1NhNDdFREhNdzVxU3pnV2ZoaDgybzlaS0lvbVRXNWVxeG5uZFRRVEswT2s3V25GLWppMEJtLUZvSTJ3UVVVTE8tMUtGVFVSempYNmhyMmdjTXJGb0RGTFdMcVc0ZTJaUkVENC1tWk1Mbl9LYlBGZUYyRUJqejhCRXdyWGdhVVdxNnJjRTA1dlVmdUxHd0JOalNrWXBLQ2hGQktJalJjQmhqMkVBT1ZNWlFqa2xWeHFiMWdaRmZtRV9EYkNibTczZw?oc=5",
       "source": "Reuters",
@@ -377,17 +409,6 @@
       "summary": "A third (33%) of UK adults say they have seen an investment promotion in the past year that they believe used artificial intelligence (AI), new research from the FCA shows. Reports of investment fraud to Report Fraud that mention suspected use of AI have risen by nearly 400% in a...",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Business turns on Labor’s 2035 climate goal as pressures grow for emissions cuts - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPQzZhbC1qSHVBR3V3NXlDbjI5OWVXNHN6eE5VcmpzY1o3cDF6TUpZVFBOX09QWlBHSm93QkE3TGppak9nS0g2dFJCYjdCcjlySXRaMFVDM0U1V3E2NkxoZVgwdGFMRVRmM0JqZUJqMmtnVkhGWGhBazZ0SUIyUU9WU3prQTZ5aVJaY0JFYzltZ0o2aEhzV0g3S05ST1l2SVZSUzNSTjhVelBrMHo5QVRwTnF1THlBNngwWkZnYzBzVlFZQnc2eUswZVFFZ25TY2h3WkYxc1czYUgwcVZYNmo0SUR1eEVDQ19LRl94RG14MW50VWFQTEpXdW4xZHNFWmRpSEpZN3VB?oc=5",
-      "source": "The Australian",
-      "date": "2026-11-26T08:57:00+00:00",
-      "display_date": "Nov 26, 2026",
-      "summary": "Business turns on Labor’s 2035 climate goal as pressures grow for emissions cuts The Australian",
-      "topics": [
-        "ESG & Sustainability"
       ]
     },
     {
@@ -446,14 +467,14 @@
       ]
     },
     {
-      "title": "Nvidia at Risk of Rating Cut by S&P Over Governance Concerns - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOODhZc1ZaTjRJWFV2emVDd3pSLXljRGVsRXRaSGVTalU5TzFGRVNKdkYweHI5WkdnRGlRZ1c2Z2RuaHZrX1h4dlZzTXFxbkVRdnR4VUp6eFI4YWxmQ21FZUdwMWhlUHI0Q21TSGpxc2trdjFKd1Y0UW9SRTUxdVhFRkt1RVh2R0JuZDFRZG9JTDJRYzlHN1lSVHoxQUJUVU04V1JFSG1rM1pUZjFvQW00em1VWXQ4UQ?oc=5",
-      "source": "Bloomberg",
-      "date": "2026-11-25T22:46:11+00:00",
-      "display_date": "Nov 25, 2026",
-      "summary": "Nvidia at Risk of Rating Cut by S&P Over Governance Concerns Bloomberg",
+      "title": "‘Playing smart’: Dodgy Supercars teams threatened with $800k fine - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxNRzlvM2NTQnp1VHBneVdXM1NCWDU2aU5mV1BDOTU1Z1FiTVZZZDFTYjhEd1c0LVlDeUYzUlhiamhnenEtam1XcWZ1bUFYWEx2MzdZNmUzbzNUYXhZUUN4U0k1R2duOFdCbk1PMjNGd21FR2tPaVV1OVlmSDdhMXZSWnZyb3pVZjhQQTZqTUVxSS03VE9tQzdvN0tzZHA2c1ZYV2g4aHBHRmFYWWMwbGh2NUQ0VmdqZGYwUlRRc1VjMlBMUnN2dTg0MUpZbUFydFBkdWVkZmQweV9QNXNya1dINnhlaXFvazR6dHdwT2lXcWlNMllDb0ItSw?oc=5",
+      "source": "The Australian",
+      "date": "2026-11-26T03:48:00+00:00",
+      "display_date": "Nov 26, 2026",
+      "summary": "‘Playing smart’: Dodgy Supercars teams threatened with $800k fine The Australian",
       "topics": [
-        "Operational & Enterprise Risk"
+        "Enforcement Actions"
       ]
     },
     {
@@ -575,6 +596,17 @@
       "summary": "McCormick’s proposed sale of the Colman’s brand could remedy competition concerns following a probe into its planned $65 billion tie-up with Unilever Foods.",
       "topics": [
         "Regulatory Change"
+      ]
+    },
+    {
+      "title": "North Korea expels head of Swiss diplomatic office over sanctions - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPdGRqME9hQnBvemMzdFZZMzNCVEtHSEtqYWRPTk8zbUt1SldhWXJxM3NxUFpzNGZsMW5HX0h0WllzMUpjQmJwS08yNzZGQnEzVW9ZREUtM2cxRUVOZmRPVldlLXMxTjU5R21yS2pPdWF2RnVPY2diRDVuZ0ROa3FvLUUzWElvZ2tPSDdPWjNiV3BlRFh3ai1lNTdyUGJ1YWJ5WlRQZ1h3eXQ1RWoyQm4ya053UWV5WmIwYUhzM01rZzVEb3ZYazZVX01PX2dUOXd6WHQ5VkthaGV0MU1LaG11d2xISG9DdjRBVFhLbk52RFY?oc=5",
+      "source": "The Australian",
+      "date": "2026-11-25T08:25:00+00:00",
+      "display_date": "Nov 25, 2026",
+      "summary": "North Korea expels head of Swiss diplomatic office over sanctions The Australian",
+      "topics": [
+        "AML & Sanctions"
       ]
     },
     {
@@ -895,17 +927,6 @@
       "summary": "On 19 November 2026, Kandoo Car Credit Ltd (Kandoo) was placed into administration. Steve Kenny and Richard Cole of KBL Advisory Limited were appointed as joint administrators. Kandoo Car Credit (firm reference number 936619) operated as a motor finance credit broker arranging fi...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "EU adds Rinaldo Nazzaro founder of \"The Base\" to its terrorist sanctions list - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNdEVTanFPMmYxQ0FkZnRIejJnMWR1clU5azJuaUx2b09KN0k0WmYyVHNocUhUM1N1bzdaRVh6alg2b1BnMUxVdmp6VU9jMmRsZHE5UzFqOGpkbmZpWUVSWk05UG5MQjJ0SFRmaVRiLVcwdFNOaGlqcVRBTlhFdHltWmhQUTJ6bDBRYzlTbGVET1RwMi1pbHlWLW9IUzJadzM4MmxnQUpTVENkTjg?oc=5",
-      "source": "Reuters",
-      "date": "2026-11-23T14:21:46+00:00",
-      "display_date": "Nov 23, 2026",
-      "summary": "EU adds Rinaldo Nazzaro founder of \"The Base\" to its terrorist sanctions list Reuters",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -1710,17 +1731,6 @@
       "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involv...",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "OCC Releases CRA Performance Evaluations for 19 National Banks and Federal Savings Associations",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-96.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-11-02T16:00:00+00:00",
-      "display_date": "Nov 02, 2026",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today released a list of Community Reinvestment Act (CRA) performance evaluations that became public during the period of October 1, 2026, through October 31, 2026.",
-      "topics": [
-        "Operational & Enterprise Risk"
       ]
     },
     {
