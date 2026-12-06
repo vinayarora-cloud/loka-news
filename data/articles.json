@@ -1,12 +1,23 @@
 {
-  "last_updated": "December 06, 2026 12:51 UTC",
+  "last_updated": "December 06, 2026 22:37 UTC",
   "total_count": 213,
   "articles": [
+    {
+      "title": "No credit, no power: The families losing electricity in 40-degree heat",
+      "link": "https://www.abc.net.au/news/2026-12-07/nt-remote-residents-prepaid-power-disconnections-40-degree-ban/107459322",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-06T21:00:33+00:00",
+      "display_date": "Dec 06, 2026",
+      "summary": "Many residents required to prepay for their electricity are struggling to keep their air conditioners on as temperatures rise, and advocates want a \"do-not-disconnect\" policy on 40-degree days.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
     {
       "title": "ASIC probes secretive private lenders over loan values - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVkd4UUN3MDJOaTNGWlJubmxPbTVqTEFFQVEzeWhwM2JvSUVGZUlOMVkwQ0gxYzJwSzlyNTNPSXJSajdwbjVCVFdWMElLaWVEVHlqNTQ0WDdqejktajV4OXVwdnFLWWRnTklqQ0JBR0U2bHAwZW5ncDZnVVd2UFJDVG1ISjhnb0VEQTR6WmdtdENKYW40RU5BM1FOemIzUU5objVhSW9KUjlLcVJocEN5Wm5iNmF3WWs1NGswQnZScTJuVG9kOGpFSElpWUVDR2xIMmEzVS12MHV2LW4tUWlKeWVycWdJYUhVYVI4R1BwdmhvZ2s4aWc?oc=5",
       "source": "The Australian",
-      "date": "2026-12-06T11:28:15+00:00",
+      "date": "2026-12-06T15:33:42+00:00",
       "display_date": "Dec 06, 2026",
       "summary": "ASIC probes secretive private lenders over loan values The Australian",
       "topics": [
@@ -334,17 +345,6 @@
       ]
     },
     {
-      "title": "DoorDash stung by AI data breach - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa2hvdFdLaktjbG0zcldLVzJkSThDLVZxWlk2bDVvWjhVYmFBVFBfOE1lNm1wSVhFVU1oNXBSWTBLSTFPRllYNlB6bW9wMzZNZmM4aDhON0pWRU1JN0NRNnpkcWVaYUxDY0puWERUMTZZZW04QTZRLUJWc0hjS1pGM0d6VTExRUQ1TTd6MmhsUHU3cjZVdHl1bXdhWlpWQ3pnZEFVVGNQSnN4M200QTRXSHhINENRODlXeFh5eE83SEhRWEtHWVdCdjVjZk1aUnJGc09KcWRfLVk4RXJlc3piVHhza0s3czRMTkFRS1ZUbnFWQ1AxekNMdUJrVzI5c2VyU3lkdkVVUkJqWERTS2c?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-04T10:21:01+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "DoorDash stung by AI data breach The Australian",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Globacap Limited enters liquidation",
       "link": "https://www.fca.org.uk/news/news-stories/globacap-limited-enters-liquidation",
       "source": "FCA UK Regulatory News",
@@ -455,6 +455,17 @@
       ]
     },
     {
+      "title": "DoorDash stung by AI data breach - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxNa2hvdFdLaktjbG0zcldLVzJkSThDLVZxWlk2bDVvWjhVYmFBVFBfOE1lNm1wSVhFVU1oNXBSWTBLSTFPRllYNlB6bW9wMzZNZmM4aDhON0pWRU1JN0NRNnpkcWVaYUxDY0puWERUMTZZZW04QTZRLUJWc0hjS1pGM0d6VTExRUQ1TTd6MmhsUHU3cjZVdHl1bXdhWlpWQ3pnZEFVVGNQSnN4M200QTRXSHhINENRODlXeFh5eE83SEhRWEtHWVdCdjVjZk1aUnJGc09KcWRfLVk4RXJlc3piVHhza0s3czRMTkFRS1ZUbnFWQ1AxekNMdUJrVzI5c2VyU3lkdkVVUkJqWERTS2c?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-04T03:40:00+00:00",
+      "display_date": "Dec 04, 2026",
+      "summary": "DoorDash stung by AI data breach The Australian",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "PBOC Boosts Year-End Liquidity Support to Spur Growth, Ease Risk - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNLXZGVmM5N3ppWXZSNGVHQVZFSTRZanRCMWxmM3owZUcyR3ZTZHJlLXNTaFpGVEhaMUNOTEhaZmo0STNFMXdxUzVuZUIwbVFDMW40c2hhUDRaSVVBLXpncEF5NHRLb1pJUDdvTlVxTXdsR2hWS0REZXhHaFNNeXVkSU13VERLeG1MSzNaU1ZacU4zdENzTF9HMHRwbVk2dk55c01Ub3hBSUpyUEdveHA4NG93Skg?oc=5",
       "source": "Bloomberg.com",
@@ -518,17 +529,6 @@
       "date": "2026-12-03T21:41:04+00:00",
       "display_date": "Dec 03, 2026",
       "summary": "The US Commerce Department’s Bureau of Industry and Security announced new export controls last month, targeting advanced AI chips and restricting their potential diversion to China through third countries. The post New BIS rule targets AI chips flowing to China through third cou...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Bank boss backs negative gearing and capital gains changes in Labor budget",
-      "link": "https://www.abc.net.au/news/2026-12-04/matt-comyn-defends-tax-changes/107457992",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-03T19:59:51+00:00",
-      "display_date": "Dec 03, 2026",
-      "summary": "CommBank CEO Matt Comyn calls for policy bravery as the government faces pressure over the role budget tax changes played in the housing price slump.",
       "topics": [
         "Regulatory Change"
       ]
@@ -888,6 +888,17 @@
       ]
     },
     {
+      "title": "Former NFL Player Warren Sapp Arrested on Charges of Trespassing and Battery - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMWFUcUthLXhJQjhtbzFzblRDdUFWVGQ4N3dEbGdEQW9OWVJuYjg2V0MxRm9IcnJQVFFad21tVmpuS181MjZ3cjM3MW9rYWtrdG50ZFJfWkE0UWVSa2FTUzhLTFU1bDBCeWZtWEVVNll3a1VZd1BTMDFmdEpGLWpHRHMwYWRvcTRqbm4tV1dHb1JsSzVJckVnYl9TUERMOXdTRTFLRHMtZTRydnlCQ2hsZ1k0SkNrV1g4OTFCblFhOVBiTm5nVkR4ekl2LVczZW9FbUQxc3JTYXZZOVV0X1ExUWVBTHdfY2Nt?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-02T12:10:49+00:00",
+      "display_date": "Dec 02, 2026",
+      "summary": "Former NFL Player Warren Sapp Arrested on Charges of Trespassing and Battery The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "Compliance & Risk Lessons From DOJ’s First FEPA Case",
       "link": "https://www.corporatecomplianceinsights.com/compliance-risk-lessons-from-doj-first-fepa-case/",
       "source": "Corporate Compliance Insights",
@@ -1020,12 +1031,12 @@
       ]
     },
     {
-      "title": "Morgan Stanley Avoids Fine, Gets SEC Censure for Reporting Lapse - Bloomberg.com",
+      "title": "Morgan Stanley Avoids Fine, Gets SEC Censure for Reporting Lapse - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3dLR2t4UHc5SjlCcE42MEhmczNnd2dZcGVFRWM0SVlTcllneTJpSUxvbVNjU2lyTEloa25LbmV4M3ZPMjdvRE9Ed1VTT0FuQmFfZVVaWmhCaGR4eEF3a3Blb1BmUGJYS09fWVlrbVo0dVVDSnFLSHp5V01ReXlhX184NEQwVUo3RlhnWS1aenN4VXVmcTVINGVFOVBnNFN6MXFDVGxOcEs1aFhXUnV2MjM1X2Q?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-01T23:36:11+00:00",
       "display_date": "Dec 01, 2026",
-      "summary": "Morgan Stanley Avoids Fine, Gets SEC Censure for Reporting Lapse Bloomberg.com",
+      "summary": "Morgan Stanley Avoids Fine, Gets SEC Censure for Reporting Lapse Bloomberg",
       "topics": [
         "Enforcement Actions"
       ]
@@ -1039,17 +1050,6 @@
       "summary": "US Senate committee advances Trump picks for Wall Street regulator Reuters",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Opinion | The End of Ford in Germany",
-      "link": "https://www.wsj.com/opinion/germany-ford-cologne-closes-electric-vehicles-21681ae0?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-01T22:24:00+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "High costs and a forced march to net zero—it’s a familiar story of decline.",
-      "topics": [
-        "ESG & Sustainability"
       ]
     },
     {
