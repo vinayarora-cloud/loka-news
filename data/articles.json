@@ -1,14 +1,58 @@
 {
-  "last_updated": "December 06, 2026 01:27 UTC",
-  "total_count": 210,
+  "last_updated": "December 06, 2026 12:51 UTC",
+  "total_count": 213,
   "articles": [
     {
-      "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses - Bloomberg.com",
+      "title": "ASIC probes secretive private lenders over loan values - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi9gFBVV95cUxQVkd4UUN3MDJOaTNGWlJubmxPbTVqTEFFQVEzeWhwM2JvSUVGZUlOMVkwQ0gxYzJwSzlyNTNPSXJSajdwbjVCVFdWMElLaWVEVHlqNTQ0WDdqejktajV4OXVwdnFLWWRnTklqQ0JBR0U2bHAwZW5ncDZnVVd2UFJDVG1ISjhnb0VEQTR6WmdtdENKYW40RU5BM1FOemIzUU5objVhSW9KUjlLcVJocEN5Wm5iNmF3WWs1NGswQnZScTJuVG9kOGpFSElpWUVDR2xIMmEzVS12MHV2LW4tUWlKeWVycWdJYUhVYVI4R1BwdmhvZ2s4aWc?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-06T11:28:15+00:00",
+      "display_date": "Dec 06, 2026",
+      "summary": "ASIC probes secretive private lenders over loan values The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPVHNXalk2NzNhRWZjRnhCNjIzRnlyc19COW4tb0RjV3ZheUFYeHVncEU1U3QtZ25CRXZLMzJhNVpEMERLQ1kwRGh0MC0taTlRWEU1LS1wN05CeWhPVmF0S25xSXVlOFJFbjBRNGROVV91dUhsdC1sYmdjY0lUZjYyTnlYNG52VWJXbE4zSjgzM1FqTXhhcTdITGtCUnZKN2FxdFliNGw5OHEtU1VIZlc0Smtlc0xfUQ?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-12-06T10:47:17+00:00",
+      "display_date": "Dec 06, 2026",
+      "summary": "China Regulator Pushes Return of 19.6 Billion Yuan in Firm Funds Bloomberg",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "ESG Today: Week in Review",
+      "link": "https://www.esgtoday.com/esg-today-week-in-review-286/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-286",
+      "source": "ESG Today",
+      "date": "2026-12-06T08:15:00+00:00",
+      "display_date": "Dec 06, 2026",
+      "summary": "This week in ESG news: EIB launches free climate risk assessment solution for investors; EFRAG […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "ACCC puts retailers on notice over fake Black Friday urgency - AFR",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPaDN5VlcweE1fLU5uZk9QYndfNXBXYVJzOGR2ZEVrcUszXzV4OHhIQUMwM0FzMzJZWjhBbmhJZVZCT1R5Nzlia2N3OUVRSi1mUUpEc2RvRHVlZFFpQnlqc2lSRlpVa3ZtM3dIQUpZZUlHd0lONF80THJ1R1JYYmhXTXBoRnVaMmZWZjVjTXpRc2ROV2dua0Q1a3FRX0RzZFdOUDZGRld4VHJJTDM5dV84Y1B1SQ?oc=5",
+      "source": "AFR",
+      "date": "2026-12-06T05:00:00+00:00",
+      "display_date": "Dec 06, 2026",
+      "summary": "ACCC puts retailers on notice over fake Black Friday urgency AFR",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ19VS0xlZ19xdUhWT2tONHJiQk1LaEM5V05MY3NoXzh4R3ZsQU9hLVo0VThzN1J5cFBBN3o2MlFLelRJQzJUUGZvR2VoejNFRnNidmoteS1tZHlBTEdsNmJVeFpJaWdzX3FteTl3a0VRVjhnbXIwUENDZFJVLXRUcnNlZG1kQTRkb3FVa1EwV0VwVllrTFJwSzhrbGRhVzZETWViSHluOUlteGFoU3c?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-05T00:57:00+00:00",
       "display_date": "Dec 05, 2026",
-      "summary": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses Bloomberg.com",
+      "summary": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses Bloomberg",
       "topics": [
         "Operational & Enterprise Risk"
       ]
@@ -47,14 +91,25 @@
       ]
     },
     {
-      "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow - Bloomberg.com",
+      "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdF9PMDdmYjFWS0g3aWROXzFCemRSS1hQSnIyM1gzY0d5SE0zdWRUc2ktMXJKYTUxQmtxMzBpR1R0ekpJN3UtOVBxd01GejVZM0RrUzg4TGNHcVpmRWEteVRvLWQ3a0VBZ2o4R1hwV19iaU1mVWJ0aFJIMFlzSFNuTEx4OWt2RkJOUE0wTThUc2sySG5aeW9FRnhGYmpQNTNHZnlWeWN1aUpwUXNORFZB?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-04T21:42:09+00:00",
       "display_date": "Dec 04, 2026",
-      "summary": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow Bloomberg.com",
+      "summary": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow Bloomberg",
       "topics": [
         "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "NRG Energy discloses data breach affecting customers - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPeG1sMmxBQjNDNmxJWUV1TXp4Vm92cU16TlVfckh4MWJsRThEemJrTXpFOGRMOUZFbVJvdzNzTG5VUEtaUVhFNjh2QXdDbkJIRS03bGFOX1JZaVFuRkpDUUgyTVE1TkNheTNrSXpIdzd6VVBKNDQ2alU0akJ5Q3JQUTdBZ1dVTDE2cE5oM1BJWDlxVGJsRElsUzA3aVhQaHd1aW9lcHp2dDQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-04T21:41:43+00:00",
+      "display_date": "Dec 04, 2026",
+      "summary": "NRG Energy discloses data breach affecting customers Reuters",
+      "topics": [
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -124,6 +179,17 @@
       ]
     },
     {
+      "title": "UN shipping agency talks end without carbon price deal - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0VTQVZnb0N1SzRlZmd4cHJCeDZCMG1NUGZham1HOVZ6RmhaV3pkREFjU0IwR3N0VFlDTFpMMmd1MXR0eHBfX1NLM0MzWTdmSFN0VERJT2IwVVJKZWFmczBYcF8wX1hKdC0wc0xCZlpVRkx5OHVla1RodzNiWjk1Nko5ZS0wY0Z3al9zUG9ULTIwTy0xeUl0YnhlXzJtUkNHRnllVkFLT0JlNnJyTEdxd25YMVdSYWxGVWVfeVdFYlUzaHF2bHVoR2RR?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-04T17:49:09+00:00",
+      "display_date": "Dec 04, 2026",
+      "summary": "UN shipping agency talks end without carbon price deal Reuters",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
       "title": "Feds Give Double Shot of AI Guidance",
       "link": "https://www.radicalcompliance.com/2026/12/04/feds-give-double-shot-of-ai-guidance/",
       "source": "Radical Compliance",
@@ -135,12 +201,12 @@
       ]
     },
     {
-      "title": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud - Bloomberg.com",
+      "title": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGZ4R21jbGM4YmV6OUZ3U2lTM1RETEJwLW9jTmszcjd2ZWttYjdYN2ZJR1dEMmVBRkl1VndTTGlOcjVlVkpTdk1NVC1rU1plTEVZZzRNV2xfa1RwOVhRQ1dWUDh6T3JTaktXY0Fna255X3k3MDRnNHdnRlJJSzV3OEpOdlYyWXJKcVN0RUtZVlUzdXRoSzRJRG10LUJDM1ctel81WGJmSTZqZUp4QUE?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-04T16:53:28+00:00",
       "display_date": "Dec 04, 2026",
-      "summary": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud Bloomberg.com",
+      "summary": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud Bloomberg",
       "topics": [
         "Enforcement Actions"
       ]
@@ -190,6 +256,17 @@
       ]
     },
     {
+      "title": "Oil trader Mazzagatti sentenced in Milan for money laundering - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUxOelBFenQ0LWNkT3Q4UEllYUtwYUt1U1U2bDA2LVQyNU5YbEtwV2xxYXBwZlNCLTBoWnM5VHBMVlJESnVPSnRQRmxHOGw4T0tyQXIzMzRVTzFnN0wxemlVRkstZlZEUzAzRmhwMU1tb0U1Y1J0RXJ0UVEtQXdhSHFJa2JPYnZ6VXZzZW5QZXFqS3dXZXlORlRTYTVBcFNEeGtUVTlDZHp0WTQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-04T14:38:38+00:00",
+      "display_date": "Dec 04, 2026",
+      "summary": "Oil trader Mazzagatti sentenced in Milan for money laundering Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
       "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
       "source": "SEC Press Releases",
@@ -208,6 +285,17 @@
       "date": "2026-12-04T13:11:00+00:00",
       "display_date": "Dec 04, 2026",
       "summary": "The European Commission announced that it has approved a €2.1 billion state aid program by […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Global carbon tax on ice as US doubles down on threats to shipping nations - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeFg2YmlLZ211TXJtd0p1RkpiUHlvdFFzeUxPVnRaLWIyRFVvQ3FORmx2LTAtaVpRSUw4TTZiMklBWmZWcGlsSDJqS0U2bGJfeUFRTjdTdUlTNXpmNFl0S0V6TzBSLUM2TDdzVGp2RFRxQm10RHpDaGFzXzRCb2prdV9qa1U?oc=5",
+      "source": "Financial Times",
+      "date": "2026-12-04T12:14:29+00:00",
+      "display_date": "Dec 04, 2026",
+      "summary": "Global carbon tax on ice as US doubles down on threats to shipping nations Financial Times",
       "topics": [
         "ESG & Sustainability"
       ]
@@ -290,17 +378,6 @@
       ]
     },
     {
-      "title": "Argentina sanctions four more companies, funds over Falklands oil project - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSmh2endJTjZqTk5OcDlCeE94dUtEMGxhdWxrRDJUSElFbER5OHNISGtlWGJ2LVhuNE1XTV9ZRW13SWZ6el9VOXpjTi1xc20teGhxRnJ2U2xGNmRRNlFFdUhIb3Q3N0JvSTNqanJnWms0c1RDcGI0cEs5YmhmLWNjcEZHS3ZZUHFhRzdHUkVWS0xhcWRreUsxeUpkWmlYX3RvdTlfWko1SUo3YjNWak9TNU85NW8ycWJQcTNqcGlvalRDQQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-04T06:21:24+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Argentina sanctions four more companies, funds over Falklands oil project Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "Woolworths braces for huge fines after ACCC court win on sham discounts - AFR",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFN3T1pSQ2lqSVNsQ3RSYVFKUVFlaC05YzdBUkRTZExWT1VoZFl4V2E0aFQ3LUsyNWFsbVZGNE9ZQXduck0xdWYwRjdySGh6X1lza05rZWJnLW1ra3lUR2trNElDektzWk5CdXNXT1RLSzdIX1RFVTRxZ3NDcXM5WWhqZHdhejRpbmtMMGpIZk45N2JsbTU5Wjl4LVdhMngxT0FDVlJINWp2bHQxUng0?oc=5",
       "source": "AFR",
@@ -320,17 +397,6 @@
       "summary": "Federal Court decision on ACCC proceedings AFR",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Global carbon tax on ice as US doubles down on threats to shipping nations - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeFg2YmlLZ211TXJtd0p1RkpiUHlvdFFzeUxPVnRaLWIyRFVvQ3FORmx2LTAtaVpRSUw4TTZiMklBWmZWcGlsSDJqS0U2bGJfeUFRTjdTdUlTNXpmNFl0S0V6TzBSLUM2TDdzVGp2RFRxQm10RHpDaGFzXzRCb2prdV9qa1U?oc=5",
-      "source": "Financial Times",
-      "date": "2026-12-04T05:02:28+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Global carbon tax on ice as US doubles down on threats to shipping nations Financial Times",
-      "topics": [
-        "ESG & Sustainability"
       ]
     },
     {
@@ -364,6 +430,17 @@
       "summary": "Woolworths Group has announced that its database of 14 million customers has been breached by cyber criminals.",
       "topics": [
         "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Argentina sanctions four more companies, funds over Falklands oil project - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSmh2endJTjZqTk5OcDlCeE94dUtEMGxhdWxrRDJUSElFbER5OHNISGtlWGJ2LVhuNE1XTV9ZRW13SWZ6el9VOXpjTi1xc20teGhxRnJ2U2xGNmRRNlFFdUhIb3Q3N0JvSTNqanJnWms0c1RDcGI0cEs5YmhmLWNjcEZHS3ZZUHFhRzdHUkVWS0xhcWRreUsxeUpkWmlYX3RvdTlfWko1SUo3YjNWak9TNU85NW8ycWJQcTNqcGlvalRDQQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-04T03:45:00+00:00",
+      "display_date": "Dec 04, 2026",
+      "summary": "Argentina sanctions four more companies, funds over Falklands oil project Reuters",
+      "topics": [
+        "AML & Sanctions"
       ]
     },
     {
@@ -496,17 +573,6 @@
       "date": "2026-12-03T18:07:08+00:00",
       "display_date": "Dec 03, 2026",
       "summary": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Oil trader Mazzagatti sentenced in Milan for money laundering - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUxOelBFenQ0LWNkT3Q4UEllYUtwYUt1U1U2bDA2LVQyNU5YbEtwV2xxYXBwZlNCLTBoWnM5VHBMVlJESnVPSnRQRmxHOGw4T0tyQXIzMzRVTzFnN0wxemlVRkstZlZEUzAzRmhwMU1tb0U1Y1J0RXJ0UVEtQXdhSHFJa2JPYnZ6VXZzZW5QZXFqS3dXZXlORlRTYTVBcFNEeGtUVTlDZHp0WTQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-03T18:07:00+00:00",
-      "display_date": "Dec 03, 2026",
-      "summary": "Oil trader Mazzagatti sentenced in Milan for money laundering Reuters",
       "topics": [
         "AML & Sanctions"
       ]
@@ -645,17 +711,6 @@
       ]
     },
     {
-      "title": "LEGO Launches Battery Storage System to Expand Use of Solar Energy at New Plant",
-      "link": "https://www.esgtoday.com/lego-launches-battery-storage-system-to-expand-use-of-solar-energy-at-new-plant/?utm_source=rss&utm_medium=rss&utm_campaign=lego-launches-battery-storage-system-to-expand-use-of-solar-energy-at-new-plant",
-      "source": "ESG Today",
-      "date": "2026-12-03T09:42:17+00:00",
-      "display_date": "Dec 03, 2026",
-      "summary": "The LEGO Group announced the official operation of a battery energy storage system at its […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
       "title": "Serbia's Russian-owned NIS oil firm seeks US sanctions waiver extension - Reuters",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNRUxlVXhOMC1WYkwxSHVETkl2MVZuemw1NThLbjBYVVB1ZUsxd1VFLTdXaUlKQ0Y0WDhfRW5pbVlqUHF6N2lsZDNwVENoZmF1VjZscnRzNk5WYVFCWmZnazBlTDFWNTZzOFotbW9uT05EenVPUnMxY0wxT0VIMjdmcVJ1dmwxQjJ6UkFoQmcxeGdZaDJUeDFRaDE1ckNKQlBhOHh4c1pUZGp2d3B5TTJyVS01ZUdfNUxXWVlnV3FQYw?oc=5",
       "source": "Reuters",
@@ -788,6 +843,17 @@
       ]
     },
     {
+      "title": "US SEC says Morgan Stanley settled charges of security-based swap reporting violations - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNNDRmMm9NV3ExdFVJX1Q3MjJGaVg3UWtIeW1JaU5FY1dDTUhRRGp5WmdacFhWOGtDMVQyY0dKOG5TMWVKelN0SFRURjQ1VExvMDNBeHp1cS04Zk9mZTRSVkpEUHdkVl9jQ3FDNzNqU0N6ek9fWktOcWJRTVZsVXFNaGN2bDNqYklaa0RkT1ZFX3BSaXlPWnUzU1pmdXMtSFBvaHp1bXAxQmxjYkNWbDVHaGVWelJhTHFMSi1HcHVkb0ZQYWc?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-02T16:46:01+00:00",
+      "display_date": "Dec 02, 2026",
+      "summary": "US SEC says Morgan Stanley settled charges of security-based swap reporting violations Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "Putin launches new Arctic platinum group metals project after sanctions delays - Reuters",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOVW1yczFBT1AwUzRQaEkzTkVQOUREeW8tZnJlamhEaG14RkVDVkVvSTIwSGRab2lfdThiaFFBS0hhbzl6cnpoMXBJMXM4c21KNXZyVzhKMTFZYzA0bTlCdVJOdTRfYmRhM056cWstZDB2dUFpdmNnNzhSWWFWaFdTTFlDWHllVkFKMW90alNRS1JKaHVYa19NZzJNdEZhRGxjTWtNRDJjQ1Z6UTJkZnNkNm1RV1gzM292MWc5ZmhMVmRxTlUzaS03VnRlaE4tUjA?oc=5",
       "source": "Reuters",
@@ -819,17 +885,6 @@
       "topics": [
         "Cybersecurity Risk",
         "Data Privacy"
-      ]
-    },
-    {
-      "title": "Former NFL Player Warren Sapp Arrested on Charges of Trespassing and Battery - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMWFUcUthLXhJQjhtbzFzblRDdUFWVGQ4N3dEbGdEQW9OWVJuYjg2V0MxRm9IcnJQVFFad21tVmpuS181MjZ3cjM3MW9rYWtrdG50ZFJfWkE0UWVSa2FTUzhLTFU1bDBCeWZtWEVVNll3a1VZd1BTMDFmdEpGLWpHRHMwYWRvcTRqbm4tV1dHb1JsSzVJckVnYl9TUERMOXdTRTFLRHMtZTRydnlCQ2hsZ1k0SkNrV1g4OTFCblFhOVBiTm5nVkR4ekl2LVczZW9FbUQxc3JTYXZZOVV0X1ExUWVBTHdfY2Nt?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-02T12:10:49+00:00",
-      "display_date": "Dec 02, 2026",
-      "summary": "Former NFL Player Warren Sapp Arrested on Charges of Trespassing and Battery The Australian",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -943,12 +998,12 @@
       ]
     },
     {
-      "title": "Former Soviet Outpost Reaps Rewards From Russian Sanctions - Bloomberg.com",
+      "title": "Former Soviet Outpost Reaps Rewards From Russian Sanctions - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPaHp1Y1dsbDFIVW5WU2FfanFYWjlIcmNzUFVnNTRRbEtVUEY0djhmajY5b1VlUXI1WHNNZFI2MUxrYmJJQTRMVVE3OEY2ZmN4alBtcUZYTWU5clVSdHNHdDI1ME44a2JQR0lkVjlRTngtRkx3eEFvUDhGQnBKWU55dk5fQUNPOVVaMXRZR3M4d2pYUzNzbjYxckhRcnMzYm55NVZOUkNTc0pXLVZwX0RTY0RLdjVWeW5C?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-02T05:00:00+00:00",
       "display_date": "Dec 02, 2026",
-      "summary": "Former Soviet Outpost Reaps Rewards From Russian Sanctions Bloomberg.com",
+      "summary": "Former Soviet Outpost Reaps Rewards From Russian Sanctions Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1273,17 +1328,6 @@
       ]
     },
     {
-      "title": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNLUExY0g2TERBUlJDN2plRUVFdWlxdWx3ajU0MDJsZnhXUG9jRWRsdjBkd2hXbVBxV0F3aW5OYzBreDA2a3phUGtrVjVlcWQxcXlhakJZeW1FSDZ4c0hKMUF6UEFLeTJYcXB5UDV3Z1p0QV9KR3dqaXJDTC1tZGh5aFBCRGw?oc=5",
-      "source": "Financial Times",
-      "date": "2026-11-30T11:39:45+00:00",
-      "display_date": "Nov 30, 2026",
-      "summary": "UK arm of Iran’s Bank Sepah collapses after being hit by sanctions Financial Times",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "Bank Sepah International Plc intention to enter administration",
       "link": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
       "source": "FCA UK Regulatory News",
@@ -1292,17 +1336,6 @@
       "summary": "We note Bank Sepah's intention to petition the court to enter administration. We note further the statement from the Bank of England and Prudential Regulation Authority (PRA) that they are minded not to object.Following the application of UN sanctions on 28 September 2025, UK san...",
       "topics": [
         "Regulatory Change",
-        "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "International Criminal Court meets under cloud of US sanctions - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOQWZoVlBJUld0YzhmdFpUX09oelRfdXRDcnRTZFFpTW9JQ0NfRG1ac1NyOVN2Q3hMaHdhSXlUNHpJdnJ5Z0ZfUFl3bTZhMDZpaDRYNGNOSGZNeE1hWXBYZFo5THZ5LWFESG1nWDNES1BaX0U1VW5WZklWQXh3SU4zN0JiUG1jQWxRQTQ2cmc0dmJMQ081azJ6c09iY01tWjlNVXk1Vm5fbDdWZ1ZncWZuX2h0NDY?oc=5",
-      "source": "Reuters",
-      "date": "2026-11-30T01:10:11+00:00",
-      "display_date": "Nov 30, 2026",
-      "summary": "International Criminal Court meets under cloud of US sanctions Reuters",
-      "topics": [
         "AML & Sanctions"
       ]
     },
