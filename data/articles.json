@@ -1,14 +1,58 @@
 {
-  "last_updated": "December 06, 2026 22:37 UTC",
-  "total_count": 213,
+  "last_updated": "December 07, 2026 06:02 UTC",
+  "total_count": 210,
   "articles": [
     {
-      "title": "No credit, no power: The families losing electricity in 40-degree heat",
+      "title": "Queensland businessman receives five-year ASIC ban over $4.1m debt",
+      "link": "https://www.abc.net.au/news/2026-12-07/gold-coast-entrepreneur-benjamin-hennock-banned-by-asic/107470558",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-07T04:01:05+00:00",
+      "display_date": "Dec 07, 2026",
+      "summary": "Benjamin Hennock runs a mobile truck washing business and related entities based out of the Gold Coast.",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Woolworths customer data for sale on dark web after major breach - AFR",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSG5iTTFmczFablg0U0M5VWF6b1JYb0ppZldxWnhmWFJVS2VMcmJvNmN5bEFKVXdqc2RCNGd1c0xIbEZNcDRIR3B0MFNkbFIwMTIxR2pyVjM1T3JJQjRwbm4tOGx6UWNRNllTd3hLRm1rWlBMOERKdFoxeXgzTmxZd2l0OTluZzlnRDFMZVItM0NiRWhyLWNJWGdMZnR3NnRfMnlCMS1ESW55S2trTXcyTlhmUWFpNThmM3V1aXUyNA?oc=5",
+      "source": "AFR",
+      "date": "2026-12-07T03:46:00+00:00",
+      "display_date": "Dec 07, 2026",
+      "summary": "Woolworths customer data for sale on dark web after major breach AFR",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Woolworths customer data allegedly published in dark web ad after hack",
+      "link": "https://www.smh.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "source": "The Sydney Morning Herald",
+      "date": "2026-12-07T01:56:29+00:00",
+      "display_date": "Dec 07, 2026",
+      "summary": "The supermarket giant’s loyalty portal remains disabled after a cybersecurity breach exposed up to 14 million customer records last week.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
+      "link": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-07T01:00:00+00:00",
+      "display_date": "Dec 07, 2026",
+      "summary": "The suspension of highway service nationwide, a federal investigation and a Washington, D.C., setback show its technological and regulatory obstacles.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "No credit, no power: Families losing electricity in 40C heat",
       "link": "https://www.abc.net.au/news/2026-12-07/nt-remote-residents-prepaid-power-disconnections-40-degree-ban/107459322",
       "source": "ABC News Business (AU)",
       "date": "2026-12-06T21:00:33+00:00",
       "display_date": "Dec 06, 2026",
-      "summary": "Many residents required to prepay for their electricity are struggling to keep their air conditioners on as temperatures rise, and advocates want a \"do-not-disconnect\" policy on 40-degree days.",
+      "summary": "Many NT residents required to prepay their electricity are struggling to keep on air conditioners as costs rise. Advocates want a \"do-not-disconnect\" policy on days over 40C.",
       "topics": [
         "Regulatory Change"
       ]
@@ -411,28 +455,6 @@
       ]
     },
     {
-      "title": "Woolworths customers’ data seized in cyber hack",
-      "link": "https://www.smh.com.au/business/companies/woolworths-customers-data-seized-in-cyber-hack-20261204-p61jy2.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-12-04T04:34:05+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "The supermarket giant revealed it had been hit by a cyberattack just hours after a landmark Federal Court loss over misleading conduct.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Woolworths data breach has the potential to be largest in Australian history",
-      "link": "https://www.abc.net.au/news/2026-12-04/woolworths-database-hacked-cyber-criminals/107463078",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-04T04:20:18+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Woolworths Group has announced that its database of 14 million customers has been breached by cyber criminals.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Argentina sanctions four more companies, funds over Falklands oil project - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOSmh2endJTjZqTk5OcDlCeE94dUtEMGxhdWxrRDJUSElFbER5OHNISGtlWGJ2LVhuNE1XTV9ZRW13SWZ6el9VOXpjTi1xc20teGhxRnJ2U2xGNmRRNlFFdUhIb3Q3N0JvSTNqanJnWms0c1RDcGI0cEs5YmhmLWNjcEZHS3ZZUHFhRzdHUkVWS0xhcWRreUsxeUpkWmlYX3RvdTlfWko1SUo3YjNWak9TNU85NW8ycWJQcTNqcGlvalRDQQ?oc=5",
       "source": "Reuters",
@@ -441,17 +463,6 @@
       "summary": "Argentina sanctions four more companies, funds over Falklands oil project Reuters",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Beetaloo turns final corner in NT gas production push",
-      "link": "https://www.smh.com.au/business/companies/beetaloo-turns-final-corner-in-nt-gas-production-push-20261204-p61jx4.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-12-04T03:40:50+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Beetaloo Energy is closing in on maiden NT gas sales early next year, with its Carpentaria gas plant substantially complete and $94.7M in available liquidity.",
-      "topics": [
-        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -788,17 +799,6 @@
       ]
     },
     {
-      "title": "UBS Faces Fresh Scrutiny Over US Bank Charter After Fine - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQX0VyUVBhY1BNZHZ5VzZIUmtPS1pVd19FSHlqeUs0VGxyd29IUGo4bFNfTlprSllWSEF2bFlRS2hWbktrS09BNHpLY2FTajQ1MTRnR2Y2aW9vT3pfZHo3dk9jd0FDcTJLeEZXNXQ4cld4ZUx1bXMwSDlUbUhxTGJ6VmZ0WGV4THl1VUZ0cUFjZU1KZTlhb2xuWTB3RlBWNTFIVm0wVkVLZmwwbERxRnVLNU83T2U?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-02T18:51:06+00:00",
-      "display_date": "Dec 02, 2026",
-      "summary": "UBS Faces Fresh Scrutiny Over US Bank Charter After Fine Bloomberg.com",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "APRA to launch ‘AI war games’ on finance sector to test readiness - The Australian",
       "link": "https://news.google.com/rss/articles/CBMimwJBVV95cUxPYmFwX2Jzd0hhRmZ6LUwtLUs2bmZhMFpsVEN1em43R2h0UkxPTGI3QWdMc1B5NFlfdjBPbjBYS3Q1ckNLWERUSHh3NFU0bGN1VHdQWW1WZVhIelhFMkRQUmg0Ukk4OHMwWkU2WUtZeVNfTUpTUUpvQmpfdXlPNmpKYlFyd2dpZ0IwYnhlTnl1WFZScXlPS0NaS3BTbDE1X2t3MWQ0eGtPbVJqcEZ0QVEtbXhnNm43TkZoc1VMcW1WUDdkQ2JQN29vTm5BUXlZQ0cwdTNrN0VOTC1pZUQtWE5GVU13NkxGVGhzdXZ6ak85NlJfbEctb2h1bEIwaTRHLUJMVHlUazJXbGJVTXl5Nml0VXZXNk5DVXIydnRJ?oc=5",
       "source": "The Australian",
@@ -888,17 +888,6 @@
       ]
     },
     {
-      "title": "Former NFL Player Warren Sapp Arrested on Charges of Trespassing and Battery - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxQMWFUcUthLXhJQjhtbzFzblRDdUFWVGQ4N3dEbGdEQW9OWVJuYjg2V0MxRm9IcnJQVFFad21tVmpuS181MjZ3cjM3MW9rYWtrdG50ZFJfWkE0UWVSa2FTUzhLTFU1bDBCeWZtWEVVNll3a1VZd1BTMDFmdEpGLWpHRHMwYWRvcTRqbm4tV1dHb1JsSzVJckVnYl9TUERMOXdTRTFLRHMtZTRydnlCQ2hsZ1k0SkNrV1g4OTFCblFhOVBiTm5nVkR4ekl2LVczZW9FbUQxc3JTYXZZOVV0X1ExUWVBTHdfY2Nt?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-02T12:10:49+00:00",
-      "display_date": "Dec 02, 2026",
-      "summary": "Former NFL Player Warren Sapp Arrested on Charges of Trespassing and Battery The Australian",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "Compliance & Risk Lessons From DOJ’s First FEPA Case",
       "link": "https://www.corporatecomplianceinsights.com/compliance-risk-lessons-from-doj-first-fepa-case/",
       "source": "Corporate Compliance Insights",
@@ -949,17 +938,6 @@
       "date": "2026-12-02T10:01:00+00:00",
       "display_date": "Dec 02, 2026",
       "summary": "A rapid expansion of claims management activity since 2024, fuelled by significantly increased sums of funding and online marketing, has exposed weaknesses in the market. These weaknesses have been exploited through widespread poor practice, undermining effective competition and ...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Italian Regulator Approves Intesa’s Takeover of Monte dei Paschi With Conditions",
-      "link": "https://www.wsj.com/business/deals/italian-regulator-approves-intesas-takeover-of-monte-dei-paschi-with-conditions-63d4edb4?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-02T09:45:00+00:00",
-      "display_date": "Dec 02, 2026",
-      "summary": "The regulator imposed conditions after finding that the deal could significantly impede competition in some local markets.",
       "topics": [
         "Regulatory Change"
       ]
@@ -1094,17 +1072,6 @@
       "summary": "The Office of the Comptroller of the Currency (OCC) today announced that it is reducing rates in its general assessment, independent trust, and independent credit card fee schedules by 25 percent for Calendar Year 2027.",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Top Wall Street Regulator Nominees Advanced by Senate Panel - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNYXp5QkQ5a3ZSWmdSY25EanEwRkpBanZwVElaeFpMT0dVZDNpbDhPbDhZMGdmSGJBMV95SDNvWWtMUl9QOVNuRXdrUGxBWF9EeE5zQmNZSENvMnNreks0Y0g0RmE4Wm5NZm82UU9scnEzU0VtNTdkRHBFRzhNNnpHaTlGc3FVeGtiVHVVdjlYLXEyTTV1ajRfTFBoaC12RGhHMWs5Ui1FMTUxaGIzRWpJ?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-01T19:36:33+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "Top Wall Street Regulator Nominees Advanced by Senate Panel Bloomberg.com",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
