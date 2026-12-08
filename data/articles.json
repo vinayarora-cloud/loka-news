@@ -1,7 +1,172 @@
 {
-  "last_updated": "December 07, 2026 21:22 UTC",
-  "total_count": 207,
+  "last_updated": "December 08, 2026 09:42 UTC",
+  "total_count": 214,
   "articles": [
+    {
+      "title": "Thyssenkrupp Shares Slip After Guidance Disappoints",
+      "link": "https://www.wsj.com/business/earnings/thyssenkrupp-slips-to-net-loss-despite-flat-sales-e199b8da?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-08T09:13:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "Thyssenkrupp shares fell after the German industrial company swung to a net loss for fiscal 2026 despite flat sales and posted guidance that disappointed the market",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Woolworths cyber breach escalates as Auspost says it’s also been hacked",
+      "link": "https://www.smh.com.au/business/companies/woolworths-shuts-down-online-shopping-further-breach-suspected-20261208-p61kr1.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "source": "The Sydney Morning Herald",
+      "date": "2026-12-08T08:46:48+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "The supermarket giant has shut down its online shopping network nationwide after detecting that hackers had breached more systems than first thought, while Australia Post announced on Tuesday evening that about 5 million customer records had been accessed.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Woolworths chief executive speaks about hack",
+      "link": "https://www.smh.com.au/business/woolworths-chief-executive-speaks-about-hack-20261208-p61kus.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "source": "The Sydney Morning Herald",
+      "date": "2026-12-08T06:30:05+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "Amanda Bardwell discussed the breach after the chain took its website offline",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Coles and Woolworths underpayment dispute could take years to finalise",
+      "link": "https://www.abc.net.au/news/2026-12-08/woolworths-coles-underpayment-federal-court-case/107469476",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-08T05:25:37+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "The litigation case affects almost 30,000 supermarket employees who claim their annual salaries did not cover overtime, penalty rates and other entitlements.",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Metrics-owned group behind Rockpool fined for late financial filings - AFR",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxNd2FuVmRDQkJqWDNOMjRyZTZoZFhDTzRaWjdQQ1MwNjVjQXFSS2Nja2piLThESUV0Nk5FMnJVNUZQdGlmQnFoRFZXV18zZUxYb2ZUTlZrQ1RndHlNY1JFUU5OUTRDUWxWbTRuMmZ2OEpiTnAzMmtiRkM4azZwSlgwY19lOVE1SzhFeGlFV0tVZjZ0OVJfcVFYYTNYa1YyUTNtY3VtWGV5R0xvOVo1eGJ1azJLSWtRb3FlVWpGZWhVU1JsUEdtZ2dUVWt6REFGUQ?oc=5",
+      "source": "AFR",
+      "date": "2026-12-08T05:21:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "Metrics-owned group behind Rockpool fined for late financial filings AFR",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Woolworths shuts down online shopping after second cyber-breach - AFR",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQbmtqMWpRLUVKeDMwVFprRFU2Wm12Zk9VWXJDQS1tNV9nZV9JdllxbjFUUWR4dVM2b1JUNEpEdkg4M0tlMVltZ2xtTXBkdW5meldFQmY0RXVoZkZ0VV9hVjlsb0lzT0tLdE5VaER1LVFaQ1BDUHpYS0NEd2h0SnNwbjNNVFQ5UG5ncDlQXzFFLTlGQkVyYWFRMWFHUGcwaU93bGVoSzhyTmk2WU5idHhuaEhtM3h1Mms?oc=5",
+      "source": "AFR",
+      "date": "2026-12-08T04:30:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "Woolworths shuts down online shopping after second cyber-breach AFR",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "‘Highly insulting’: News24 pinged by watchdog for airing Islamophobic comments",
+      "link": "https://www.smh.com.au/business/companies/highly-insulting-news24-pinged-by-watchdog-for-airing-islamophobic-comments-20261208-p61kp6.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "source": "The Sydney Morning Herald",
+      "date": "2026-12-08T02:56:13+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "The media regulator said the interview guest directed highly insulting statements at Muslims and Islam, and used discriminatory stereotypes.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Car giant hit hard by new Aus privacy laws - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdjNHT1NFRG5ReXptZ08xZ19RazJGNG0wRTJwRi1FNTNKOF84cnp6Q1ZHQXF0cGpacjRlcUtIbGFnUEZxMmRaVGx1UHQ3TnI4ZDgzTVA2LVk4NTJIMDNDUm04SlVYdjZ1YnJSTTVJVEdndFgtQW5JM1g2SUwtbHM0VEJ6LXh2TXNiZlhSb0N4TE1JYkFIakRWVkxGRlJIS0t2TXM3cGhzbXUtMXNUTFQxWEVfaG5xdDB0VXkwWTlaczdXRW5nUjlFVHA3RlJDQQ?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-08T02:42:26+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "Car giant hit hard by new Aus privacy laws The Australian",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
+    {
+      "title": "Excite expands law enforcement deal - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUEEwdjZTenpiY3h1d3pWVTlTRVI2Mlc2MDBFeWZDZEcwYTM1NExGZWF4YzJXRC1JRHRIcG90OEJ5RlY3allabTdjRWotdUszUG54ZHUzWm5zckh4THBubkh0Q1QtN1A5N0hveVQ1cjVCVUxwOTQ3REwyNlhUTDNzb3RnNnBpellXMkVteUpFR3h3WU5EOGlXZUN0enBZRjRHbW1GVE5WNlhmYnh1U2s4ZF96VGpBQ3hlSk1jTnMzU0ppcVpaZHJBcFYzODVFZUhwVVk1RW0xWnBHTzRReFFFcTUxSkJNbllLdFFKMjNjUVJoWk9kaGU3ak9yVTRNQ1Q0QjlFYzl5LXNiUkUyQVVvNWNQNA?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-08T02:08:28+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "Excite expands law enforcement deal The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPbE5VT01ia0hHVm0wbV9JVGdab184SDZLclVJZVlzQUlmZkZubUhOeHFHWEFMa0lPWWRONncwSjRVMXVBeXdHcWF6ZEtWeVVMVGk4dkoxdmN0eFlHc0hwWEN2MHo2TklWSm5yVVhGZmFhSUFCS2hLQWNEZmNfOVVzRTE5enpqX1dkTWh3MWp4Yi1yRk0zTDg0Z0N1clY0bmMxdG14dnNVTGV4THZiT0V3cFJya2pIRnNlU1Y1clB3VWxfTFcxRjZ0Zw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-08T00:08:18+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "US removes 8 Iran-linked tankers from sanctions list, appearing to clear the way for scrapping Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Blanche defends Nvidia compliance program, blames third parties for chip diversion",
+      "link": "https://www.complianceweek.com/technology/blanche-defends-nvidia-compliance-program-blames-third-parties-for-chip-diversion/",
+      "source": "Compliance Week",
+      "date": "2026-12-07T22:53:37+00:00",
+      "display_date": "Dec 07, 2026",
+      "summary": "US Attorney General Todd Blanche defended Nvidia’s compliance program Sunday, saying the Justice Department has no evidence the company is violating the law and calling Nvidia a “good corporate citizen.” The post Blanche defends Nvidia compliance program, blames third parties for...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "What lessons can CCOs learn from recent IT outages?",
+      "link": "https://www.complianceweek.com/uncategorized/what-lessons-can-ccos-learn-from-recent-it-outages/",
+      "source": "Compliance Week",
+      "date": "2026-12-07T22:21:34+00:00",
+      "display_date": "Dec 07, 2026",
+      "summary": "The recent Microsoft outage that prevented users worldwide from accessing Outlook email or conducting online meetings via Teams has shown how heavily companies depend on a handful of major IT providers—and how poorly prepared they are to manage disruption when a key service provi...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Freedom Holding built on a massive fraud, SEC alleges",
+      "link": "https://www.complianceweek.com/regulatory-enforcement/freedom-holding-built-on-a-massive-fraud-sec-alleges/",
+      "source": "Compliance Week",
+      "date": "2026-12-07T21:34:48+00:00",
+      "display_date": "Dec 07, 2026",
+      "summary": "Broker-dealer Freedom Holding Corp. and its chief executive owe customers almost $4 billion for trades the company never executed, the SEC alleged Friday. The post Freedom Holding built on a massive fraud, SEC alleges appeared first on Compliance Week .",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Jury finds MLB pitcher Emmanuel Clase guilty of rigging bets - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPTVRvZVgxdll2TWdwQ09iREo5ZmxOUHhtaG94LTRJMFg1UVVlMUFTQ1ZqTVhreGs0REVuNmZiT3oyWDNpVFhhTXkwbFZ3Qm5jSVRoaUVYRWIwdHQ1Q1FXamJFYVVzUUpCZnluMUk1SmpRY3BvbmZoUFVOV2N4d0RPc3JmNU56VEFLM0c5N0xfNmJCRHJxSVd0ZTRPTDRTQnoyblQ4NmFVS05hSllu?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-07T21:27:53+00:00",
+      "display_date": "Dec 07, 2026",
+      "summary": "Jury finds MLB pitcher Emmanuel Clase guilty of rigging bets Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Founders of Uncle Nearest Whiskey Brand Charged With Fraud - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUJ1SWV3cUJfOUhOdnBmUTNfUVptS0FRWGhQUjZ5X0ZhXzl4a1FvUEQxb21ZSE0yUWZfLUF3Q2JaQmFwS3htMFplVWJlVS1JNWVnT1VJLUx6WDRhQ0pPZmJvdE12cUZTWmdsNDNKWGtlQnVraksxV3lWRjlfRU9mSVoxZW5KWnpuUU9XOWpjOWxXYzVOOU5EbUtneW1pY1VOOEdyZG9oOEFKaTIwTFE?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-07T20:07:29+00:00",
+      "display_date": "Dec 07, 2026",
+      "summary": "Founders of Uncle Nearest Whiskey Brand Charged With Fraud Bloomberg.com",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
     {
       "title": "Binance's chief regulator says it is reviewing exchange's governance and outsourcing after hack - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPeEhrNEw2M1FIa0RVNzV6dkRMT2pOa0Z5Um9FOE16V3VmeE1NUUFybzFmTjdvdG1QZUdHeWtYcDZ5Ym1PNFFTbFJuUk9RUEZKa2tpQWNEWjBtNlNIRlZFa2tRQnhYOUtEbW5TYXFmbzhvQXpqZjlORC1XRnVVT0NkQTNZUXZmZ1pxVmRpLU1ucUY5R1h2NjYwQk93YWFUMjVvMzI3SExLMHotQVBWcjFGRUhGNkY3MHhZVWMtTEk1OEVtT1hKZlg1U3R5QQ?oc=5",
@@ -158,6 +323,17 @@
       ]
     },
     {
+      "title": "Israel must prevent more sanctions and cut debt, central bank chief says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWt0dExlbjd0NWNGZVVmVzRMYnZxUkdYNjFtRVFONDJSUGlJUE9LaldWV2NsUzY0ZzBJRWxJUzlzQ3d2YTBUQmpCZTNXWk5rbGthZ2taa2xCZDFyTkZGNjVSTVpuYUVDcGJXUThjT2VUcV9nMTZBU0NjVV9VdmY3QnA2OGxkbjBCdTFlZTR2dndSYWhVaGpBbUJ6QTc1MGFZQ0FMYWdmNko5QXhpTVZsVFltY3U2LTZNWHJxb0Rn?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-07T11:52:43+00:00",
+      "display_date": "Dec 07, 2026",
+      "summary": "Israel must prevent more sanctions and cut debt, central bank chief says Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
       "title": "EU Commission Launches €5.2 Billion in Funding for Clean Tech, Industrial Decarbonization Projects",
       "link": "https://www.esgtoday.com/eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects/?utm_source=rss&utm_medium=rss&utm_campaign=eu-commission-launches-e5-2-billion-in-funding-for-clean-tech-industrial-decarbonization-projects",
       "source": "ESG Today",
@@ -202,34 +378,12 @@
       ]
     },
     {
-      "title": "Woolworths customer data appears on the dark web after hack",
-      "link": "https://www.smh.com.au/business/companies/woolworths-customer-data-allegedly-published-in-dark-web-ad-after-hack-20261207-p61kek.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-12-07T01:56:29+00:00",
-      "display_date": "Dec 07, 2026",
-      "summary": "Police have launched a criminal investigation of the breach that exposed up to 14 million customer records.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Waymo’s Robotaxi Rollout Is Losing Momentum",
       "link": "https://www.wsj.com/business/autos/waymos-robotaxi-rollout-is-losing-momentum-df25e809?mod=pls_whats_news_us_business_f",
       "source": "Wall Street Journal",
       "date": "2026-12-07T01:00:00+00:00",
       "display_date": "Dec 07, 2026",
       "summary": "The suspension of highway service nationwide, a federal investigation and a Washington, D.C., setback show its technological and regulatory obstacles.",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "No credit, no power: Families losing electricity in 40C heat",
-      "link": "https://www.abc.net.au/news/2026-12-07/nt-remote-residents-prepaid-power-disconnections-40-degree-ban/107459322",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-06T21:00:33+00:00",
-      "display_date": "Dec 06, 2026",
-      "summary": "Many NT residents required to prepay their electricity are struggling to keep on air conditioners as costs rise. Advocates want a \"do-not-disconnect\" policy on days over 40C.",
       "topics": [
         "Regulatory Change"
       ]
@@ -312,12 +466,12 @@
       ]
     },
     {
-      "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow - Bloomberg",
+      "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdF9PMDdmYjFWS0g3aWROXzFCemRSS1hQSnIyM1gzY0d5SE0zdWRUc2ktMXJKYTUxQmtxMzBpR1R0ekpJN3UtOVBxd01GejVZM0RrUzg4TGNHcVpmRWEteVRvLWQ3a0VBZ2o4R1hwV19iaU1mVWJ0aFJIMFlzSFNuTEx4OWt2RkJOUE0wTThUc2sySG5aeW9FRnhGYmpQNTNHZnlWeWN1aUpwUXNORFZB?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-04T21:42:09+00:00",
       "display_date": "Dec 04, 2026",
-      "summary": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow Bloomberg",
+      "summary": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow Bloomberg.com",
       "topics": [
         "AML & Sanctions"
       ]
@@ -461,17 +615,6 @@
       "date": "2026-12-04T14:40:07+00:00",
       "display_date": "Dec 04, 2026",
       "summary": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Oil trader Mazzagatti sentenced in Milan for money laundering - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPbUxOelBFenQ0LWNkT3Q4UEllYUtwYUt1U1U2bDA2LVQyNU5YbEtwV2xxYXBwZlNCLTBoWnM5VHBMVlJESnVPSnRQRmxHOGw4T0tyQXIzMzRVTzFnN0wxemlVRkstZlZEUzAzRmhwMU1tb0U1Y1J0RXJ0UVEtQXdhSHFJa2JPYnZ6VXZzZW5QZXFqS3dXZXlORlRTYTVBcFNEeGtUVTlDZHp0WTQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-04T14:38:38+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Oil trader Mazzagatti sentenced in Milan for money laundering Reuters",
       "topics": [
         "AML & Sanctions"
       ]
@@ -673,28 +816,6 @@
       "date": "2026-12-03T22:04:23+00:00",
       "display_date": "Dec 03, 2026",
       "summary": "BMW North America has agreed to pay $23.7 million to settle allegations it intentionally skirted customs duties, the DOJ said Tuesday. The post BMW pays $23.7M to resolve customs allegations appeared first on Compliance Week .",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "New BIS rule targets AI chips flowing to China through third countries",
-      "link": "https://www.complianceweek.com/regulatory-policy/new-bis-rule-targets-ai-chips-flowing-to-china-through-third-countries/",
-      "source": "Compliance Week",
-      "date": "2026-12-03T21:41:04+00:00",
-      "display_date": "Dec 03, 2026",
-      "summary": "The US Commerce Department’s Bureau of Industry and Security announced new export controls last month, targeting advanced AI chips and restricting their potential diversion to China through third countries. The post New BIS rule targets AI chips flowing to China through third cou...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Former Petrofac executives in court for bribing UAE officials to win $3.4B in contracts over six years",
-      "link": "https://www.complianceweek.com/middle-east/former-petrofac-executives-in-court-for-bribing-uae-officials-to-win-3-4-billion-in-contracts-over-six-years/",
-      "source": "Compliance Week",
-      "date": "2026-12-03T19:24:42+00:00",
-      "display_date": "Dec 03, 2026",
-      "summary": "Two former senior executives at energy services company Petrofac have gone on trial in London, accused of paying $23 million in bribes to win $3.4 billion in contracts in the UAE. The post Former Petrofac executives in court for bribing UAE officials to win $3.4B in contracts ove...",
       "topics": [
         "Regulatory Change"
       ]
@@ -910,17 +1031,6 @@
       ]
     },
     {
-      "title": "Medical device company pays $53M to settle kickback allegations brought by whistleblowers",
-      "link": "https://www.complianceweek.com/top-stories/medical-device-company-pays-53m-to-settle-kickback-allegations-brought-by-whistleblowers/",
-      "source": "Compliance Week",
-      "date": "2026-12-02T15:21:32+00:00",
-      "display_date": "Dec 02, 2026",
-      "summary": "The U.S. subsidiary of a German medical device company has agreed to pay $53 million to resolve allegations first brought by whistleblowers that it paid kickbacks to hospitals and providers, the Department of Justice (DOJ) said Monday. The trouble started for Karl Storz Endoscopy...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "Lawmakers Probe Data Security at ID Verification Firms",
       "link": "https://krebsonsecurity.com/2026/12/lawmakers-probe-data-security-at-id-verification-firms/",
       "source": "Krebs on Security",
@@ -1051,28 +1161,6 @@
       "summary": "Today the CFPB announced the release of five new family activities designed to help parents and caregivers talk with children about saving, investing, and planning for the future through tax-advantaged Trump Accounts.",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Morgan Stanley Avoids Fine, Gets SEC Censure for Reporting Lapse - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQT3dLR2t4UHc5SjlCcE42MEhmczNnd2dZcGVFRWM0SVlTcllneTJpSUxvbVNjU2lyTEloa25LbmV4M3ZPMjdvRE9Ed1VTT0FuQmFfZVVaWmhCaGR4eEF3a3Blb1BmUGJYS09fWVlrbVo0dVVDSnFLSHp5V01ReXlhX184NEQwVUo3RlhnWS1aenN4VXVmcTVINGVFOVBnNFN6MXFDVGxOcEs1aFhXUnV2MjM1X2Q?oc=5",
-      "source": "Bloomberg",
-      "date": "2026-12-01T23:36:11+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "Morgan Stanley Avoids Fine, Gets SEC Censure for Reporting Lapse Bloomberg",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "US Senate committee advances Trump picks for Wall Street regulator - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZndfXzQ0VkE2a013MG5iU0pJczdyVXlFcy1zelFyTkU0bmpwZC15d2hwWGNod1psNGRpUXhFRXlvTFZ3WWdpSFhPLXBkdDIzNXY3TV9BYzVxdlI4ZlhraTlqWVhIbjBuN2tRNDNZZFU0Z19FNHh2bjJiYlowS0o5azA2ajNmMXNlcTF1WTBBR3MzU3lrbHdJblhkNTlwSUwwNDZDdzQwa2VMWE40RWxvYTF3emVGUQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-01T22:30:38+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "US Senate committee advances Trump picks for Wall Street regulator Reuters",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -1249,17 +1337,6 @@
       "summary": "Nvidia puts new compliance chief under CEO Huang, raising governance concerns Reuters",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Samuel Holdings - Cover letter to corrective Form 604 (ASIC vesting) (DLA 2.12.26) - AFR",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNaHRoVUtaMzJPOWt3Sklkb3hpUEw4Y1VENFQ5UlNLX0U4aHlPM0s0VDlxVzFtV2c1VVdfLWU4N3lJR19sVjQ2Y3J0d3g3VnIxRjFuanZyaWNyTlRyUlV3SHVXRXRVQk0zRExUQk5tNF9ocmZKVmZYcDRmYmd5SnNaUkotNVU2a3VRWW9rS1lvVQ?oc=5",
-      "source": "AFR",
-      "date": "2026-12-01T08:00:00+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "Samuel Holdings - Cover letter to corrective Form 604 (ASIC vesting) (DLA 2.12.26) AFR",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
