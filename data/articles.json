@@ -1,16 +1,376 @@
 {
-  "last_updated": "December 10, 2026 02:20 UTC",
-  "total_count": 222,
+  "last_updated": "December 10, 2026 19:12 UTC",
+  "total_count": 218,
   "articles": [
+    {
+      "title": "GRC Business Roundup: Caseware, Incode, LeapXpert, Sirion & More",
+      "link": "https://www.corporatecomplianceinsights.com/grc-business-roundup-caseware-incode-leapxpert-sirion-more/",
+      "source": "Corporate Compliance Insights",
+      "date": "2026-12-10T18:46:57+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "The business of GRC is ever-expanding, GRC technology is one of the fastest-growing segments in enterprise software, and compliance professions are rapidly evolving. Here’s the latest from across the industry. New products & platforms Caseware, an AI platform for assurance and fi...",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Investors Back Directors at Record Rate, but Committee Chairs Feel the Heat",
+      "link": "https://www.corporatecomplianceinsights.com/news-roundup-december-10-2026/",
+      "source": "Corporate Compliance Insights",
+      "date": "2026-12-10T18:39:55+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Plus: Communication with compliance teams a struggle for tech leaders The post Investors Back Directors at Record Rate, but Committee Chairs Feel the Heat appeared first on Corporate Compliance Insights .",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "See how much of your personal information is available online",
+      "link": "https://www.abc.net.au/news/2026-12-11/data-breaches-your-identity-interactive/107483892",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-10T18:30:45+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Millions of Australians have been caught up in data breaches this week after cyber attacks on several major brands. Here's how much of your personal information is available online.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Justice Dept. Plans FCPA Ramp-Up",
+      "link": "https://www.radicalcompliance.com/2026/12/10/justice-dept-plans-fcpa-ramp-up/",
+      "source": "Radical Compliance",
+      "date": "2026-12-10T17:35:54+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Brace yourselves, compliance officers! The Justice Department is hiring more FCPA prosecutors — like, nearly doubling the team in weeks to come, with even more hires after that — and plans to put those people to use in 2027 with a stepped up pipeline of cases, according to the Ju...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Mars, Danone Launch New Program to Reduce Emissions from U.S. Dairy Supply Chain",
+      "link": "https://www.esgtoday.com/mars-danone-launch-new-program-to-reduce-emissions-from-u-s-dairy-supply-chain/?utm_source=rss&utm_medium=rss&utm_campaign=mars-danone-launch-new-program-to-reduce-emissions-from-u-s-dairy-supply-chain",
+      "source": "ESG Today",
+      "date": "2026-12-10T16:38:40+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Snacking, food and pet care products provider Mars and food and beverage company Danone USA […]",
+      "topics": [
+        "ESG & Sustainability",
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "IFRS Publishes Comparison of Proposed ISSB Nature Reporting Requirements and TNFD Recommendations",
+      "link": "https://www.esgtoday.com/ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations/?utm_source=rss&utm_medium=rss&utm_campaign=ifrs-publishes-comparison-of-proposed-issb-nature-reporting-requirement-and-tnfd-recommendations",
+      "source": "ESG Today",
+      "date": "2026-12-10T16:27:07+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "The IFRS Foundation announced the publication of a new document comparing its International Sustainability Standards […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-113.html",
+      "source": "Office of the Comptroller of the Currency",
+      "date": "2026-12-10T16:00:01+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework WASHINGTON - Comptroller of the Currency Jonathan V. Gould issued the following statement today regarding the final rule to modernize the regulatory capital framework for banking organizations of all size...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Agencies Issue Final Rules to Modernize the Regulatory Capital Framework and Maintain the Strength of the Banking System",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html",
+      "source": "Office of the Comptroller of the Currency",
+      "date": "2026-12-10T16:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "The federal bank regulatory agencies today finalized a rule to modernize the regulatory capital framework for banks of all sizes. The rule streamlines capital requirements and better aligns them with risk while maintaining the safety and soundness of the banking system. The rule ...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Over 60% of Investors Expect U.S. Sustainable Investing Market to Grow Over Next 2 Years: Survey",
+      "link": "https://www.esgtoday.com/over-60-of-investors-expect-u-s-sustainable-investing-market-to-grow-over-next-2-years-survey/?utm_source=rss&utm_medium=rss&utm_campaign=over-60-of-investors-expect-u-s-sustainable-investing-market-to-grow-over-next-2-years-survey",
+      "source": "ESG Today",
+      "date": "2026-12-10T15:08:49+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "More than 60% of investors expect the U.S. sustainable investing market to grow over the […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Trump says he is looking at Epstein files enforcement bill - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnZDY1JxWEdjVzdGWV9KMzNnUzBtT1Y1UlpLNzhIMENtV2RudGhwSjFjU2NIZVlFdEx0bENMTmx2Q3piczZmS2NSZ3pYUDZ5dV9pUFdfYmdyak44TDJfT0FRa0Nnc3VqcFhycXYwbm5pTy03WVgwZ08tNVJZU0VKRDFMV3VCMmZCTFBFMFZNcVVQS1NIUW1jTWc0ZGxqS1o0TVE?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-10T15:01:05+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Trump says he is looking at Epstein files enforcement bill Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "SEC Proposes Amendments to Modernize Investment Adviser Recordkeeping Rule and Address Off-Channel Communications by Investment Advisers, Broker-Dealers, and Other Registrants",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-127-sec-proposes-amendments-modernize-investment-adviser-recordkeeping-rule-address-channel",
+      "source": "SEC Press Releases",
+      "date": "2026-12-10T14:57:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-10T14:38:38+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Bain Capital Signs SAF Purchase Deal with Delta to Address Travel Emissions",
+      "link": "https://www.esgtoday.com/bain-capital-signs-saf-purchase-deal-with-delta-to-address-travel-emissions/?utm_source=rss&utm_medium=rss&utm_campaign=bain-capital-signs-saf-purchase-deal-with-delta-to-address-travel-emissions",
+      "source": "ESG Today",
+      "date": "2026-12-10T12:53:51+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Boston-based investment firm Bain Capital and Delta Air Lines announced a new two-year agreement for […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-elizabeth-warren-sets-her-regulatory-sights-on-big-ai-586c9fc3?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-10T12:32:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Plus: Nvidia cuts Jensen Huang’s pay to $1 and China sees critical minerals as weapon against chip controls.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Systerel S2OPC",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-10T12:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Auth...",
+      "topics": [
+        "Cybersecurity Risk",
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Sungrow Logger1000A",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-10T12:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVS...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Dynon SkyView HDX EFIS",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-10T12:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView ...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-10T12:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-10T12:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: ...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-10T12:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / Dyna...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Sunhillo Sureline",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-10T12:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819, CVE-...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-10T12:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote ...",
+      "topics": [
+        "Regulatory Change",
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Copenhagen Infrastructure Partners Raises €2.5 Billion for Energy Transition Credit Fund",
+      "link": "https://www.esgtoday.com/copenhagen-infrastructure-partners-raises-e2-5-billion-for-energy-transition-credit-fund/?utm_source=rss&utm_medium=rss&utm_campaign=copenhagen-infrastructure-partners-raises-e2-5-billion-for-energy-transition-credit-fund",
+      "source": "ESG Today",
+      "date": "2026-12-10T11:54:04+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Energy transition infrastructure-focused investment manager Copenhagen Infrastructure Partners (CIP) announced today that it has raised […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "California Extends Corporate Climate Reporting Reliefs to Give Companies More Time to Prepare",
+      "link": "https://www.esgtoday.com/california-extends-corporate-climate-reporting-reliefs-to-give-companies-more-time-to-prepare/?utm_source=rss&utm_medium=rss&utm_campaign=california-extends-corporate-climate-reporting-reliefs-to-give-companies-more-time-to-prepare",
+      "source": "ESG Today",
+      "date": "2026-12-10T11:00:08+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "The California Air Resources Board (CARB), the regulator charged with developing and enforcing the state’s […]",
+      "topics": [
+        "Regulatory Change",
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Meta loses fight in EU data dispute, court confirms EU regulatory power - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXc5OFV5THlKSnU4N1hoSGlOSDc2d0xKWmdKLXBKRmVLaE1CdjZKdURkOXhWM1RGRUduT2dDazBSWjBLSFR1X2ZraEpyY01tLTU5Z3BHRDZUVmhjQklEcWVOZXZhSHlUNzZ0X3Y0SFhRNThXbS12X3UtTC0tc3RBaHZlZ0lpTFFMSXYzTGhrWFJCaEdMbVlYZ1RiWDRzVVJoekROOVZB?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-10T10:43:58+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Meta loses fight in EU data dispute, court confirms EU regulatory power Reuters",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Hong Kong's ICAC charges Guotai Junan banker, wife and two others with money laundering - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS2p4WmJUZEJkSi1yeDBaXzB1aFZnYzN0NG9kdFVXdGZQRHBpenFnTHlnX3NVUHZhYWR4LVBpSkRsYi1GZk5YNV8zZ0tKbDNwS0hvMkZZaGNSRXZkYnNfY3lLTF85T05YRGFZTVBqWjFPdnFVQkZYT3pVc1RQczM3azRYV1JKVlUxTUtCNHBPdzNNWW4yS0Q4SEluS2xENFljZWVFTm5MSnE5N2hHS3FPRmJBNHRwemlfaERzUXZiZkU?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-10T10:36:30+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Hong Kong's ICAC charges Guotai Junan banker, wife and two others with money laundering Reuters",
+      "topics": [
+        "Enforcement Actions",
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Making fca.org.uk simpler, clearer and easier to use",
+      "link": "https://www.fca.org.uk/news/blogs/making-fca-org-simpler-clearer-and-easier-use",
+      "source": "FCA UK Regulatory News",
+      "date": "2026-12-10T10:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "People come to fca.org.uk with a job to do, whether that’s applying for authorisation, accessing My FCA, or understanding our latest rules and guidance. So the information on fca.org.uk needs to be clear, easy to navigate, and straightforward to act on.That’s why we are constantl...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Hack attacks raise ASIC, APRA, ASD alarm - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMkI0U2FqYWJDNE1XTm44TmRCbmRYNFJRQzA3QUROV2I4ZC1VTjlkQTlEUmI5b01sNWx3UkVwWENtVDdNWEE2Q1pHQno4X3dhVl9qRmVCOXBFSmpwaWVKSmpxVnJDQ1NpQ1BseF8zQ2tucC1kZ3ZHOVlPZ0sycGdmSWpOWXlTemYtVlRVT2RDb3k4Yms0ZmxuVUYyWkZELU9jN3JtY3IxNEhHXzZvSC1uUkNTTTVhMXlNZHN2NUxtaGlHUG5hZ0ZrLTdLSXVLbFRMWl9VMUNDOHZKY1pZV09YWkEyV3F5eVJRUVpsa0piWFozY0JGX1JESFFCakg?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-10T09:38:21+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Hack attacks raise ASIC, APRA, ASD alarm The Australian",
+      "topics": [
+        "Enforcement Actions",
+        "Regulatory Change",
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Australians share unease about digital reliance amid cyber attacks",
+      "link": "https://www.abc.net.au/news/2026-12-10/cyber-attacks-australia-growing-unease-about-digital-reliance/107483870",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-10T08:01:34+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Australians are bracing for more cyber attacks after a wave of recent hacking incidents, as consumers consider measures like opting out of rewards schemes or getting out a \"lump sum\" of cash to avoid online transactions.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Banks, super funds and insurers called to emergency cyber attack briefing",
+      "link": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-10T03:15:57+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "The banking regulator and the corporate watchdog call corporations together for an urgent meeting to protect consumers from a wave of cyber attacks.",
+      "topics": [
+        "Regulatory Change",
+        "Cybersecurity Risk"
+      ]
+    },
     {
       "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
       "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
       "source": "Wall Street Journal",
-      "date": "2026-12-10T01:06:00+00:00",
+      "date": "2026-12-10T02:20:00+00:00",
       "display_date": "Dec 10, 2026",
       "summary": "The chip maker detailed a list of investigations, lawsuits and risk factors connected to the CEO’s conduct and other governance issues.",
       "topics": [
         "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "TikTok slapped with $364k fine as social media ban marks one-year anniversary - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdW43bjZQRDhMcm5IbW9SU01vUGV4VTJrNEZOMWZJZEpqY0VTb01ERkEybHFXVDB6aEs0bHdCZlQ4S1Vxb1ZZU1JoLVJtaHJIaVBHby0xbk1xakZhWlIyRDhOeWpUUm83Rm1kSjViOFpZb1JjbXpQRVNVSUpXNjg2TVRGczV4VmhNWWlmY2JuSTJxdGZ5UlNJN3ZXX25vS043NWRVcW9qeXhFS2NVVmc4T0dYSk55U09XcWdVZk94NlVfdWt6VkVlR3ZkY2hydURfTHI3cFJFQmttM0VGYmJNN1lmLWZrdlY4ajVYSlJBTmR1THZFZ2xLWTZWWkxndHlNc0hReQ?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-10T02:03:21+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "TikTok slapped with $364k fine as social media ban marks one-year anniversary The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "The chess kingpin accused of masterminding a $6bn fraud - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSW9wN1FPVlF3RTY5NG1wVHItY0xucm9yemFTWVM1VGFwUEhEU1JCNVFCZ21TcXRaenkzZklsUS1QTTlMRUtCaXI5SWpaME1aa0VsQVBwVFVUQkt3VUdSS2FQY3hBeFg2dDlzTHNKM1ByV1NSQW1XWWtKQkZGQnlRQjBWMXpqZkRpVHVoMDRZc0xFQ3UxVmRqM3JiSWk2R0tzdm93UWpLNFBYcFJZRjFEeVNoX3F1cWNna2I2RWVpUmMtOHlsdHJwRmozZThLc1VHd240enBORHlldGlXZDFseUp5QXBicjJQaGNTek11UDJzSGlGMnRxeElGa1Y1eS1L?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-10T01:38:40+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "The chess kingpin accused of masterminding a $6bn fraud The Australian",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -22,17 +382,6 @@
       "summary": "Weak controls, questionable compliance oversight, uncertainty about export security, lack of communication with the board and lawyers – the list of Nvidia’s problems continues to emerge. The post Compliance concerns accumulate as Nvidia delays filing accounts and Congress questio...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Miners lead ASX higher amid cyber crime jitters; Myer slumps, NextDC jumps",
-      "link": "https://www.smh.com.au/business/markets/asx-eyes-gains-wall-street-drifts-ahead-of-fed-decision-20261210-p61l96.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-12-10T00:25:52+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "The Australian sharemarket rose in early trade, shrugging off a shaky US market after the Federal Reserve’s interest rate hike and local concerns about the fallout from a spate of hacking attacks on some of Australia’s biggest companies.",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -81,6 +430,17 @@
       ]
     },
     {
+      "title": "Data centre giant's shares surge, several companies report cyber attacks — as it happened",
+      "link": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-09T20:01:53+00:00",
+      "display_date": "Dec 09, 2026",
+      "summary": "Regulators have called major entities to an emergency roundtable with the Australian Signals Directorate this afternoon.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "RBA calls on banks to bolster cyber-defences amid growing AI threat - AFR",
       "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeVJ4d2tqVExTMlJNQ0xSbktNdFROT2tSazRlZE16dU5NQlR3T3RJZVRya2JPYXFmSHQ2LW91MHpQWDhndy1nV1lTZ3c5aUxENWVWaXJwT0NLZm5tNXctTnl6dnRodEFLZ0JpVTJacHNzWm5kSzI3UjNqNlpqV3JZbmRLNnQxVGpoS2hkXzI0T2pfUVI2dy1iQXVqYl9hUlF2SXNPSmdabFpXcTR0dGtkQ1lpTEh5RVVXc2NQUmJ3d25iLUUtbkRiY3ZUM2s?oc=5",
       "source": "AFR",
@@ -111,40 +471,6 @@
       "summary": "ASIC threatens lenders over ‘disturbing’ debt collection practices AFR",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Millions of borrowers exposed to 'disturbing' debt tactics as cost of living bites",
-      "link": "https://www.abc.net.au/news/2026-12-10/millions-of-borrowers-exposed-to-disturbing-debt-tactics/107477986",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-09T18:00:00+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Cost-of-living pressures are expected to tip more borrowers over the edge where they risk falling prey to \"harmful\" debt collection strategies, the corporate regulator warns.",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Fresh fraud claims hit Albanese government's solar home battery scheme",
-      "link": "https://www.abc.net.au/news/2026-12-10/fraud-claims-solar-home-batter-program/107470154",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-09T18:00:00+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Tip-offs to the federal watchdog allege fraud and misconduct by installers using the government's solar home battery program as complaints to consumer protection agencies climb.",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Woolworths shoppers hit by scam emails as experts call for stronger penalties",
-      "link": "https://www.abc.net.au/news/2026-12-10/woolworths-shoppers-get-scam-emails-after-cyber-attack/107473208",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-09T18:00:00+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Consumers and cybersecurity experts are questioning whether more can be done to protect personal data after a string of cyber attacks against some of Australia's largest retailers.",
-      "topics": [
-        "Cybersecurity Risk",
-        "Data Privacy"
       ]
     },
     {
@@ -247,34 +573,12 @@
       ]
     },
     {
-      "title": "TikTok slapped with $364k fine as social media ban marks one-year anniversary - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdW43bjZQRDhMcm5IbW9SU01vUGV4VTJrNEZOMWZJZEpqY0VTb01ERkEybHFXVDB6aEs0bHdCZlQ4S1Vxb1ZZU1JoLVJtaHJIaVBHby0xbk1xakZhWlIyRDhOeWpUUm83Rm1kSjViOFpZb1JjbXpQRVNVSUpXNjg2TVRGczV4VmhNWWlmY2JuSTJxdGZ5UlNJN3ZXX25vS043NWRVcW9qeXhFS2NVVmc4T0dYSk55U09XcWdVZk94NlVfdWt6VkVlR3ZkY2hydURfTHI3cFJFQmttM0VGYmJNN1lmLWZrdlY4ajVYSlJBTmR1THZFZ2xLWTZWWkxndHlNc0hReQ?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-09T11:03:07+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "TikTok slapped with $364k fine as social media ban marks one-year anniversary The Australian",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "Aegon Asset Management Launches New Global Equity Income Impact Fund",
       "link": "https://www.esgtoday.com/aegon-asset-management-launches-new-global-equity-income-impact-fund/?utm_source=rss&utm_medium=rss&utm_campaign=aegon-asset-management-launches-new-global-equity-income-impact-fund",
       "source": "ESG Today",
       "date": "2026-12-09T10:58:01+00:00",
       "display_date": "Dec 09, 2026",
       "summary": "Aegon Asset Management (Aegon AM) announced the launch of its Global Equity Income Impact strategy, […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "Ares Acquires Stake in Copenhagen Infrastructure Partners to Expand Energy Transition Investing",
-      "link": "https://www.esgtoday.com/ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing/?utm_source=rss&utm_medium=rss&utm_campaign=ares-takes-stake-in-copenhagen-infrastructure-partners-to-expand-energy-transition-investing",
-      "source": "ESG Today",
-      "date": "2026-12-09T10:17:49+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Alternative asset management firm Ares and energy transition-focused investment manager Copenhagen Infrastructure Partners (CIP) announced […]",
       "topics": [
         "ESG & Sustainability"
       ]
@@ -291,17 +595,6 @@
       ]
     },
     {
-      "title": "Shoppers face uncertain wait as Woolworths supply chain comes under pressure",
-      "link": "https://www.smh.com.au/business/consumer-affairs/spiralling-woolworths-hack-fallout-hits-stores-phones-down-systems-offline-20261209-p61kvf.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-12-09T07:36:21+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Suppliers and staff are reporting delays and cancellations of orders to warehouses and stores as the government moves to reassure shoppers.",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "Millinium Capital Managers hit with licence suspension by ASIC - AFR",
       "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOczZKRTRGVkVjb0g4Vi1JYmpmTlNoYlZHUkRvQ3NsS1dPbVFURzZ4UnkxZGpZMkt0TDlMVHNzSVZuV01Va0xfTW1SaEZYRUFZUnF5Tmp4cTEwN29EeElKTmh4SWlXbE9qNTVfQV80NEdRSy1PbERtTHpjSkZXRUhFam83NjlwYzc3azFNMnA1WGt6WmNMcnhMOHdPY1RQcmlHRkRZaVpMdzFOWXhXWXNDY190czU5bnIwaVE?oc=5",
       "source": "AFR",
@@ -313,17 +606,6 @@
       ]
     },
     {
-      "title": "Cyber attack behind NAB online banking outage",
-      "link": "https://www.abc.net.au/news/2026-12-09/nab-online-banking-down-with-company-racing-to-restore-services/107481196",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-09T06:44:35+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "A distributed denial-of-service attack caused NAB's online banking outage, while two other big four banks successfully headed off similar attacks, the ABC understands.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Crime watchdog to consider if fraud focus sufficient in its country assessments - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVUJMSks0dnBWYzg4Q0w4bTV5RF84VEtkZXFqX0huVWxxQmt5MnBteTVuY21DMWppR3pxc3d0R2lvNnBSNi0zQmJiemFtYjhEU2RORjByejZzaTZEWTVrQUlSdFRvZmlIcy1EbnRTNHN1clExVFgwUC12RFpXQUppY2RhOVB2YlNKRlVFNWlCSFhDc20taUdpdlR2THpPMFUzZkJDa1JYT3dXN3lQQXRqZ3IydTFJXzhQOWlxRGNvOEJDekpRWUtTZA?oc=5",
       "source": "Reuters",
@@ -332,17 +614,6 @@
       "summary": "Crime watchdog to consider if fraud focus sufficient in its country assessments Reuters",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Woolworths CEO says cyber investigation in 'very early stages'",
-      "link": "https://www.abc.net.au/news/2026-12-09/woolworths-ceo-amanda-bardwell-fronts-media-on-cyber-incidents/107480740",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-09T05:49:51+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Amanda Bardwell says there is no timeframe for when the retail giant's online services will be restored, apologising to customers over the latest cyber incidents causing massive disruption to its operations.",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -376,17 +647,6 @@
       "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read ...",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "U.S. Accuses Chinese Executive of Helping Megaspeed Divert Nvidia Chips",
-      "link": "https://www.wsj.com/world/asia/u-s-accuses-chinese-executive-of-helping-megaspeed-divert-nvidia-chips-a3c366c1?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-08T22:46:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "Charges are first chip-smuggling prosecution since Jensen Huang’s affair with Alice Huang became public.",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -481,17 +741,6 @@
       ]
     },
     {
-      "title": "Warner Music Group Appoints Madeleine Smith as VP of Global ESG",
-      "link": "https://www.esgtoday.com/warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg/?utm_source=rss&utm_medium=rss&utm_campaign=warner-music-group-appoints-madeleine-smith-as-vp-of-global-esg",
-      "source": "ESG Today",
-      "date": "2026-12-08T18:06:30+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "Global music entertainment company Warner Music Group (WMG) announced the appointment of Madeleine Smith as […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
       "title": "Volkswagen Trims 2026 Sales View, Sees Job Cuts Weighing on Margin",
       "link": "https://www.wsj.com/business/autos/volkswagen-cuts-2026-view-10250e8f?mod=pls_whats_news_us_business_f",
       "source": "Wall Street Journal",
@@ -525,78 +774,12 @@
       ]
     },
     {
-      "title": "AIIB Signs $1.25 Billion Finance Deals to Back Decarbonization Projects in India",
-      "link": "https://www.esgtoday.com/aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india/?utm_source=rss&utm_medium=rss&utm_campaign=aiib-signs-1-25-billion-finance-deals-to-back-decarbonization-projects-in-india",
-      "source": "ESG Today",
-      "date": "2026-12-08T15:46:12+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "Multilateral development bank Asian Infrastructure Investment Bank (AIIB) announced that it has signed financing agreements […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "Canada to Miss 2030 Climate Target, Resets 2050 Net Zero Strategy",
-      "link": "https://www.esgtoday.com/canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy/?utm_source=rss&utm_medium=rss&utm_campaign=canada-to-miss-2030-climate-target-resets-2050-net-zero-strategy",
-      "source": "ESG Today",
-      "date": "2026-12-08T15:24:33+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "Canadian Prime Minister Mark Carney announced the launch of Canada’s new “Net-Zero Action Agenda,” its […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "UK private school fined for taking fees from jailed Putin associate - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMENFZ3JUbk45ODYxbTNVODhvN1h3cGdnWTh5dHRZcTdqOV80T3F2Vm5QVHB5Sy1RX0FjdWhtN29TbHg4SFJVbnVaeUFZSWJlcE1WVGRacGE0czdPMlhoUGpkajBUWTJFRFBJcWxoZzJ5UnRhY3g2akpEeWZOM01xUWpqUkQ?oc=5",
-      "source": "Financial Times",
-      "date": "2026-12-08T14:11:01+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "UK private school fined for taking fees from jailed Putin associate Financial Times",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
       "source": "SEC Press Releases",
       "date": "2026-12-08T14:06:33+00:00",
       "display_date": "Dec 08, 2026",
       "summary": "The Securities and Exchange Commission today proposed amendments to existing rules, as well as a new rule, to provide a comprehensive framework for the application of the broker-dealer financial responsibility requirements to tokenized securities and non…",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "HSBC to Apply Internal Carbon Price on Business Flights to Support SAF Purchases",
-      "link": "https://www.esgtoday.com/hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases/?utm_source=rss&utm_medium=rss&utm_campaign=hsbc-to-apply-internal-carbon-price-on-business-flights-to-support-saf-purchases",
-      "source": "ESG Today",
-      "date": "2026-12-08T13:32:35+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "HSBC, British Airways, Cathay Pacific and Shell Aviation announced the launch of a new two-year […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "EU Lawmakers Back Major Reforms to Emissions Trading System to Ease Pressure on Industry",
-      "link": "https://www.esgtoday.com/eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry/?utm_source=rss&utm_medium=rss&utm_campaign=eu-lawmakers-back-major-reforms-to-emissions-trading-system-to-ease-pressure-on-industry",
-      "source": "ESG Today",
-      "date": "2026-12-08T12:34:35+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "Lawmakers in the European Parliament’s Environment Committee (ENVI) adopted a position in a 45-31 vote, […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "How Regulators and Rules Standard Bearers Are Navigating the AI Economy",
-      "link": "https://www.wsj.com/cfo-journal/how-regulators-and-rules-standard-bearers-are-navigating-the-ai-economy-cc3d7564?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-08T12:21:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "Plus, carmakers race to avoid another semiconductor shortage.",
       "topics": [
         "Regulatory Change"
       ]
@@ -635,73 +818,6 @@
       ]
     },
     {
-      "title": "Siemens Industrial Edge Management Pro/Virtual",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditio...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens Mendix OIDC Provider",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemen...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "CEFALY Connected",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Eq...",
-      "topics": [
-        "Cybersecurity Risk",
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Siemens Mendix Runtime",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several af...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens Industrial Edge",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or n...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Schneider Electric Oracle Java SE and OpenJDK",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across diff...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Siemens Desigo CC, Siveillance Control",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
       "source": "CISA Cybersecurity Advisories",
@@ -724,12 +840,79 @@
       ]
     },
     {
+      "title": "Schneider Electric Oracle Java SE and OpenJDK",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across diff...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "CISA Malcolm",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-08T12:00:00+00:00",
       "display_date": "Dec 08, 2026",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.1...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Industrial Edge",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or n...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Industrial Edge Management Pro/Virtual",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-07",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary Siemens is currently assessing the impact of Java4Shell (CVE-2026-114938) on Industrial Edge. Please check your Industrial Edge Management (IEM) setup and the underlying hardware. For your system to be exposed to this vulnerability, all of the following conditio...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Mendix Runtime",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several af...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "CEFALY Connected",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-01",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to either take control of the active connection or impersonate a legitimate device. The following versions of CEFALY Connected are affected: Connected vers:all/* (CVE-2026-3414) CVSS Vendor Eq...",
+      "topics": [
+        "Cybersecurity Risk",
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Siemens Mendix OIDC Provider",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemen...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -793,7 +976,7 @@
       "title": "Excite expands law enforcement deal - The Australian",
       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxNUEEwdjZTenpiY3h1d3pWVTlTRVI2Mlc2MDBFeWZDZEcwYTM1NExGZWF4YzJXRC1JRHRIcG90OEJ5RlY3allabTdjRWotdUszUG54ZHUzWm5zckh4THBubkh0Q1QtN1A5N0hveVQ1cjVCVUxwOTQ3REwyNlhUTDNzb3RnNnBpellXMkVteUpFR3h3WU5EOGlXZUN0enBZRjRHbW1GVE5WNlhmYnh1U2s4ZF96VGpBQ3hlSk1jTnMzU0ppcVpaZHJBcFYzODVFZUhwVVk1RW0xWnBHTzRReFFFcTUxSkJNbllLdFFKMjNjUVJoWk9kaGU3ak9yVTRNQ1Q0QjlFYzl5LXNiUkUyQVVvNWNQNA?oc=5",
       "source": "The Australian",
-      "date": "2026-12-08T01:59:51+00:00",
+      "date": "2026-12-08T01:49:00+00:00",
       "display_date": "Dec 08, 2026",
       "summary": "Excite expands law enforcement deal The Australian",
       "topics": [
@@ -851,17 +1034,6 @@
       "date": "2026-12-07T21:27:53+00:00",
       "display_date": "Dec 07, 2026",
       "summary": "Jury finds MLB pitcher Emmanuel Clase guilty of rigging bets Reuters",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Founders of Uncle Nearest Whiskey Brand Charged With Fraud - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUJ1SWV3cUJfOUhOdnBmUTNfUVptS0FRWGhQUjZ5X0ZhXzl4a1FvUEQxb21ZSE0yUWZfLUF3Q2JaQmFwS3htMFplVWJlVS1JNWVnT1VJLUx6WDRhQ0pPZmJvdE12cUZTWmdsNDNKWGtlQnVraksxV3lWRjlfRU9mSVoxZW5KWnpuUU9XOWpjOWxXYzVOOU5EbUtneW1pY1VOOEdyZG9oOEFKaTIwTFE?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-07T20:07:29+00:00",
-      "display_date": "Dec 07, 2026",
-      "summary": "Founders of Uncle Nearest Whiskey Brand Charged With Fraud Bloomberg.com",
       "topics": [
         "Enforcement Actions"
       ]
@@ -1011,12 +1183,12 @@
       ]
     },
     {
-      "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses - Bloomberg.com",
+      "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ19VS0xlZ19xdUhWT2tONHJiQk1LaEM5V05MY3NoXzh4R3ZsQU9hLVo0VThzN1J5cFBBN3o2MlFLelRJQzJUUGZvR2VoejNFRnNidmoteS1tZHlBTEdsNmJVeFpJaWdzX3FteTl3a0VRVjhnbXIwUENDZFJVLXRUcnNlZG1kQTRkb3FVa1EwV0VwVllrTFJwSzhrbGRhVzZETWViSHluOUlteGFoU3c?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-05T00:57:00+00:00",
       "display_date": "Dec 05, 2026",
-      "summary": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses Bloomberg.com",
+      "summary": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses Bloomberg",
       "topics": [
         "Operational & Enterprise Risk"
       ]
@@ -1055,12 +1227,12 @@
       ]
     },
     {
-      "title": "Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions - Bloomberg",
+      "title": "Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWm5QMTd6ck81S0dCaFlRVnZlLUhfMzFYZ0RteXBXU09WSXdUOHpLQTVEVUJZUTVfMnpfR0ozLWxDUWpmU2FselFPVVhZdENHNXBYNWIzZFluTzdORTVnQ2FLak1FbWFoVDhTUTRVSjc1WGxxTEN3WjZIMEpxUTZLVldiX19ib3JmbjNibXhHYzUxQVN2aFpFUDIyVlNrdnJtWnJlSERDdzJiVW9BYVo1ZUpfaWJ6b0RLODEtY2ZlV2dOYXF5Wnc?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-04T21:13:25+00:00",
       "display_date": "Dec 04, 2026",
-      "summary": "Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions Bloomberg",
+      "summary": "Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions Bloomberg.com",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1074,17 +1246,6 @@
       "summary": "Comptroller of the Currency Jonathan V. Gould issued the following statement today about the Federal Financial Institutions Examination Council's (FFIEC) recommendation to make changes to the Uniform Financial Institutions Rating System, commonly known as the CAMELS rating system...",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Intesa clears last regulatory hurdle in Monte dei Paschi takeover bid - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdHNDRjZOeElOcU9UeE9uRWE2SnR0dFB0bV9jR0Q5RUFjeGRxazBRV0dGRXBpeGZwUno2b0dOdjFnNkZaX0VuMWJaVXpDNGd6cUNZUm1yUV9wN3ZKUV9aVnJiTVFyN1ptb01KcDhhdWNfajBrMDloeGJwN2d5ZHo2T2lHTV9BVmNpcG9hdF9qS0F1cHFYaVNfcm1sQlZwZFlrUEswVjlwNGdKRm5UVm5NVDZsSnJacmRqWGpr?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-04T20:27:50+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Intesa clears last regulatory hurdle in Monte dei Paschi takeover bid Reuters",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -1176,28 +1337,6 @@
       ]
     },
     {
-      "title": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPSk5Fa3BGRWdoNzlyZUdZOU8wZVdUZzBuUmVaVHJUcXFVdHRmZDhKSlNJTTdnakRuOTJVckEyWjJWYXltbnFEN0ZkVEp1VFNjRFF3cm5vbUo4ZGdyTlRLR25mMGp2eVBTbzM3Y1JVSTgzbExiMUVWZTdrT0I4VkczUV94c3V1a2dMdG5fOFhSODdiYUlMSTR0ZU8zeUpQY0dzVGNiQmI2Z0o0eGlqcENUQllwRW5HNjJPbUZvQnFEUE9Bcjg?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-04T14:51:22+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Nasdaq to pay $8 mln to settle US SEC charges over microcap IPOs Reuters",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxOMXZJbm1oTW5qcGtHRlpHRHc0WnBqNmFSZDViOVZILU5aYk1TZENxeU04VVBLTFV0UW9uWEhydGZrVklKRm9seUlVZVRoYUxpUUo3X3BGSEdQbmdyWEQxUVJ3aHhOaUZEblhOMGVqbXJWVk5pbFNIdWo4SlFnbWRvVDdPNEdLLTU2ODFsTFdqQ1BIRFNHT0ZKNkVfYTJDcmRq?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-04T14:40:07+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Ukraine's allies weigh sanctions to disrupt fuel shipments to Russia Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "SEC Charges Nasdaq for Failure to Comply With Listing Rule in Its Review of Microcap IPO Applications",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-122-sec-charges-nasdaq-failure-comply-listing-rule-its-review-microcap-ipo-applications",
       "source": "SEC Press Releases",
@@ -1276,17 +1415,6 @@
       ]
     },
     {
-      "title": "The German machinery exporter caught in a Kremlin money laundering scheme - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNM2dFOFlGZjdPdl9MQ0M0TzhLQ1NxeXhqOTl4eVQ4UUdncTREd08tUXBYWm1xSUhFbVotUzdodUNCWHh0Zkt0UTc5VktjU0Nad0pPRFd2YllpV1FzN3cyeVVBWm5MY2xGT2R4ZHY3V1hRNFJHSmVqZUJyUS1GdXJVcVJGdUQ?oc=5",
-      "source": "Financial Times",
-      "date": "2026-12-04T05:01:54+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "The German machinery exporter caught in a Kremlin money laundering scheme Financial Times",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "Littler 2026 European Employer Survey Report",
       "link": "https://www.corporatecomplianceinsights.com/littler-european-employer-survey-2026/",
       "source": "Corporate Compliance Insights",
@@ -1304,39 +1432,6 @@
       "date": "2026-12-03T18:30:35+00:00",
       "display_date": "Dec 03, 2026",
       "summary": "Drata surveys 309 security leaders on TPRM capacity limits, staffing gaps, third-party AI risk and the push for automation and continuous monitoring. The post State of Third-Party Risk Management 2026 appeared first on Corporate Compliance Insights .",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNWHI4WGhSeEI4VjdHTE9uWmFRZ2RwVmxoMlZlTlU1RnNjd2k5bzNLVXhNV0NQV3R1MnNuSlZhTEhCaEVWZUhUSUxFNVNjVEVLZjNjUFJ0YmVzZGdfMUJ0M2dBclBLaDI3cEo1QjJQcWtEcHJMZWFYOWZzdDJRWlRCclFRay0tQW5LN2ZLcXFXck9VSFFyZGE3YkZ3QUFIMXU0WllUYXlGREFQb0hnRGZRWU14ZW9YY29NTTROQW5hQW9pN19yRUZieHJFZw?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-03T18:07:08+00:00",
-      "display_date": "Dec 03, 2026",
-      "summary": "UAE central bank finds anti-money laundering violations at Pakistani lender UBL's branches Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Shadow AI Puts Board Directors on the Naughty List",
-      "link": "https://www.corporatecomplianceinsights.com/shadow-ai-puts-board-directors-on-the-naughty-list/",
-      "source": "Corporate Compliance Insights",
-      "date": "2026-12-03T16:27:49+00:00",
-      "display_date": "Dec 03, 2026",
-      "summary": "Plus: A decade of CEO succession data; why longer disclosures frustrate investors; AI tops internal audit's list of threats The post Shadow AI Puts Board Directors on the Naughty List appeared first on Corporate Compliance Insights .",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "GRC Platform Narrative Launches With $30M in Funding",
-      "link": "https://www.corporatecomplianceinsights.com/grc-platform-narrative-launches-with-30m-in-funding/",
-      "source": "Corporate Compliance Insights",
-      "date": "2026-12-03T15:41:22+00:00",
-      "display_date": "Dec 03, 2026",
-      "summary": "Narrative, a GRC platform, announced that it raised $30 million in total funding led by Threshold Ventures and Slow Ventures. The New York-based compliance and risk software provider said it will use the funding to expand within financial services and other highly regulated marke...",
       "topics": [
         "Operational & Enterprise Risk"
       ]
@@ -1361,17 +1456,6 @@
       "summary": "Yesterday, we explained that we had identified weaknesses in the claims management market.Those weaknesses are being exploited through widespread poor practice and in some instances suspected criminality.Third-party litigation funding (litigation funding) provides the financial m...",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Bankers on notice: ASIC just called time on the leak economy - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOWG1kN0FXYk5MVGJJTllSdkF5UXlvdUc4dVduOWdGazEyQVk2c1FObnNpY1M0ZnU3SHdfYy1zQjh2Sy1SSUExSEVpZHk3VFJmQzUwV1dlbjgtXzVzTzVDMno2bVVxWnpYRHBaT25pRWpjamVZTlVlcG1JQUMyQWZNRTlKM0E3T1A0Z0F3d095NDJFNXBySkNfTkJ6SXFkYzA4QzV4WDlrdHduOTFXTzI5YTZWMEoxdDZaaF9FRS1CbjhnMUFTOTh3UFBwQXgyR3VzTnZrTFZUTXRMSUd4bFFuUHV0STc2V2laZV9n?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-03T02:45:00+00:00",
-      "display_date": "Dec 03, 2026",
-      "summary": "Bankers on notice: ASIC just called time on the leak economy The Australian",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -1563,34 +1647,34 @@
       ]
     },
     {
+      "title": "OFFIS DCMTK (DICOM Toolkit) (Update A)",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-01T12:00:00+00:00",
+      "display_date": "Dec 01, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) (Update A) are affected: Toolkit >=3.5....",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Nextgen Healthcare Mirth Connect (Update A)",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-01T12:00:00+00:00",
+      "display_date": "Dec 01, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect (Upd...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "WAGO OS Linux",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-335-01",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-01T12:00:00+00:00",
       "display_date": "Dec 01, 2026",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow a low-privileged remote attacker to inject shell commands into routing parameters or to modify root-owned PROFIBUS parameters, including device addressing and SSA settings. The following versions of WA...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Nextgen Healthcare Mirth Connect",
-      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-01",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-01T12:00:00+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute arbitrary scripts, obtain credentials, and impersonate a server, which would result in a man-in-the-middle attack. The following versions of Nextgen Healthcare Mirth Connect are ...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "OFFIS DCMTK (DICOM Toolkit)",
-      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-335-02",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-01T12:00:00+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to make unauthorized changes, which would impact the integrity and availability of the product. The following versions of OFFIS DCMTK (DICOM Toolkit) are affected: Toolkit >=3.5.4|<=3.7.0 (...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1629,23 +1713,23 @@
       ]
     },
     {
-      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-11-30T12:00:00+00:00",
-      "display_date": "Nov 30, 2026",
-      "summary": "Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity. Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and sc...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-11-30T12:00:00+00:00",
       "display_date": "Nov 30, 2026",
       "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-61500 Rejetto HTTP File Server (HFS) Use of Cryptographically Weak Pseudo-Random Number Generator (PRNG) Vulnerability CVE-2026-125160 ...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Defending Against Malicious Use of Agentic Offensive Frameworks",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/11/30/defending-against-malicious-use-agentic-offensive-frameworks",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-11-30T12:00:00+00:00",
+      "display_date": "Nov 30, 2026",
+      "summary": "Update December 8, 2026 : CISA has updated this Alert to add additional resources on this activity. Purpose CISA has observed cyber threat actors using agentic offensive frameworks (AOFs), such as ARTEX, Cairn, PentAGI, HexStrike, and Cyber Strike AI, to increase the speed and sc...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1796,17 +1880,6 @@
       ]
     },
     {
-      "title": "OCC Issues First and Second Quarter 2027 CRA Evaluation Schedule",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-103.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-11-24T18:00:00+00:00",
-      "display_date": "Nov 24, 2026",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today released its schedule of Community Reinvestment Act (CRA) evaluations to be conducted in the first and second quarters of 2027.",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "Smarter regulation means understanding the trade-offs",
       "link": "https://www.fca.org.uk/news/blogs/smarter-regulation-means-understanding-trade-offs",
       "source": "FCA UK Regulatory News",
@@ -1818,35 +1891,12 @@
       ]
     },
     {
-      "title": "Danfoss AK-SM 8xxA Series",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-03",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-11-24T12:00:00+00:00",
-      "display_date": "Nov 24, 2026",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to execute arbitrary code with webserver privileges. The following versions of Danfoss AK-SM 8xxA Series are affected: AK-SM8xxA <=5.4.0 (CVE-2026-129713) CVSS Vendor Equipment v3 9.8 Danfoss ...",
-      "topics": [
-        "Cybersecurity Risk",
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "AutomationDirect C-More EA9 Programming Software",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-11-24T12:00:00+00:00",
       "display_date": "Nov 24, 2026",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of Automa...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Schneider Electric EcoStruxure Power Build Rapsody software",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-02",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-11-24T12:00:00+00:00",
-      "display_date": "Nov 24, 2026",
-      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its EcoStruxure™ Power Build Rapsody product. The EcoStruxure™ Power Build Rapsody is used to enter or import the single line diagram, to get the extensive bill of material of your switchboard, including all devi...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1920,17 +1970,6 @@
       ]
     },
     {
-      "title": "Compliance Jobs Report: Nov. 20",
-      "link": "https://www.radicalcompliance.com/2026/11/20/compliance-jobs-report-nov-20-2/",
-      "source": "Radical Compliance",
-      "date": "2026-11-20T15:37:56+00:00",
-      "display_date": "Nov 20, 2026",
-      "summary": "The Compliance Jobs Report this week has news of new hires at Georgia Tech, Kalshi, Elevance Health, Cisco Systems, Baker Botts, and elsewhere. We also have promotions to note at ServiceNow, Diageo, Syneos, and elsewhere; plus job leads in genomics, healthcare, and transportation...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "SEC Charges Indianapolis-Based Backward Hat Capital and Its Co-Founders With $560 Million Dollar Offering Fraud and Obtains Emergency Relief",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-116-sec-charges-indianapolis-based-backward-hat-capital-its-co-founders-560-million-dollar-offering",
       "source": "SEC Press Releases",
@@ -1939,17 +1978,6 @@
       "summary": "The Securities and Exchange Commission today announced that it has obtained a temporary restraining order, asset freeze, expedited discovery, and other relief against Indianapolis-based Backward Hat Capital, its co-founders Phillip Williams and Devin…",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/20/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-11-20T12:00:00+00:00",
-      "display_date": "Nov 20, 2026",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2025-42884 SAP NetWeaver Improper Neutralization of Special Elements in Data Query Logic Vulnerability CVE-2026-76466 Cisco Expressway Seri...",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -1972,63 +2000,6 @@
       "summary": "The Securities and Exchange Commission today charged eight Colorado-based entities, likely operated by individuals located overseas, for defrauding U.S. investors out of more than $37 million. The defendants allegedly lured investors to believe they were…",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "libumqtt",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-03",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-11-19T12:00:00+00:00",
-      "display_date": "Nov 19, 2026",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow a remote attacker to cause a denial of service, memory corruption, or information disclosure. The following versions of libumqtt are affected: libumqtt <=1.1.1 (CVE-2026-125132) CVSS Vendor Equipment v3 8...",
-      "topics": [
-        "Cybersecurity Risk",
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Elecbrakes EB2, VM1, ELBC2000",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-02",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-11-19T12:00:00+00:00",
-      "display_date": "Nov 19, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain control of the brakes of a trailer, modify the firmware, disable the brake lights, modify the brake conditions or disable other critical safety features. The following versions of E...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Autonomy Logic OpenPLC Runtime",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-323-01",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-11-19T12:00:00+00:00",
-      "display_date": "Nov 19, 2026",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow several unauthenticated admin accounts to be created. The following versions of Autonomy Logic OpenPLC Runtime are affected: OpenPLC Runtime <=4.2.4 (CVE-2026-126088) CVSS Vendor Equipment v3 8.1 Autonomy...",
-      "topics": [
-        "Cybersecurity Risk",
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "The courage to change",
-      "link": "https://www.fca.org.uk/news/speeches/courage-change",
-      "source": "FCA UK Regulatory News",
-      "date": "2026-11-19T10:50:00+00:00",
-      "display_date": "Nov 19, 2026",
-      "summary": "Speech by Sarah Pritchard, deputy chief executive, at TheCityUK National Conference 2026. Our willingness to do things differently in this country has helped make our financial services sector one of the most innovative in the world.We didn’t get here by accident.It took ambitiou...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Comptroller Gould Emphasizes OCC’s Continued Momentum to Rightsize Regulation and Reform Federal Banking System",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-102.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-11-18T18:45:00+00:00",
-      "display_date": "Nov 18, 2026",
-      "summary": "Comptroller of the Currency Jonathan V. Gould today discussed the Office of the Comptroller of the Currency's accelerated pace of execution and continued efforts to reform bank supervision, open the federal banking system to new entrants, and embrace responsible innovation to dri...",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -2249,17 +2220,6 @@
       "summary": "The Securities and Exchange Commission today moved for entry of a final judgment by consent against Stephen Kenneth Leech II, the former co-chief investment officer of registered investment adviser Western Asset Management Company LLC, whom the SEC…",
       "topics": [
         "Data Privacy"
-      ]
-    },
-    {
-      "title": "SEC to Host Virtual National Compliance Outreach Seminar for Investment Companies and Investment Advisers",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-102-sec-host-virtual-national-compliance-outreach-seminar-investment-companies-investment-advisers",
-      "source": "SEC Press Releases",
-      "date": "2026-10-06T14:37:55+00:00",
-      "display_date": "Oct 06, 2026",
-      "summary": "The Securities and Exchange Commission’s Compliance Outreach Program announced today that it will host a virtual national seminar for investment companies and investment advisers on November 19, 2026. The purpose of the event is to help chief compliance…",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
