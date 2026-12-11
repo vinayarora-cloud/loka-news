@@ -1,7 +1,129 @@
 {
-  "last_updated": "December 10, 2026 19:12 UTC",
+  "last_updated": "December 11, 2026 09:58 UTC",
   "total_count": 218,
   "articles": [
+    {
+      "title": "Oil Tumbles Amid Broader Risk-off Mood, Supply Outlook",
+      "link": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-11T09:56:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Oil prices dropped on Friday amid a broader risk-off mood across markets and thinning year-end trading liquidity.",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "‘We are under attack’: Albanese urged to strike AI deal with Trump after wave of cyber breaches",
+      "link": "https://www.smh.com.au/business/companies/cyberattacks-hitting-economy-as-woolworths-flags-thin-stock-20261211-p61llp.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "source": "The Sydney Morning Herald",
+      "date": "2026-12-11T05:43:29+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "At least 15 Australian businesses have been hit by cyberattacks in the past fortnight, including Woolworths, Bunnings, NAB and foreign exchange company OFX.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Shoppers rethink loyalty cards as consumer advocates push for law reform",
+      "link": "https://www.abc.net.au/news/2026-12-11/woolworths-hack-data-collection-rewards/107484830",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-11T03:15:09+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Millions of Australians trade personal data for cheaper shopping and perks but after the Woolworths hack, consumer advocates want tougher privacy laws and a right to have data erased.",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
+    {
+      "title": "Behind the Risky World of ‘Looksmaxxing’ Is a 20-Year-Old Facing Criminal Charges",
+      "link": "https://www.wsj.com/health/clavicular-looksmaxxing-profile-824f2f5a?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-11T01:00:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "As Clavicular has promoted dangerous practices to reach physical ideals, controversy has followed him. It’s only made him bigger.",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Westpac tackles issues at its SME business to win APRA peace deal - AFR",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQQUh2c2FLYng5WDdWOU4zdWIxR0M2OGhLdXNlX1QtaFFGTVpYQVJxU3EyazcwVUQzRHlRYTFoM3B0c0lwXzZUQlVCWHdBd3JMa0dIY0syaEkzVnJwbUprVklpSWppcUUwdDZJbjFnUkEzNkY0Wl8taERBQ0hpMDVnOUdSYXIxbTlqNDU1bzJRaGRTcHFIcXRCd2gzbnRkUVBUZ3FvMnF2ay1vaEZNNEp2dmhqVQ?oc=5",
+      "source": "AFR",
+      "date": "2026-12-11T00:54:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Westpac tackles issues at its SME business to win APRA peace deal AFR",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Dow Jones report highlights geopolitical volatility as a rising compliance concern",
+      "link": "https://www.complianceweek.com/risk-management/dow-jones-report-highlights-geopolitical-volatility-as-a-rising-compliance-concern/",
+      "source": "Compliance Week",
+      "date": "2026-12-10T23:53:36+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Geopolitical tensions and global instability are now a compliance issue, as countries use coercive trade rules to boost political power, according to the latest report from Dow Jones intelligence company Dragonfly. The post Dow Jones report highlights geopolitical volatility as a...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Three AI powers, three rulebooks shape the global governance race",
+      "link": "https://www.complianceweek.com/artificial-intelligence/three-ai-powers-three-rulebooks-shape-the-global-governance-race/",
+      "source": "Compliance Week",
+      "date": "2026-12-10T23:36:18+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "China, the US, and the EU are taking sharply different paths to AI governance, and companies operating across all three markets face real compliance consequences. The post Three AI powers, three rulebooks shape the global governance race appeared first on Compliance Week .",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Switzerland joins international taskforce to curb illicit money flows",
+      "link": "https://www.complianceweek.com/uncategorized/switzerland-joins-international-taskforce-to-curb-illicit-money-flows/",
+      "source": "Compliance Week",
+      "date": "2026-12-10T23:16:53+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Switzerland has announced that, from the beginning of 2027, it will become a full member of an international task force aimed at curbing illicit money flows. The post Switzerland joins international taskforce to curb illicit money flows appeared first on Compliance Week .",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Comptroller Gould Issues Statement at Financial Stability Oversight Council Meeting",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-114.html",
+      "source": "Office of the Comptroller of the Currency",
+      "date": "2026-12-10T23:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Comptroller of the Currency Jonathan V. Gould issued the following statement today at the Financial Stability Oversight Council (FSOC) meeting about nonbank designations.",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVpLaW9pc2ZhbHFPc05ka3N1NUt2VDVmbmRFTFk1R29Ia0F0ZnlJQmxwUEN0bzg1OElhbFJncmZUTkVsSFRvTE5vdEVLVm12S25VUkxjVFdYNURmSWotZHRoVG03cUJkbXRZTGUzbHVhMS15UFhibmRMdlEzTmdxZ3RTRUYzc2NfTmJFMThlQ2w0Xy1oLWFaTlpKcFpPa1NXVVF2Sms0TTRYZmp4bW9wWlZRcGwzdHNzWk5YYTk3RG80MmJoRWNhSzFSY2xXZVE?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-10T19:54:21+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say Reuters",
+      "topics": [
+        "Enforcement Actions",
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "US regulator moves to ease Wall Street’s rules for record-keeping - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNc01FRDVXVUtCMXM0RUJGSV9OZm04Z3dfeEZKSTVYMUxtLXBHU1BtRHI0ZkEzOVZESjZjMmdHcFNodGgzSGNrNHBXamVqRGNaV0tWeEhPTE0zb3dyeXVYYlZlalRfenVHQk9CLTFaN1VmSl83dzN6Y1hJa2IzekZwcDlnTXI?oc=5",
+      "source": "Financial Times",
+      "date": "2026-12-10T19:32:47+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "US regulator moves to ease Wall Street’s rules for record-keeping Financial Times",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
     {
       "title": "GRC Business Roundup: Caseware, Incode, LeapXpert, Sirion & More",
       "link": "https://www.corporatecomplianceinsights.com/grc-business-roundup-caseware-incode-leapxpert-sirion-more/",
@@ -25,7 +147,18 @@
       ]
     },
     {
-      "title": "See how much of your personal information is available online",
+      "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-10T18:32:02+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "See your identity pieced together from stolen data",
       "link": "https://www.abc.net.au/news/2026-12-11/data-breaches-your-identity-interactive/107483892",
       "source": "ABC News Business (AU)",
       "date": "2026-12-10T18:30:45+00:00",
@@ -44,6 +177,17 @@
       "summary": "Brace yourselves, compliance officers! The Justice Department is hiring more FCPA prosecutors — like, nearly doubling the team in weeks to come, with even more hires after that — and plans to put those people to use in 2027 with a stepped up pipeline of cases, according to the Ju...",
       "topics": [
         "Regulatory Change"
+      ]
+    },
+    {
+      "title": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzZNR0FOLVQ2eGJzdmhLeWd1QmZKeHQza1BZRl9aMjBLYkhob3J6NUdscmxRMVN5N1pES1c0X1pHdzZCS01ubHpHNTdEbWtmNUhHSmZFNmM2aGthV1QtelVfSFFxNXhnUms0NHdUay1iR0hGMG1fRDRldlhGdDhTMzVjSElCVHFxXzgxVTVLLUttRHZDVmFTd2doNGt4bUQyT1JuOWpfXzl4UE1IMmJIdE05NDU?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-10T17:18:30+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push Bloomberg.com",
+      "topics": [
+        "AML & Sanctions"
       ]
     },
     {
@@ -125,12 +269,12 @@
       ]
     },
     {
-      "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-10T14:38:38+00:00",
+      "title": "Nobel laureate Pillay urges Europe to back ICC facing US sanctions - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOVkNzZ1VOakNhMnBnQTdjMDZCSTBiWTFJV0c3aVlHRk95WnhwbHpWM21xSW9wYW9YUU9hTlIzUHZrT2RrN2xZUnZCa2FNQTU4dXlsZlcxSzBLR3dXc25pMTllRlRJaFhxV3pHcXJscDB0WHdSaTFXTG1HODJDcVVoUlVTajFFb004UTRHOVotZURNSmR1MHhyWFNsSWxveklPSFZTRktaQXd3aGprQTFUNmtiTEtqZnpZNDUxVGhFTmxWR1VETm1fVm1yZWFmZC1OUDdfSDR0Z2hPRlk?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-10T13:30:24+00:00",
       "display_date": "Dec 10, 2026",
-      "summary": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions Reuters",
+      "summary": "Nobel laureate Pillay urges Europe to back ICC facing US sanctions The Australian",
       "topics": [
         "AML & Sanctions"
       ]
@@ -158,6 +302,17 @@
       ]
     },
     {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-10T12:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolu...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "Systerel S2OPC",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
       "source": "CISA Cybersecurity Advisories",
@@ -170,12 +325,23 @@
       ]
     },
     {
-      "title": "Sungrow Logger1000A",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+      "title": "Sunhillo Sureline",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-10T12:00:00+00:00",
       "display_date": "Dec 10, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVS...",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819, CVE-...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-10T12:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / Dyna...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -187,6 +353,17 @@
       "date": "2026-12-10T12:00:00+00:00",
       "display_date": "Dec 10, 2026",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView ...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Sungrow Logger1000A",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-10T12:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVS...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -209,28 +386,6 @@
       "date": "2026-12-10T12:00:00+00:00",
       "display_date": "Dec 10, 2026",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: ...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-10T12:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / Dyna...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Sunhillo Sureline",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-10T12:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819, CVE-...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -308,7 +463,7 @@
       "title": "Hack attacks raise ASIC, APRA, ASD alarm - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxQMkI0U2FqYWJDNE1XTm44TmRCbmRYNFJRQzA3QUROV2I4ZC1VTjlkQTlEUmI5b01sNWx3UkVwWENtVDdNWEE2Q1pHQno4X3dhVl9qRmVCOXBFSmpwaWVKSmpxVnJDQ1NpQ1BseF8zQ2tucC1kZ3ZHOVlPZ0sycGdmSWpOWXlTemYtVlRVT2RDb3k4Yms0ZmxuVUYyWkZELU9jN3JtY3IxNEhHXzZvSC1uUkNTTTVhMXlNZHN2NUxtaGlHUG5hZ0ZrLTdLSXVLbFRMWl9VMUNDOHZKY1pZV09YWkEyV3F5eVJRUVpsa0piWFozY0JGX1JESFFCakg?oc=5",
       "source": "The Australian",
-      "date": "2026-12-10T09:38:21+00:00",
+      "date": "2026-12-10T08:15:00+00:00",
       "display_date": "Dec 10, 2026",
       "summary": "Hack attacks raise ASIC, APRA, ASD alarm The Australian",
       "topics": [
@@ -324,6 +479,28 @@
       "date": "2026-12-10T08:01:34+00:00",
       "display_date": "Dec 10, 2026",
       "summary": "Australians are bracing for more cyber attacks after a wave of recent hacking incidents, as consumers consider measures like opting out of rewards schemes or getting out a \"lump sum\" of cash to avoid online transactions.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "CFPB Announces Finalization of Rule to Streamline Mortgage Servicing for Borrowers Experiencing Payment Difficulties",
+      "link": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/",
+      "source": "CFPB Newsroom",
+      "date": "2026-12-10T05:00:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Today, the Consumer Financial Protection Bureau announced the finalization of its rule entitled Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X (Final Rule), delivering regulatory relief both for borrowers struggling to make payments ...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Australia can’t rely on Trump to guard its data, ANU expert warns after mass breach swarm - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOWdZVXB0cDFnaWFmNmt5Nk1udVQ2dzhObkRjZWJHWUxPTVg1b2YzcFMyUUFRR1E3dHJfaS1xX2J5WF9rOEZBSFFWMWNQSTNib1pUc3h2eTBRZ1FDWFYyMDFtZ09ONjZaR1ltdFkyaWJJa2k5NzRuczFwQUIxN1ZRR0hsUjJQY3doMlM2eXl5RnRMSVU0b0ZRTEhRVEw1b0hVVHlMazdQRVpkWW9Xal9xNlRTN2dZWEtSYnBXVXdEaWxTVDRORnNzV1B6ekZ2ZVQyTkFTXzV3VUFzWlUxRWVsZWkxbmRLTHV5bGRjR1dLNldLc2lFT1hISHhmdlJ3UnM?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-10T04:28:00+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Australia can’t rely on Trump to guard its data, ANU expert warns after mass breach swarm The Australian",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -352,17 +529,6 @@
       ]
     },
     {
-      "title": "TikTok slapped with $364k fine as social media ban marks one-year anniversary - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdW43bjZQRDhMcm5IbW9SU01vUGV4VTJrNEZOMWZJZEpqY0VTb01ERkEybHFXVDB6aEs0bHdCZlQ4S1Vxb1ZZU1JoLVJtaHJIaVBHby0xbk1xakZhWlIyRDhOeWpUUm83Rm1kSjViOFpZb1JjbXpQRVNVSUpXNjg2TVRGczV4VmhNWWlmY2JuSTJxdGZ5UlNJN3ZXX25vS043NWRVcW9qeXhFS2NVVmc4T0dYSk55U09XcWdVZk94NlVfdWt6VkVlR3ZkY2hydURfTHI3cFJFQmttM0VGYmJNN1lmLWZrdlY4ajVYSlJBTmR1THZFZ2xLWTZWWkxndHlNc0hReQ?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-10T02:03:21+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "TikTok slapped with $364k fine as social media ban marks one-year anniversary The Australian",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "The chess kingpin accused of masterminding a $6bn fraud - The Australian",
       "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSW9wN1FPVlF3RTY5NG1wVHItY0xucm9yemFTWVM1VGFwUEhEU1JCNVFCZ21TcXRaenkzZklsUS1QTTlMRUtCaXI5SWpaME1aa0VsQVBwVFVUQkt3VUdSS2FQY3hBeFg2dDlzTHNKM1ByV1NSQW1XWWtKQkZGQnlRQjBWMXpqZkRpVHVoMDRZc0xFQ3UxVmRqM3JiSWk2R0tzdm93UWpLNFBYcFJZRjFEeVNoX3F1cWNna2I2RWVpUmMtOHlsdHJwRmozZThLc1VHd240enBORHlldGlXZDFseUp5QXBicjJQaGNTek11UDJzSGlGMnRxeElGa1Y1eS1L?oc=5",
       "source": "The Australian",
@@ -382,17 +548,6 @@
       "summary": "Weak controls, questionable compliance oversight, uncertainty about export security, lack of communication with the board and lawyers – the list of Nvidia’s problems continues to emerge. The post Compliance concerns accumulate as Nvidia delays filing accounts and Congress questio...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Cyber team turnover and reform preceded Woolworths attack",
-      "link": "https://www.abc.net.au/news/2026-12-10/woolworths-warned-of-ai-driven-cyber-attacks/107478044",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-09T23:55:52+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Woolworths told investors it regularly tested its cyber defences and called AI-driven attacks a growing risk. Months later, its digital systems were taken offline.",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -416,28 +571,6 @@
       "summary": "Agentic AI can act on a customer's behalf, raising a compliance question: Can institutions prove the data driving autonomous decisions was accurate, current, and governed? The post Agentic AI: The need for trusted data appeared first on Compliance Week .",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "13,000 planes at risk: Airbus urged to fix switch that shut down engine on Air NZ flight",
-      "link": "https://www.smh.com.au/business/consumer-affairs/airbus-urged-to-fix-switch-that-can-shut-down-an-engine-mid-flight-20261210-p61la3.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-12-09T21:05:03+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "The warning comes after an investigation into an incident on an Air New Zealand flight to Sydney in 2024 that saw an engine suddenly shut down at 36,000 feet.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Data centre giant's shares surge, several companies report cyber attacks — as it happened",
-      "link": "https://www.abc.net.au/news/2026-12-10/live-updates-markets-blog-december-10/107481258",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-09T20:01:53+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Regulators have called major entities to an emergency roundtable with the Australian Signals Directorate this afternoon.",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -471,17 +604,6 @@
       "summary": "ASIC threatens lenders over ‘disturbing’ debt collection practices AFR",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "‘Frankly disturbed’: Debt collectors harassing vulnerable Australians",
-      "link": "https://www.smh.com.au/business/consumer-affairs/frankly-disturbed-debt-collectors-harassing-vulnerable-australians-20261210-p61l0o.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-12-09T18:00:00+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "The financial regulator has found that debt collectors are unduly harassing Australians for debts which in some cases they are unable to prove are owed.",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -570,6 +692,17 @@
       "summary": "CISA has added six new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-23871 Meta Platforms WhatsApp Improper Input Validation Vulnerability CVE-2026-52910 Linux Kernel BPF Reuseport Race Condition Vulnerab...",
       "topics": [
         "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "TikTok slapped with $364k fine as social media ban marks one-year anniversary - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOdW43bjZQRDhMcm5IbW9SU01vUGV4VTJrNEZOMWZJZEpqY0VTb01ERkEybHFXVDB6aEs0bHdCZlQ4S1Vxb1ZZU1JoLVJtaHJIaVBHby0xbk1xakZhWlIyRDhOeWpUUm83Rm1kSjViOFpZb1JjbXpQRVNVSUpXNjg2TVRGczV4VmhNWWlmY2JuSTJxdGZ5UlNJN3ZXX25vS043NWRVcW9qeXhFS2NVVmc4T0dYSk55U09XcWdVZk94NlVfdWt6VkVlR3ZkY2hydURfTHI3cFJFQmttM0VGYmJNN1lmLWZrdlY4ajVYSlJBTmR1THZFZ2xLWTZWWkxndHlNc0hReQ?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-09T11:00:00+00:00",
+      "display_date": "Dec 09, 2026",
+      "summary": "TikTok slapped with $364k fine as social media ban marks one-year anniversary The Australian",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -741,17 +874,6 @@
       ]
     },
     {
-      "title": "Volkswagen Trims 2026 Sales View, Sees Job Cuts Weighing on Margin",
-      "link": "https://www.wsj.com/business/autos/volkswagen-cuts-2026-view-10250e8f?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-08T18:05:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "The German auto group now expects sales of around $337 billion, down from previous guidance, and said that job cuts will weigh on profitability.",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "SEC charges brokers with fraud linked to alleged China ‘pump and dump’ schemes - Financial Times",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNRDkxV0hiYTRUUmRhTkR3T0c3NkhPSlhTZmNsTlV1eEdtdXFnbjgydnNsSUJTcXVQS2g1NnFSUldwcjB2Ny1iOGtsSm5tdkdWNHFZV3F2amxEQXFPTmhBSFFvU1N6RzVVS0ZKTnR1dG15M01oSk91SmtHTkRoN2VXTmNfUjM?oc=5",
       "source": "Financial Times",
@@ -771,6 +893,17 @@
       "summary": "Key measures in European Commission's proposed 22nd Russia sanctions package Reuters",
       "topics": [
         "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Canada's competition regulator probes waste management firm GFL's buyout of peer - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcDRaSF9EXzhhcUNrTTE1TmwyVl92RkZWODNXNWxKdk9MX2RULVg2Q2xQejdxUm9rQjJoRkdSOGJ4bEhuQXRQY3ZzWTNOVTFEV0pYeUZRQ2tvaldRZVA5Z05VUVg1YWh2ZGhjR3Zyeks5dXNXRDNDQ1NuaFlNS0stc1J4bXBNLUxZckVaUmtlY1ppQk1aX25uWDkzSlFvSEhvUUJsUk94WXRLZElwa0pQOXJJS2Vjd1RSeHZIZy03d05lNmlRODBvd0NYaWd0NTRfMWc?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-08T17:22:49+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "Canada's competition regulator probes waste management firm GFL's buyout of peer Reuters",
+      "topics": [
+        "Regulatory Change"
       ]
     },
     {
@@ -818,34 +951,23 @@
       ]
     },
     {
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Hitachi Energy RTU500 series CMU",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Ac...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Schneider Electric Oracle Java SE and OpenJDK",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-04",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-08T12:00:00+00:00",
       "display_date": "Dec 08, 2026",
       "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability (Java4Shell) affecting certain versions of the Java Runtime Environment, including Oracle Java SE and OpenJDK-based distributions. Java is a widely used software platform that enables applications to run across diff...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -884,12 +1006,34 @@
       ]
     },
     {
+      "title": "Hitachi Energy RTU500 series CMU",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-03",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Ac...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "Siemens Mendix Runtime",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-08T12:00:00+00:00",
       "display_date": "Dec 08, 2026",
       "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several af...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Mendix OIDC Provider",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemen...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -904,17 +1048,6 @@
       "topics": [
         "Cybersecurity Risk",
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Siemens Mendix OIDC Provider",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-08",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary Mendix OIDC Provider contains a token verification vulnerability that could allow an remote attack to hijack an Account. Siemens has released new versions for the affected products and recommends to update to the latest versions. The following versions of Siemen...",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -1014,17 +1147,6 @@
       "summary": "The recent Microsoft outage that prevented users worldwide from accessing Outlook email or conducting online meetings via Teams has shown how heavily companies depend on a handful of major IT providers—and how poorly prepared they are to manage disruption when a key service provi...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Freedom Holding built on a massive fraud, SEC alleges",
-      "link": "https://www.complianceweek.com/regulatory-enforcement/freedom-holding-built-on-a-massive-fraud-sec-alleges/",
-      "source": "Compliance Week",
-      "date": "2026-12-07T21:34:48+00:00",
-      "display_date": "Dec 07, 2026",
-      "summary": "Broker-dealer Freedom Holding Corp. and its chief executive owe customers almost $4 billion for trades the company never executed, the SEC alleged Friday. The post Freedom Holding built on a massive fraud, SEC alleges appeared first on Compliance Week .",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -1183,58 +1305,14 @@
       ]
     },
     {
-      "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses - Bloomberg",
+      "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ19VS0xlZ19xdUhWT2tONHJiQk1LaEM5V05MY3NoXzh4R3ZsQU9hLVo0VThzN1J5cFBBN3o2MlFLelRJQzJUUGZvR2VoejNFRnNidmoteS1tZHlBTEdsNmJVeFpJaWdzX3FteTl3a0VRVjhnbXIwUENDZFJVLXRUcnNlZG1kQTRkb3FVa1EwV0VwVllrTFJwSzhrbGRhVzZETWViSHluOUlteGFoU3c?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-05T00:57:00+00:00",
       "display_date": "Dec 05, 2026",
-      "summary": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses Bloomberg",
+      "summary": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses Bloomberg.com",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Nvidia investigations highlight why critical tech firms must focus on compliance around corporate espionage",
-      "link": "https://www.complianceweek.com/technology/nvidia-investigations-highlight-why-critical-tech-firms-must-focus-on-compliance-around-corporate-espionage/",
-      "source": "Compliance Week",
-      "date": "2026-12-04T23:09:40+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "The ricocheting fortunes of Jensen Huang, now reinstated as CEO of Nvidia, have been interconnected with rising risks of industrial espionage in an industry critical to national economics and security. The post Nvidia investigations highlight why critical tech firms must focus on...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "DOJ guidance sets the bar for what prosecutors expect from SI compliance programs",
-      "link": "https://www.complianceweek.com/artificial-intelligence/doj-guidance-sets-the-bar-for-what-prosecutors-expect-from-si-compliance-programs/",
-      "source": "Compliance Week",
-      "date": "2026-12-04T22:50:26+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "DOJ guidance spells out how prosecutors will evaluate compliance programs at companies that develop, deploy, or use super intelligence, the department’s term for advanced AI. The post DOJ guidance sets the bar for what prosecutors expect from SI compliance programs appeared first...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQdF9PMDdmYjFWS0g3aWROXzFCemRSS1hQSnIyM1gzY0d5SE0zdWRUc2ktMXJKYTUxQmtxMzBpR1R0ekpJN3UtOVBxd01GejVZM0RrUzg4TGNHcVpmRWEteVRvLWQ3a0VBZ2o4R1hwV19iaU1mVWJ0aFJIMFlzSFNuTEx4OWt2RkJOUE0wTThUc2sySG5aeW9FRnhGYmpQNTNHZnlWeWN1aUpwUXNORFZB?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-04T21:42:09+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Trump Loses Bid to Sell Seized Oil Tanker in Sanctions Blow Bloomberg.com",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQWm5QMTd6ck81S0dCaFlRVnZlLUhfMzFYZ0RteXBXU09WSXdUOHpLQTVEVUJZUTVfMnpfR0ozLWxDUWpmU2FselFPVVhZdENHNXBYNWIzZFluTzdORTVnQ2FLak1FbWFoVDhTUTRVSjc1WGxxTEN3WjZIMEpxUTZLVldiX19ib3JmbjNibXhHYzUxQVN2aFpFUDIyVlNrdnJtWnJlSERDdzJiVW9BYVo1ZUpfaWJ6b0RLODEtY2ZlV2dOYXF5Wnc?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-04T21:13:25+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Sherritt Gets C$50 Million Lifeline to Survive Cuba Sanctions Bloomberg.com",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -1279,17 +1357,6 @@
       "summary": "The business of GRC is ever-expanding, GRC technology is one of the fastest-growing segments in enterprise software, and compliance professions are rapidly evolving. Here’s the latest from across the industry. New products & platforms Achilles, a provider of supply chain risk and...",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "UN shipping agency talks end without carbon price deal - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPX0VTQVZnb0N1SzRlZmd4cHJCeDZCMG1NUGZham1HOVZ6RmhaV3pkREFjU0IwR3N0VFlDTFpMMmd1MXR0eHBfX1NLM0MzWTdmSFN0VERJT2IwVVJKZWFmczBYcF8wX1hKdC0wc0xCZlpVRkx5OHVla1RodzNiWjk1Nko5ZS0wY0Z3al9zUG9ULTIwTy0xeUl0YnhlXzJtUkNHRnllVkFLT0JlNnJyTEdxd25YMVdSYWxGVWVfeVdFYlUzaHF2bHVoR2RR?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-04T17:49:09+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "UN shipping agency talks end without carbon price deal Reuters",
-      "topics": [
-        "ESG & Sustainability"
       ]
     },
     {
@@ -1349,17 +1416,6 @@
       ]
     },
     {
-      "title": "Global carbon tax on ice as US doubles down on threats to shipping nations - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOeFg2YmlLZ211TXJtd0p1RkpiUHlvdFFzeUxPVnRaLWIyRFVvQ3FORmx2LTAtaVpRSUw4TTZiMklBWmZWcGlsSDJqS0U2bGJfeUFRTjdTdUlTNXpmNFl0S0V6TzBSLUM2TDdzVGp2RFRxQm10RHpDaGFzXzRCb2prdV9qa1U?oc=5",
-      "source": "Financial Times",
-      "date": "2026-12-04T12:14:29+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Global carbon tax on ice as US doubles down on threats to shipping nations Financial Times",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
       "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/04/cisa-adds-three-known-exploited-vulnerabilities-catalog",
       "source": "CISA Cybersecurity Advisories",
@@ -1390,28 +1446,6 @@
       "summary": "Globacap Limited (Globacap) entered Creditors’ Voluntary Liquidation on 3 December 2026. Paul Williams and James Sleight, of PKF Littlejohn Advisory, were appointed as joint liquidators following an application by its directors. Globacap (authorised by the FCA under Firm Referenc...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Woolworths braces for huge fines after ACCC court win on sham discounts - AFR",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxQSFN3T1pSQ2lqSVNsQ3RSYVFKUVFlaC05YzdBUkRTZExWT1VoZFl4V2E0aFQ3LUsyNWFsbVZGNE9ZQXduck0xdWYwRjdySGh6X1lza05rZWJnLW1ra3lUR2trNElDektzWk5CdXNXT1RLSzdIX1RFVTRxZ3NDcXM5WWhqZHdhejRpbmtMMGpIZk45N2JsbTU5Wjl4LVdhMngxT0FDVlJINWp2bHQxUng0?oc=5",
-      "source": "AFR",
-      "date": "2026-12-04T06:05:00+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Woolworths braces for huge fines after ACCC court win on sham discounts AFR",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Federal Court decision on ACCC proceedings - AFR",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNVmREZWJucWRiNmowUktiOF8zVE5OYUFVX1B2NDVndExXUzFVWGpRQUdBbGVwNUlfX0haSjljWDMtUUNUWExnbFk3Z0R1MHJ3ZHZUWUtfa2xCeU03SGlxbmIyWnFfX0ctMm5ldlFLR0M2V3ZUUlZycThsWGlLVjRhZ0N1eW02YTBCbzZMX1E4MA?oc=5",
-      "source": "AFR",
-      "date": "2026-12-04T05:44:14+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Federal Court decision on ACCC proceedings AFR",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -1869,17 +1903,6 @@
       ]
     },
     {
-      "title": "OCC Announces Enforcement Actions for November 2026",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-104.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-11-24T21:00:00+00:00",
-      "display_date": "Nov 24, 2026",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today released enforcement actions for November 2026.",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "Smarter regulation means understanding the trade-offs",
       "link": "https://www.fca.org.uk/news/blogs/smarter-regulation-means-understanding-trade-offs",
       "source": "FCA UK Regulatory News",
@@ -1888,17 +1911,6 @@
       "summary": "Regulation inevitably involves choices.Protecting consumers and maintaining confidence in our markets are fundamental to what we do. But rules also have costs. They can affect businesses’ decisions to invest, innovate and compete. Good regulation means recognising those trade-off...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "AutomationDirect C-More EA9 Programming Software",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-328-01",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-11-24T12:00:00+00:00",
-      "display_date": "Nov 24, 2026",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow attackers to corrupt application memory and cause instability or a crash, potentially leading to arbitrary code execution, if a user is convinced to open a malicious file. The following versions of Automa...",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -2409,18 +2421,6 @@
       "summary": "The published data contain loan-level information filed by financial institutions and modified to protect consumer privacy.",
       "topics": [
         "Data Privacy"
-      ]
-    },
-    {
-      "title": "CFPB Offers Regulatory Relief for Small Loan Providers",
-      "link": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-offers-regulatory-relief-for-small-loan-providers/",
-      "source": "CFPB Newsroom",
-      "date": "2025-03-28T04:00:00+00:00",
-      "display_date": "Mar 28, 2025",
-      "summary": "The Bureau will keep its enforcement and supervision resources focused on pressing threats to consumers, particularly servicemen and veterans.",
-      "topics": [
-        "Enforcement Actions",
-        "Regulatory Change"
       ]
     }
   ]
