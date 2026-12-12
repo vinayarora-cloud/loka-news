@@ -1,16 +1,280 @@
 {
-  "last_updated": "December 11, 2026 09:58 UTC",
-  "total_count": 218,
+  "last_updated": "December 12, 2026 05:02 UTC",
+  "total_count": 217,
   "articles": [
     {
-      "title": "Oil Tumbles Amid Broader Risk-off Mood, Supply Outlook",
-      "link": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-11T09:56:00+00:00",
-      "display_date": "Dec 11, 2026",
-      "summary": "Oil prices dropped on Friday amid a broader risk-off mood across markets and thinning year-end trading liquidity.",
+      "title": "What Australia can learn from data protection laws overseas",
+      "link": "https://www.abc.net.au/news/2026-12-12/australia-can-learn-from-european-data-laws/107478646",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-12T03:51:47+00:00",
+      "display_date": "Dec 12, 2026",
+      "summary": "From \"the right to be forgotten\" to strong penalties for companies whose data is breached, there are lessons in how other countries protect their citizens' online data.",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
+    {
+      "title": "Woolworths restores Everyday Rewards spending as political fight erupts over hacking",
+      "link": "https://www.smh.com.au/business/companies/woolworths-restores-everyday-rewards-spending-as-political-fight-erupts-over-hacking-20261212-p61lxa.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "source": "The Sydney Morning Herald",
+      "date": "2026-12-12T03:24:50+00:00",
+      "display_date": "Dec 12, 2026",
+      "summary": "The Woolworths website is still down, but the company is hitting milestones as it works to restore its supply chain from the fallout of a cyberattack over a week ago.",
       "topics": [
         "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Wall Street regulator rolls out changes to post-GameStop short-selling disclosure rules - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX1RpZGtoVHlLaGVHbG5vcDRiSVJwNlpoLUFxR2NDd0duNHctUkIzN1ltQ1ZQbzhfbmN2eXpCYUpWejdyQzBpRjZUV1N3TGNabm8wRTNCYVdsWDBhemRmbFZ1ZjFSdGRTQzFQM05jekROTGxHNmQxUVhDOE5qazRhMEhHRzJESHFSb3MxS2dzbWV0QkR6dUNkSUhEQnlYUjFHS1dWTlZhM2pDWDZuZng4QTV5cDRSODYwa0xFa2lfTE1ZdmlNUUkwZXhlTQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-11T22:21:56+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Wall Street regulator rolls out changes to post-GameStop short-selling disclosure rules Reuters",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Deloitte says US employee payroll data affected by cybersecurity incident - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-11T22:08:28+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Deloitte says US employee payroll data affected by cybersecurity incident Reuters",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5zODU4M0N2T3NxMmgzYjhJV0dzVzFiYnNubGx5N1FnUUZIN0JwZE4zbVpHSHpXODdVMFBXcDFuOVFUMThzbUl3eThUY29KbzBvUUFyM3JqczFpeWZFb3BIWUhpWjRwcEJQLTJkalFWd1lrZ0VkaVJZNlk1ZnZId05Ga3dFNmNJTENuUjJEcHEtUmdlWWw5Q3FZZE5SQnVYUkhtMXRDSmZBS0NLVl9Z?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-11T22:00:48+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
+      "source": "SEC Press Releases",
+      "date": "2026-12-11T19:00:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Oil Tumbles Amid Broader Risk-Off Mood, Supply Outlook",
+      "link": "https://www.wsj.com/business/energy-oil/oil-tumbles-amid-broader-risk-off-mood-supply-outlook-5d2fd3b0?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-11T18:50:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Oil prices tumbled amid a broader risk-off mood across markets and thinning year-end trading liquidity.",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "‘I wish I was there’: Ex-Woolworths boss Brad Banducci on cyber attacks crushing Christmas - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQY2Jtd2dPRnZIS0hDOXNFM3FnaWpnTkdsY3FNa1k2WUhicVF6OGJ5WUZ4SS1qVUxVbUU0MC1CSm1lOVEyRzZ3cnRjb1RYa2c1QWQyV19ma3daUmNGVzFBQnFDeFVZZDFlX2s5TmM4OTVLVE9nWmpzNDBRTndJMF9FdXJ5ZHp2blpueXZLT2lhSGd0elBwVFJBTDZlODlYeG1NMVdueGFQbWRrUkFKcmpsZWUtdnNrcUJUZGtYUXRQWXZrbUlsQ2paRExMVnBYTi1nVUJzRTZwblF2OG8xMXp1SkYyY0oyamZxVF84UXZpQ3p4QmI1ZDk0aQ?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-11T18:36:14+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "‘I wish I was there’: Ex-Woolworths boss Brad Banducci on cyber attacks crushing Christmas The Australian",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "SEC Seeks Candidates for Membership on the Investor Advisory Committee",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-130-sec-seeks-candidates-membership-investor-advisory-committee",
+      "source": "SEC Press Releases",
+      "date": "2026-12-11T17:39:07+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkJyNnRVb005U0VaZVc2ZUJvWWtoNGlBSlhRbkVIZnpqYXdzcndqa0Rvd2hQYlB6enJjbXRuQ0F1aERqRmRhb2MzaWdnS2VfNXVJUXhHeHpicFNRaXViVEpHWndfVldqSkhvcnVxcU9nbnZOV3NDd18tMldqdGhISXktdTZsMHlzUi1TRjBueWx0OC1uRm1qSG55T2c5N18xczhnQ0t1S3I2WTZINmtmSEZBLW4?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-11T17:07:20+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Compliance Jobs Report: Dec. 11",
+      "link": "https://www.radicalcompliance.com/2026/12/11/compliance-jobs-report-dec-11-2/",
+      "source": "Radical Compliance",
+      "date": "2026-12-11T16:31:27+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Another Friday, another Compliance Jobs Report! This time we have a CCO departure at MasterBrands, new hires at Applied Materials, Thrivent, Oppenheimer, Zoetis, Cantor Fitzgerald, and more; plus promotions at GSK, University of Phoenix, and elsewhere. We have job leads in hospit...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "EU Bans Ex-Russian Soldiers in New Sanctions Package - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEFYQjhJby1xNW1rMS0ybGZVRHpjVGF3eG4zTUlrVW5Ock1UMjllTnR6VWFBVGdDYUZXQ2wyUkRTWEJneUZyNmszSk1SYVA1STRXT0Nmd0xzZkJxaTlzanNPZVhmMGpzdUdDU3NNUDY1T2pBOUxyLWxBX3poSFFIUnAxV05qUktmb25UaEhhV3RkdGZ6d1ZoU1BIWFZPdVZpY3RZdnZSNVVaUFVzZjdfV25n?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-12-11T16:19:42+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "EU Bans Ex-Russian Soldiers in New Sanctions Package Bloomberg",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "SEC Appoints Steven D. Laughton to Second Term on PCAOB",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-129-sec-appoints-steven-d-laughton-second-term-pcaob",
+      "source": "SEC Press Releases",
+      "date": "2026-12-11T16:18:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "The Securities and Exchange Commission today announced the appointment of Steven D. Laughton to a second term as a Board Member of the Public Company Accounting Oversight Board (PCAOB). Mr. Laughton joined the Board on Feb. 10, 2026, filling the…",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "High Court freezes assets of Hunter Jones",
+      "link": "https://www.fca.org.uk/news/press-releases/high-court-freezes-assets-hunter-jones",
+      "source": "FCA UK Regulatory News",
+      "date": "2026-12-11T16:10:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "The High Court has frozen the assets of Osborne Baldwin Limited (which trades as Hunter Jones and Hunter Jones Group). The Court has also granted an injunction preventing Hunter Jones, which was not represented, from carrying out regulated activity without authorisation or promot...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Agentic AI gains ground in Hong Kong finance as GenAI use hits 90%, report says",
+      "link": "https://www.complianceweek.com/artificial-intelligence/agentic-ai-gains-ground-in-hong-kong-finance-as-genai-use-hits-90-report-says/",
+      "source": "Compliance Week",
+      "date": "2026-12-11T15:44:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Hong Kong’s financial institutions are rapidly adopting GenAI, with 90% having adopted or planning to adopt the technology, up from 75% in 2025, according to a report released Nov. 17. The post Agentic AI gains ground in Hong Kong finance as GenAI use hits 90%, report says appear...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "SEC Publishes Staff Report on Capital-Raising Dynamics",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-128-sec-publishes-staff-report-capital-raising-dynamics",
+      "source": "SEC Press Releases",
+      "date": "2026-12-11T15:20:46+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "The Securities and Exchange Commission’s Office of the Advocate for Small Business Capital Formation today published and delivered to Congress its 2026 staff report that serves as a comprehensive and data-rich resource on capital-raising…",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "87% of Directors Say They Would Not Have Reinstated Embattled Nvidia CEO",
+      "link": "https://www.corporatecomplianceinsights.com/87-of-directors-say-they-would-not-have-reinstated-embattled-nvidia-ceo/",
+      "source": "Corporate Compliance Insights",
+      "date": "2026-12-11T14:01:14+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Board members say Nvidia is setting a bad example for other companies The post 87% of Directors Say They Would Not Have Reinstated Embattled Nvidia CEO appeared first on Corporate Compliance Insights .",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
+      "link": "https://krebsonsecurity.com/2026/12/sanctioned-exchange-cryptomus-rebrands-embraces-botnet-model/",
+      "source": "Krebs on Security",
+      "date": "2026-12-11T13:07:34+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Cryptomus, a cybercrime-friendly cryptocurrency exchange recently sanctioned by the United Kingdom for processing billions of dollars in transactions benefiting Russian banks, is now undertaking its fifth reincarnation. In the weeks since the U.K. sanctions, Cryptomus -- currentl...",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited refused Annex 1 registration",
+      "link": "https://www.fca.org.uk/news/news-stories/grosvenor-funding-ltd-and-grosvenor-funding-north-west-limited-refused-annex-1-registration",
+      "source": "FCA UK Regulatory News",
+      "date": "2026-12-11T13:02:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "The FCA has refused applications by Grosvenor Funding Ltd and Grosvenor Funding (North West) Limited (Grosvenor firms) to register as Annex 1 financial institutions under The Money Laundering, Terrorist Financing and Transfer of Funds (Information on the Payer) Regulations 2017 (...",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbUF0bUpGTVpCUVNwNFk4eUhUT283NjJPUmVobGZoTXFOZktMalhLSTVrS3RyUHpuU2JBWG9tUzNqT2xsVTNaOUl0bTFIWUhlNmR6NVVmdHlWeXNsNTNCcm5fbWhsZld2TFV5YUJya1ZYZnVDN2xfWWYyXzVXVVFZVXhOUUdGQUhUWHBuTnpidmp4MEZuYWdxR0lGYmlQek95UWZwMHk0emxIVnlOUDd3V1NEeTU1Ym1hWHBuak8tU3ZUTVBBcGRBUm54UlozQ1FEYjlJYURIcV9wSGhG?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-11T12:14:57+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-11T12:00:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cy...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUlhUGVuX2dKZEpMa1I5UW94VkNucWF5MWFwRFNqTGNJSHJTeVI1WER5Yl8zTjVpMlRlMjZUU0ZSM3NUZjkyUWw0eDMwd1VpMHl6Wjk1TVBPNzhXOUc0MjN0VHRoSWtaa1pnUW1BaklhSnFMN2NlVG5pOGxMUjJ4Z2hMWEcwdkpjT25LVUI1NDlvbU9fV2JtNmZqY1VoMXB2SnlzZHB1Sl8zQzQ1NW9xTFhBdmM?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-12-11T10:30:27+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief Bloomberg",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "What Past CEO Scandals Say About Nvidia’s Future",
+      "link": "https://www.wsj.com/finance/stocks/what-past-ceo-scandals-say-about-nvidias-future-57456f3e?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-11T10:30:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "History suggests that corporate governance changes are paramount to successful recovery.",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Impax Asset Management Launches Sustainable Transition-Focused Global Equity Fund",
+      "link": "https://www.esgtoday.com/impax-asset-management-launches-sustainable-transition-focused-global-equity-fund/?utm_source=rss&utm_medium=rss&utm_campaign=impax-asset-management-launches-sustainable-transition-focused-global-equity-fund",
+      "source": "ESG Today",
+      "date": "2026-12-11T10:27:18+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "UK-based sustainability-focused investor Impax Asset Management announced the launch of the Impax Global Systematic Equity […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "FCA confirms changes to listing rules for closed-ended investment funds",
+      "link": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-listing-rules-closed-ended-investment-funds",
+      "source": "FCA UK Regulatory News",
+      "date": "2026-12-11T10:18:00+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "The FCA has today confirmed changes to its listing rules for closed-ended investment funds. The changes strengthen safeguards where conflicts of interest arise, while preserving shareholder rights.The FCA is:Strengthening board independence protections when a fund is appointing a...",
+      "topics": [
+        "Regulatory Change"
       ]
     },
     {
@@ -33,17 +297,6 @@
       "summary": "Millions of Australians trade personal data for cheaper shopping and perks but after the Woolworths hack, consumer advocates want tougher privacy laws and a right to have data erased.",
       "topics": [
         "Data Privacy"
-      ]
-    },
-    {
-      "title": "Behind the Risky World of ‘Looksmaxxing’ Is a 20-Year-Old Facing Criminal Charges",
-      "link": "https://www.wsj.com/health/clavicular-looksmaxxing-profile-824f2f5a?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-11T01:00:00+00:00",
-      "display_date": "Dec 11, 2026",
-      "summary": "As Clavicular has promoted dangerous practices to reach physical ideals, controversy has followed him. It’s only made him bigger.",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -99,6 +352,17 @@
       "summary": "Comptroller of the Currency Jonathan V. Gould issued the following statement today at the Financial Stability Oversight Council (FSOC) meeting about nonbank designations.",
       "topics": [
         "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Carnival to pay $10.1 million penalty over cruise ship pollution violations, DoJ says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNdDBqRTI2eVJpdFZOOVhEZWxXdDU4SzFWRXc2YzljaENqLTYtU1l5TjZfeU9mcUMwal9UdUJlS0JjWG9IdHlvTHRnSUJvaFBtTHl0c0szU0l0YmVhd19XNkZKYTBJZzducjg2UmNBaThnR3Q1ZXZoSldpWFdMcmJYalJMdzBjcFU0YjdITUhVTHlTVnltSGM2UHlTZDNxS1RualNZMnNVNy1OSVFZaF9zYTRyTGk?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-10T21:54:32+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Carnival to pay $10.1 million penalty over cruise ship pollution violations, DoJ says Reuters",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -180,12 +444,12 @@
       ]
     },
     {
-      "title": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push - Bloomberg.com",
+      "title": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzZNR0FOLVQ2eGJzdmhLeWd1QmZKeHQza1BZRl9aMjBLYkhob3J6NUdscmxRMVN5N1pES1c0X1pHdzZCS01ubHpHNTdEbWtmNUhHSmZFNmM2aGthV1QtelVfSFFxNXhnUms0NHdUay1iR0hGMG1fRDRldlhGdDhTMzVjSElCVHFxXzgxVTVLLUttRHZDVmFTd2doNGt4bUQyT1JuOWpfXzl4UE1IMmJIdE05NDU?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-10T17:18:30+00:00",
       "display_date": "Dec 10, 2026",
-      "summary": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push Bloomberg.com",
+      "summary": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -291,17 +555,6 @@
       ]
     },
     {
-      "title": "The Morning Risk Report: Elizabeth Warren Sets Her Regulatory Sights on Big AI",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-elizabeth-warren-sets-her-regulatory-sights-on-big-ai-586c9fc3?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-10T12:32:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Plus: Nvidia cuts Jensen Huang’s pay to $1 and China sees critical minerals as weapon against chip controls.",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
       "source": "CISA Cybersecurity Advisories",
@@ -391,12 +644,12 @@
       ]
     },
     {
-      "title": "Critical Vulnerability Impacting ASP.NET and .NET Framework Requires Immediate Patching",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerability-impacting-aspnet-and-net-framework-requires-immediate-patching",
+      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-10T12:00:00+00:00",
       "display_date": "Dec 10, 2026",
-      "summary": "Purpose CISA strongly urges organizations to patch a critical vulnerability affecting ASP.NET on Microsoft .NET Framework hosted on Internet Information Services (IIS). CVE-2026-142748 , known as “NemesIIS,” is a code-injection vulnerability that can allow unauthenticated remote ...",
+      "summary": "Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition to the Known Exploited Vulnerabilities (KEV) Catalog on Dec. 10, 2026. Purpose CISA strongly urges organizations to patch critical vulnerabilities affecting ASP.NET on Micro...",
       "topics": [
         "Regulatory Change",
         "Cybersecurity Risk"
@@ -423,6 +676,17 @@
       "topics": [
         "Regulatory Change",
         "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Lawsuit claims Kraken aided Belarus in prosecution of dissident - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQTWg4Z3VGM0ZPLU44SlV5ZDJRbmxEelh6RXdQeHZqUnFFaVlXQTZzVU9fOThEekx6TmF2VThLV2MxME51RnhVZkszdWVkZHJBU1NPZ09YVG8zRlZkN01TaTlBQUNLM24zaXRnM3E1SnhIMV9SblQwVGxmSUVsMlhENTFlNUY?oc=5",
+      "source": "Financial Times",
+      "date": "2026-12-10T11:00:07+00:00",
+      "display_date": "Dec 10, 2026",
+      "summary": "Lawsuit claims Kraken aided Belarus in prosecution of dissident Financial Times",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -492,40 +756,6 @@
       "summary": "Today, the Consumer Financial Protection Bureau announced the finalization of its rule entitled Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X (Final Rule), delivering regulatory relief both for borrowers struggling to make payments ...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Australia can’t rely on Trump to guard its data, ANU expert warns after mass breach swarm - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi_wFBVV95cUxNOWdZVXB0cDFnaWFmNmt5Nk1udVQ2dzhObkRjZWJHWUxPTVg1b2YzcFMyUUFRR1E3dHJfaS1xX2J5WF9rOEZBSFFWMWNQSTNib1pUc3h2eTBRZ1FDWFYyMDFtZ09ONjZaR1ltdFkyaWJJa2k5NzRuczFwQUIxN1ZRR0hsUjJQY3doMlM2eXl5RnRMSVU0b0ZRTEhRVEw1b0hVVHlMazdQRVpkWW9Xal9xNlRTN2dZWEtSYnBXVXdEaWxTVDRORnNzV1B6ekZ2ZVQyTkFTXzV3VUFzWlUxRWVsZWkxbmRLTHV5bGRjR1dLNldLc2lFT1hISHhmdlJ3UnM?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-10T04:28:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Australia can’t rely on Trump to guard its data, ANU expert warns after mass breach swarm The Australian",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Banks, super funds and insurers called to emergency cyber attack briefing",
-      "link": "https://www.abc.net.au/news/2026-12-10/banks-super-funds-insurers-emergency-briefing-cyber-attacks/107483090",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-10T03:15:57+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "The banking regulator and the corporate watchdog call corporations together for an urgent meeting to protect consumers from a wave of cyber attacks.",
-      "topics": [
-        "Regulatory Change",
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Nvidia Cuts Jensen Huang’s Pay to $1 and Discloses New Legal Challenges",
-      "link": "https://www.wsj.com/tech/nvidia-files-its-delayed-quarterly-financial-report-865ca899?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-10T02:20:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "The chip maker detailed a list of investigations, lawsuits and risk factors connected to the CEO’s conduct and other governance issues.",
-      "topics": [
-        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -645,7 +875,7 @@
       "source": "ESG Today",
       "date": "2026-12-09T12:51:43+00:00",
       "display_date": "Dec 09, 2026",
-      "summary": "Ford Motor Company announced the appointment of Emily Frascaroli as named Chief Sustainability Officer and […]",
+      "summary": "Ford Motor Company announced the appointment of Emily Frascaroli as Chief Sustainability Officer and Executive […]",
       "topics": [
         "ESG & Sustainability"
       ]
@@ -706,17 +936,6 @@
       ]
     },
     {
-      "title": "Aegon Asset Management Launches New Global Equity Income Impact Fund",
-      "link": "https://www.esgtoday.com/aegon-asset-management-launches-new-global-equity-income-impact-fund/?utm_source=rss&utm_medium=rss&utm_campaign=aegon-asset-management-launches-new-global-equity-income-impact-fund",
-      "source": "ESG Today",
-      "date": "2026-12-09T10:58:01+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Aegon Asset Management (Aegon AM) announced the launch of its Global Equity Income Impact strategy, […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
       "title": "Home and travel insurance: update on our commitments",
       "link": "https://www.fca.org.uk/news/statements/home-travel-insurance-update-commitments",
       "source": "FCA UK Regulatory News",
@@ -742,7 +961,7 @@
       "title": "Crime watchdog to consider if fraud focus sufficient in its country assessments - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQVUJMSks0dnBWYzg4Q0w4bTV5RF84VEtkZXFqX0huVWxxQmt5MnBteTVuY21DMWppR3pxc3d0R2lvNnBSNi0zQmJiemFtYjhEU2RORjByejZzaTZEWTVrQUlSdFRvZmlIcy1EbnRTNHN1clExVFgwUC12RFpXQUppY2RhOVB2YlNKRlVFNWlCSFhDc20taUdpdlR2THpPMFUzZkJDa1JYT3dXN3lQQXRqZ3IydTFJXzhQOWlxRGNvOEJDekpRWUtTZA?oc=5",
       "source": "Reuters",
-      "date": "2026-12-09T06:15:58+00:00",
+      "date": "2026-12-09T06:07:00+00:00",
       "display_date": "Dec 09, 2026",
       "summary": "Crime watchdog to consider if fraud focus sufficient in its country assessments Reuters",
       "topics": [
@@ -896,17 +1115,6 @@
       ]
     },
     {
-      "title": "Canada's competition regulator probes waste management firm GFL's buyout of peer - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPcDRaSF9EXzhhcUNrTTE1TmwyVl92RkZWODNXNWxKdk9MX2RULVg2Q2xQejdxUm9rQjJoRkdSOGJ4bEhuQXRQY3ZzWTNOVTFEV0pYeUZRQ2tvaldRZVA5Z05VUVg1YWh2ZGhjR3Zyeks5dXNXRDNDQ1NuaFlNS0stc1J4bXBNLUxZckVaUmtlY1ppQk1aX25uWDkzSlFvSEhvUUJsUk94WXRLZElwa0pQOXJJS2Vjd1RSeHZIZy03d05lNmlRODBvd0NYaWd0NTRfMWc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-08T17:22:49+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "Canada's competition regulator probes waste management firm GFL's buyout of peer Reuters",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "SEC Proposes Amendments to Broker-Dealer Financial Responsibility Requirements for Crypto Assets",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-126-sec-proposes-amendments-broker-dealer-financial-responsibility-requirements-crypto-assets",
       "source": "SEC Press Releases",
@@ -962,34 +1170,12 @@
       ]
     },
     {
-      "title": "Siemens Desigo CC, Siveillance Control",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "CISA Malcolm",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-02",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-08T12:00:00+00:00",
       "display_date": "Dec 08, 2026",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to read and write data, bypass login requirements, inject fabricated indicators, leak exception detail, or execute scripts. The following versions of CISA Malcolm are affected: Malcolm <=v26.1...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens Industrial Edge",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or n...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1012,17 +1198,6 @@
       "date": "2026-12-08T12:00:00+00:00",
       "display_date": "Dec 08, 2026",
       "summary": "View CSAF Summary Hitachi Energy is aware of vulnerabilities that affect RTU500 product versions listed in this document. These vulnerabilities if exploited can have impact on confidentiality, integrity and availability of the product. Please refer to the Recommended Immediate Ac...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens Mendix Runtime",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-08T12:00:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several af...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1051,6 +1226,39 @@
       ]
     },
     {
+      "title": "Siemens Desigo CC, Siveillance Control",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-05",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Mendix Runtime",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-09",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary The products listed below contain a session management vulnerability that could allow a deactivated user to continue using an existing session to access and modify data within their previously granted permissions. Siemens has released new versions for several af...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Industrial Edge",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-342-06",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-08T12:00:00+00:00",
+      "display_date": "Dec 08, 2026",
+      "summary": "View CSAF Summary Siemens is currently assessing the impact of NGINX2Root (CVE-2026-123007, CVE-2026-123633, CVE-2026-123634, CVE-2026-121810, CVE-2026-113425) on Industrial Edge. Siemens is preparing fixes and recommends specific mitigations for products where fixes are not or n...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "EU proposes ban on crypto exchange KuCoin in Russia sanctions package, document shows - Reuters",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPamdZTlM2NEJOQkNMOGp0a0xtWW1zSmhhVTZuY1dtZEZSSzVhUFUwaWxZSmhKbUxSaXBZV29qOWl3Nld5a0c0bWdFcDBWa0NHNnZxNTVnYklsRHMzRUV5V3QzVmRnYk05SFNaTW1JMkVoTnBXUGRsR2tEUEF5b3lXeE44UzYyTnBMU2x3WG9UQTBWR0FBTFJSTW9VckNjUGFkTV80dnFEMkpUUFVzU192VGdvYks?oc=5",
       "source": "Reuters",
@@ -1065,7 +1273,7 @@
       "title": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say - Reuters",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPSDlqMDdkOVpsS1hxSWNkbjR3R01MYTNqSFo3aXNoTkpsbEZQVnFEVnc4WkdvamVfcjRPSnZYbHRQZ1R4NEIxaS0xY1lBX1NNZHdXdHJ2RG5VRjExYVd6Y1lJb1JJMVhydUl1YmJ4a3NIZWxfVEJCXzRBUUpsVHFrdzBKNjk1dXNPZXhlLXlDeGwwNURNUUVxYklacE9aY0pVQU5mRnlmdTVkVUdmbnpQcllTS1Q?oc=5",
       "source": "Reuters",
-      "date": "2026-12-08T07:07:00+00:00",
+      "date": "2026-12-08T07:16:25+00:00",
       "display_date": "Dec 08, 2026",
       "summary": "Chinese experts installed machinery at Iranian factory run by aerospace firm subject to US sanctions, sources say Reuters",
       "topics": [
@@ -1081,17 +1289,6 @@
       "summary": "Metrics-owned group behind Rockpool fined for late financial filings AFR",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Car giant hit hard by new privacy laws - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxORGphWnhjcUtua0JnUXJtWkxUUjZvSkxoZzY1X2tRQ1hxN3YwNzZ2aG9vYURJSUlHMmZTXzFGckdFelVfYXlxYlRnWVlfSzdIeXRjZFRYQ1lJN3ExMlV6enlvWkVRZDU3SEZBX28yd25mMnJwcE80T0RpTUl6cFdDMDFqemZNTmNpZ3BCX0d5aHpCSEdaVVpwMmwxeHNwb2hjY0RFQXVaWGxHM25aRS1mU3ZlVy1MeENtUDlNRDlIcXRBeGtLTW1HOGFFbWxmVXpHZEVxc0pBbk1oa1lOSnZYUzhWblpQejNVV1NrX1BHUWVwcThYYzB6ai1B?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-08T03:04:00+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "Car giant hit hard by new privacy laws The Australian",
-      "topics": [
-        "Data Privacy"
       ]
     },
     {
@@ -1134,17 +1331,6 @@
       "date": "2026-12-07T22:53:37+00:00",
       "display_date": "Dec 07, 2026",
       "summary": "US Attorney General Todd Blanche defended Nvidia’s compliance program Sunday, saying the Justice Department has no evidence the company is violating the law and calling Nvidia a “good corporate citizen.” The post Blanche defends Nvidia compliance program, blames third parties for...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "What lessons can CCOs learn from recent IT outages?",
-      "link": "https://www.complianceweek.com/uncategorized/what-lessons-can-ccos-learn-from-recent-it-outages/",
-      "source": "Compliance Week",
-      "date": "2026-12-07T22:21:34+00:00",
-      "display_date": "Dec 07, 2026",
-      "summary": "The recent Microsoft outage that prevented users worldwide from accessing Outlook email or conducting online meetings via Teams has shown how heavily companies depend on a handful of major IT providers—and how poorly prepared they are to manage disruption when a key service provi...",
       "topics": [
         "Regulatory Change"
       ]
@@ -1250,17 +1436,6 @@
       ]
     },
     {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/07/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-07T12:00:00+00:00",
-      "display_date": "Dec 07, 2026",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-145693 Microsoft Exchange Server Improper Neutralization of Input During Web Page Generation (Cross-site Scripting) Vulnerability This ty...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Israel must prevent more sanctions and cut debt, central bank chief says - Reuters",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPOWt0dExlbjd0NWNGZVVmVzRMYnZxUkdYNjFtRVFONDJSUGlJUE9LaldWV2NsUzY0ZzBJRWxJUzlzQ3d2YTBUQmpCZTNXWk5rbGthZ2taa2xCZDFyTkZGNjVSTVpuYUVDcGJXUThjT2VUcV9nMTZBU0NjVV9VdmY3QnA2OGxkbjBCdTFlZTR2dndSYWhVaGpBbUJ6QTc1MGFZQ0FMYWdmNko5QXhpTVZsVFltY3U2LTZNWHJxb0Rn?oc=5",
       "source": "Reuters",
@@ -1305,17 +1480,6 @@
       ]
     },
     {
-      "title": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOQ19VS0xlZ19xdUhWT2tONHJiQk1LaEM5V05MY3NoXzh4R3ZsQU9hLVo0VThzN1J5cFBBN3o2MlFLelRJQzJUUGZvR2VoejNFRnNidmoteS1tZHlBTEdsNmJVeFpJaWdzX3FteTl3a0VRVjhnbXIwUENDZFJVLXRUcnNlZG1kQTRkb3FVa1EwV0VwVllrTFJwSzhrbGRhVzZETWViSHluOUlteGFoU3c?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-05T00:57:00+00:00",
-      "display_date": "Dec 05, 2026",
-      "summary": "Nvidia Delays SEC Report, Cites Internal Control Weaknesses Bloomberg.com",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "Comptroller Statement on FFIEC Final Recommendation to Make Changes to the Uniform Financial Institutions Rating System",
       "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-111.html",
       "source": "Office of the Comptroller of the Currency",
@@ -1338,17 +1502,6 @@
       ]
     },
     {
-      "title": "Kazakh billionaire charged with $4bn fraud by SEC - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQVTl4bXBaeGllUVRtR2lMQTNjMGhTZGt5b2M4MmhuTU5mbTFpaldwWjlsVTBWNEhjNU9nYjJINUlMZ0lzeG5Qb19wSE1FV2Y5Wm82anRGNUthVTNyLVpVdXFKazRHdzM5Mkp6dlpPRmVwTm43czB5Q1ZTVTRKekRUUURXLWw?oc=5",
-      "source": "Financial Times",
-      "date": "2026-12-04T19:22:10+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Kazakh billionaire charged with $4bn fraud by SEC Financial Times",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "GRC Business Roundup: Achilles, LogicGate, SEON, SpeakUp & More",
       "link": "https://www.corporatecomplianceinsights.com/grc-business-roundup-achilles-logicgate-seon-speakup-more/",
       "source": "Corporate Compliance Insights",
@@ -1366,28 +1519,6 @@
       "date": "2026-12-04T17:28:39+00:00",
       "display_date": "Dec 04, 2026",
       "summary": "Holy poop, compliance professionals! The Justice Department and the Securities and Exchange Commission both dropped important new pieces of guidance Thursday on how companies should manage artificial intelligence risks in your corporate operations. Anyone involved in corporate co...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZGZ4R21jbGM4YmV6OUZ3U2lTM1RETEJwLW9jTmszcjd2ZWttYjdYN2ZJR1dEMmVBRkl1VndTTGlOcjVlVkpTdk1NVC1rU1plTEVZZzRNV2xfa1RwOVhRQ1dWUDh6T3JTaktXY0Fna255X3k3MDRnNHdnRlJJSzV3OEpOdlYyWXJKcVN0RUtZVlUzdXRoSzRJRG10LUJDM1ctel81WGJmSTZqZUp4QUE?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-04T16:53:28+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "SEC Accuses Billionaire Kazakh Brokerage CEO, Firm of Fraud Bloomberg.com",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPbWdUMl80RTJvU3dpeDBPZXRDYVcycDVUNnBCTXQ0N3VvU3UyQWlmOThub0ZUX21ZazIzYkdlMmgzOHpWaTItZ3hyZnlaUmdBVTVtWm5CTFp0bW4zaTZqcVpKOGpxdExnMHc5MFdLV3RDMGFqREpkc0J1TDlyRC01UWRkR3FvRU96ampJdGZYUS1HUGU5aXc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-04T16:26:11+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Tesla rolls out assisted-driving upgrade in China in regulatory breakthrough Reuters",
       "topics": [
         "Regulatory Change"
       ]
@@ -1457,28 +1588,6 @@
       "summary": "Littler surveys nearly 500 European employers on AI adoption, EU AI Act readiness, pay transparency delays, workforce cuts and mental health. The post Littler 2026 European Employer Survey Report appeared first on Corporate Compliance Insights .",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "State of Third-Party Risk Management 2026",
-      "link": "https://www.corporatecomplianceinsights.com/drata-third-party-risk-management-2026/",
-      "source": "Corporate Compliance Insights",
-      "date": "2026-12-03T18:30:35+00:00",
-      "display_date": "Dec 03, 2026",
-      "summary": "Drata surveys 309 security leaders on TPRM capacity limits, staffing gaps, third-party AI risk and the push for automation and continuous monitoring. The post State of Third-Party Risk Management 2026 appeared first on Corporate Compliance Insights .",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Cyber Startup Method Raises $140 Million to Secure Critical Services",
-      "link": "https://www.wsj.com/cio-journal/cyber-startup-method-raises-140-million-to-secure-critical-services-3cdc71ed?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-03T14:03:00+00:00",
-      "display_date": "Dec 03, 2026",
-      "summary": "The startup, founded by ex-Palantir employees with cyber backgrounds, boosted its valuation to $1.4 billion.",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -1656,17 +1765,6 @@
       "summary": "On 23 November 2026, M.R. Ratcliffe Consultants Limited entered administration. Lloyd Hinton and Kelly Knight of Insolve Plus were appointed joint administrators. The joint administrators are responsible for managing the affairs of the firm during the administration process. They...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Ford to end vehicle production in Germany, take up to $2.2 billion in charges",
-      "link": "https://www.cnbc.com/2026/12/01/ford-vehicle-production-germany-charges.html",
-      "source": "CNBC",
-      "date": "2026-12-01T15:07:46+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "About 2,300 jobs will be impacted when vehicle production ends at the Cologne Niehl plant, which produces two electric vehicles for Ford.",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -1870,17 +1968,6 @@
       ]
     },
     {
-      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/11/25/cisa-adds-10-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-11-25T12:00:00+00:00",
-      "display_date": "Nov 25, 2026",
-      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2023-25914 Danfoss AK-SM 800A Series Path Traversal Vulnerability CVE-2023-25915 Danfoss AK-SM 800A Series Improper Input Validation Vulnerab...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Agencies Announce Dollar Thresholds for Smaller Loan Exemption from Appraisal Requirements for Higher-priced Mortgage Loans",
       "link": "https://www.consumerfinance.gov/about-us/newsroom/agencies-announce-dollar-thresholds-for-smaller-loan-exemption-from-appraisal-requirements-for-higher-priced-mortgage-loans/",
       "source": "CFPB Newsroom",
@@ -1925,39 +2012,6 @@
       ]
     },
     {
-      "title": "Kandoo Car Credit Ltd enters administration",
-      "link": "https://www.fca.org.uk/news/news-stories/kandoo-car-credit-ltd-enters-administration",
-      "source": "FCA UK Regulatory News",
-      "date": "2026-11-23T14:54:00+00:00",
-      "display_date": "Nov 23, 2026",
-      "summary": "On 19 November 2026, Kandoo Car Credit Ltd (Kandoo) was placed into administration. Steve Kenny and Richard Cole of KBL Advisory Limited were appointed as joint administrators. Kandoo Car Credit (firm reference number 936619) operated as a motor finance credit broker arranging fi...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Bereaved families need support, not a battle with paperwork",
-      "link": "https://www.fca.org.uk/news/press-releases/bereaved-families-need-support-not-battle-paperwork",
-      "source": "FCA UK Regulatory News",
-      "date": "2026-11-23T09:01:00+00:00",
-      "display_date": "Nov 23, 2026",
-      "summary": "Investment firms must do more to help people dealing with the death of a loved one, after a review found confusing communications, delays and gaps in support. The FCA reviewed how financial advisers, wealth managers and investment platforms support bereaved families and those han...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "AI Agents Calling Your Hotline, Part II",
-      "link": "https://www.radicalcompliance.com/2026/11/23/ai-agents-calling-your-hotline-part-ii/",
-      "source": "Radical Compliance",
-      "date": "2026-11-23T05:07:26+00:00",
-      "display_date": "Nov 23, 2026",
-      "summary": "Today I want to return to a subject we raised last week: the prospect of whistleblowers directing their personal AI agents to research, draft, and submit misconduct reports to your internal hotline. Compliance professionals gave me some great feedback about how this could or coul...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "CTO of ‘RansomwareHelp’ Indicted for Wire Fraud",
       "link": "https://krebsonsecurity.com/2026/11/cto-of-ransomwarehelp-indicted-for-wire-fraud/",
       "source": "Krebs on Security",
@@ -1990,17 +2044,6 @@
       "summary": "The Securities and Exchange Commission today announced that it has obtained a temporary restraining order, asset freeze, expedited discovery, and other relief against Indianapolis-based Backward Hat Capital, its co-founders Phillip Williams and Devin…",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Geordie Shore star and illegal finfluencer sentenced for promoting high-risk investments on social media",
-      "link": "https://www.fca.org.uk/news/press-releases/geordie-shore-star-illegal-finfluencer-sentenced-promoting-high-risk-investments-social-media",
-      "source": "FCA UK Regulatory News",
-      "date": "2026-11-19T17:19:00+00:00",
-      "display_date": "Nov 19, 2026",
-      "summary": "Aaron Chalmers, a reality TV star and social media content creator, and finfluencer Jason Agbodza have been sentenced for illegally promoting an unauthorised foreign exchange trading scheme on social media. Chalmers, 39 and from Newcastle, was sentenced at City of London Magistra...",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -2169,39 +2212,6 @@
       ]
     },
     {
-      "title": "SEC Announces Roundtable on Machine-Understandable Data in the Age of Super Intelligence",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-106-sec-announces-roundtable-machine-understandable-data-age-super-intelligence",
-      "source": "SEC Press Releases",
-      "date": "2026-10-19T17:19:43+00:00",
-      "display_date": "Oct 19, 2026",
-      "summary": "The Securities and Exchange Commission announced today that it will host a roundtable on November 9, 2026, to discuss the use of machine-understandable data and Super Intelligence (SI) and related risks and costs.“In the age of SI, high-quality…",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Feds Suspect Ransom Negotiator Ran ShinyHunters Extortion Site",
-      "link": "https://krebsonsecurity.com/2026/10/feds-suspect-ransom-negotiator-ran-shinyhunters-extortion-site/",
-      "source": "Krebs on Security",
-      "date": "2026-10-19T13:48:56+00:00",
-      "display_date": "Oct 19, 2026",
-      "summary": "U.S. federal investigators pursuing the ShinyHunters hacking group that recently stole highly sensitive data from the FBI have identified executives at two different ransomware negotiation firms who maintained unusually close relations with the extortion group, KrebsOnSecurity ha...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "SEC Small Business Advisory Committee to Discuss IPO Modernization and Regulation Crowdfunding",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-105-sec-small-business-advisory-committee-discuss-ipo-modernization-regulation-crowdfunding",
-      "source": "SEC Press Releases",
-      "date": "2026-10-14T14:30:47+00:00",
-      "display_date": "Oct 14, 2026",
-      "summary": "The Securities and Exchange Commission’s Small Business Capital Formation Advisory Committee announced that it will hold a meeting on Tuesday, October 27, 2026, at 10 a.m. to continue discussing IPO modernization and explore potential policy…",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "CFPB Announces New Initiative to Address OCC-Uncovered Debanking by Large Banks",
       "link": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-new-initiative-to-address-occ-uncovered-debanking-by-large-banks/",
       "source": "CFPB Newsroom",
@@ -2210,28 +2220,6 @@
       "summary": "Today, the Consumer Financial Protection Bureau (CFPB) announced the next step in its work to advance President Trump’s fight against the debanking of businesses and individuals on the basis of their constitutionally protected rights",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "SEC Proposes Expanding Securities Eligible for Cross Trading by Registered Funds",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-104-sec-proposes-expanding-securities-eligible-cross-trading-registered-funds",
-      "source": "SEC Press Releases",
-      "date": "2026-10-09T14:59:00+00:00",
-      "display_date": "Oct 09, 2026",
-      "summary": "The Securities and Exchange Commission today proposed amendments to the Investment Company Act “cross-trading rule,” which permits transactions in securities between a registered fund and its affiliates under certain conditions. The proposed amendments…",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "SEC Seeks Final Judgment Against Former Western Asset Co-CIO Ken Leech in Cherry Picking Case",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-103-sec-seeks-final-judgment-against-former-western-asset-co-cio-ken-leech-cherry-picking-case",
-      "source": "SEC Press Releases",
-      "date": "2026-10-06T20:30:24+00:00",
-      "display_date": "Oct 06, 2026",
-      "summary": "The Securities and Exchange Commission today moved for entry of a final judgment by consent against Stephen Kenneth Leech II, the former co-chief investment officer of registered investment adviser Western Asset Management Company LLC, whom the SEC…",
-      "topics": [
-        "Data Privacy"
       ]
     },
     {
