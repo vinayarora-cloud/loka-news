@@ -1,7 +1,74 @@
 {
-  "last_updated": "December 13, 2026 11:32 UTC",
-  "total_count": 215,
+  "last_updated": "December 14, 2026 03:11 UTC",
+  "total_count": 218,
   "articles": [
+    {
+      "title": "Ex-Bahamian police chief to be arraigned on money laundering and drug charges - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExXU3RHN2ZoLWdIblFTcjBNU2lQdlE0LUFQSTJVU3RvNG4zXzRaazJfazRZQ1A3NXpVRkd5Sld3S1I1RUhzXzl1TUIydm8yOFBwS09IaFFobDBtY2R4VlYzX3VLMzJ5bHctbUxyc0RvNl9UREREdFlFbzdIQkJJeUk2TWVseTgySHJYU2VsSWQ3TjVpMmlBMC11NHFBZHFtRzU4QnhXRFBwZTVwOTBLQXlFRUNhd0V1T0Z1U01McHdYZHRJMTY1RHVwYw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-14T01:17:42+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "Ex-Bahamian police chief to be arraigned on money laundering and drug charges Reuters",
+      "topics": [
+        "Enforcement Actions",
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "ASX edges lower; Qantas jumps as oil dives; Origin reveals cyber incident",
+      "link": "https://www.smh.com.au/business/markets/asx-set-to-advance-as-wall-street-stops-the-bleeding-20261214-p61m4i.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "source": "The Sydney Morning Herald",
+      "date": "2026-12-14T00:16:27+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "The Australian sharemarket has made a steady start to the week after Wall Street finished last week on firmer ground after plummeting in its broadest selloff all year on Thursday.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
+      "link": "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-13T21:57:25+00:00",
+      "display_date": "Dec 13, 2026",
+      "summary": "WA strawberry growers and pastoralists grapple with the fallout of the cyber attack that knocked Woolworths offline.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRElxOHRmcnh5MWtiVzl1UnVrX3RBNFgxaWNoSVhmU1A2aE1IREN3OWpDejNwYU02a25RRTVzWkpvaXpvVXUyV19NbDRFUWcxM2JxdjdqdmdPY2NvcnhOZ2tOeXJxNjR1ZzJBdUkxbmloQ2hBT3ZWTXhPdk5jZXYtWTRwTUJHZW9uVnBLeWlBQzdKclRRaUVrekxkX18zMXN5Y0JNa1lYUENuNENSSXJfaXFtOA?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-13T17:39:02+00:00",
+      "display_date": "Dec 13, 2026",
+      "summary": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided Bloomberg.com",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "ESG Today: Week in Review",
+      "link": "https://www.esgtoday.com/esg-today-week-in-review-287/?utm_source=rss&utm_medium=rss&utm_campaign=esg-today-week-in-review-287",
+      "source": "ESG Today",
+      "date": "2026-12-13T12:29:00+00:00",
+      "display_date": "Dec 13, 2026",
+      "summary": "This week in ESG news: Sustainability reporting adoption at large companies passes 80% globally – […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Calls for new watchdog after class action funder sued for alleged lies - AFR",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxQdWhOaGhpTDBFWnhoN2hQbXFBSDMyV0xDYkt2UE9DMXhsT3EyOFpNaWRVRGNZN0VJWDJLc01KNFdSS2Y4aDRWOWFqQzF2QnowWnhMNVhJTi1JRlZfMzFaTzYyRW5pb01lTURRX1NmNEU1UXdyVFR4QVEwUGRLZTl3eEVDVFBwTGtnWTJLdHZqXzNCZDU2MnVaam50enRGZWxiMUFkUG10NnlkQU42X0JKUHpROEg1NlVDZF9WSWZJN2txandyQThBbmpXY0tGZHJ4WVBfVQ?oc=5",
+      "source": "AFR",
+      "date": "2026-12-13T09:00:00+00:00",
+      "display_date": "Dec 13, 2026",
+      "summary": "Calls for new watchdog after class action funder sued for alleged lies AFR",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
     {
       "title": "Logging contracts signed until 2040 to supply native forest wood",
       "link": "https://www.abc.net.au/news/2026-12-13/tasmanian-native-log-supply-contracts-signed-until-2040/107489350",
@@ -91,17 +158,6 @@
       ]
     },
     {
-      "title": "UK regulator backs away from investment trust voting curbs - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNXzZsMmVIVU1NRllsUFNSb0J1Ry13UmJiY3RQR0Z5LTZNOERlVE1XSWN4Q1Y0QzdDQ2V5eGVoeFdCVi0zc0pfcHV1SmRSVEktVkVfTlIxU3lpLXV1UUlncEo0QmRjdnVtckFuVE5CbmxfRlFvR2FBM0lrbWFuN2M4aWZBRUd1Q0NnZFhGbVdUcjlob0hIR2lNR3dEbnFrU2dQTkh2RWhZbDc2dw?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-11T21:03:31+00:00",
-      "display_date": "Dec 11, 2026",
-      "summary": "UK regulator backs away from investment trust voting curbs Reuters",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
       "source": "SEC Press Releases",
@@ -143,6 +199,17 @@
       "summary": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
       "topics": [
         "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Spain Balks at EU Bid to Lift Sanctions on Venezuela’s Rodriguez - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNV2FTUzFYcHJUQzY1Q2poWFY0cmI0X1g5eDZlUXZBekxCQ1RqTDM5S0Y4RWw1SzFmM0FmMl9YTTVQdTA5Y1ozaVgwSVZUekNfa2pQNFVTcnNDejZLS3lhUWpOYzVab3FzcEVENFd5d0VGcXJXRllFS3pVczRIVzVaMVpIOGF5dGtrbzh0VHF3dlBkLV8zVTYzcXV6SXliYU16WnJwWHlIN3VGcXlTM0ZYbGxwYjFWdw?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-11T17:38:09+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Spain Balks at EU Bid to Lift Sanctions on Venezuela’s Rodriguez Bloomberg.com",
+      "topics": [
+        "AML & Sanctions"
       ]
     },
     {
@@ -463,17 +530,6 @@
       "summary": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions Reuters",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "See your identity pieced together from stolen data",
-      "link": "https://www.abc.net.au/news/2026-12-11/data-breaches-your-identity-interactive/107483892",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-10T18:30:45+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Millions of Australians have been caught up in data breaches this week after cyber attacks on several major brands. Here's how much of your personal information is available online.",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -912,17 +968,6 @@
       "summary": "Synthetic fuels hardware manufacturer Rivan Industries announced that it has raised $100 million in a […]",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Ford Appoints Emily Frascaroli as New Chief Sustainability Officer",
-      "link": "https://www.esgtoday.com/ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer/?utm_source=rss&utm_medium=rss&utm_campaign=ford-appoints-emily-frascaroli-as-new-chief-sustainability-officer",
-      "source": "ESG Today",
-      "date": "2026-12-09T12:51:43+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Ford Motor Company announced the appointment of Emily Frascaroli as Chief Sustainability Officer and Executive […]",
-      "topics": [
-        "ESG & Sustainability"
       ]
     },
     {
@@ -1434,17 +1479,6 @@
       "summary": "Miracles never cease! The Securities and Exchange Commission filed its first FCPA enforcement action in two years last week, a $17.6 million settlement with speciality printer RR Donnelley for books-and-records violations that happened at its Brazilian subsidiary in the 2010s. De...",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Bezos-backed minority investment in Liverpool receives regulatory approval - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYTR1NGF4TWVqdW9Xbm40T241b1p4VmRRNWlhd0E1Nk9WQ1U2VElvcE1IaVlDZzlaRWJSbENINE1yaDJJZV9lQnJEVTliT3QwbElXbnB4U2lLUVlfX21MTERBQlBfeDNIUFJWZTZBV19vRno1Uk9KQ3JsV0RsMzBrUmI2LUpicDhQNU1WLXVCWW45ME91bFozbGFRS0NxaG5wejU0OTVhV281Vm1hblVtTG5YWXd2ZElCeEt5b0V0d0tzOTJqeEE?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-07T12:50:41+00:00",
-      "display_date": "Dec 07, 2026",
-      "summary": "Bezos-backed minority investment in Liverpool receives regulatory approval Reuters",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
