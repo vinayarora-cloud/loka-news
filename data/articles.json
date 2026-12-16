@@ -1,7 +1,172 @@
 {
-  "last_updated": "December 15, 2026 18:11 UTC",
-  "total_count": 228,
+  "last_updated": "December 16, 2026 09:05 UTC",
+  "total_count": 221,
   "articles": [
+    {
+      "title": "BT Group’s Rescue Deal for Telecom Rival TalkTalk Cleared by U.K. Government",
+      "link": "https://www.wsj.com/business/telecom/bt-groups-rescue-deal-for-telecom-rival-talktalk-cleared-by-u-k-government-16316ee3?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-16T08:16:00+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "The U.K. Secretary of State for Digital, Culture, Media and Sport Lisa Nandy said that further regulatory uncertainty could threaten TalkTalk’s financial and operational stability.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Calls grow for more law enforcement as safety concerns sweep NYC - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOVRxQVhLckVySWEyLW9vS0NhSm5lclIyY2gwVlc2WDNwZTN1d1ZBVnpkMXBZM1duZGtIamMwd290RTY1SzR2SmhwZ3BndXM1RW9OUGxkOC0wTGZjRjMtWXBUNlJCc3RIRG5uWklVcFdiWkk3QlpyUTJoSUZsc3RCYWxVckd1Wm1NeE9GT25oMTJUS0NYOGdNTU5NNDlDTEZFajBXSERxSm1rczdHX3E1N2NIOHhLamt3NEt0MDNNdWdRMDE3Y3FpOWNtYVlSUnpqaDF2TlRacWFDRnYxVC1kcEdpYzZ6bU0?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-16T07:51:19+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "Calls grow for more law enforcement as safety concerns sweep NYC The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Canberra's wealth and prosperity make it a target for cyber attacks",
+      "link": "https://www.abc.net.au/news/2026-12-16/canberra-government-security-amid-cyber-crime-spike/107504802",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-16T05:07:35+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "As a range of recent high-profile organisations have suffered digital assaults, the ACT's chief information security officer says the territory is as well-placed as anyone to resist the cyber attacks.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "The DOJ speaks on artificial intelligence: A new chapter in corporate compliance",
+      "link": "https://www.complianceweek.com/artificial-intelligence/the-doj-speaks-on-artificial-intelligence-a-new-chapter-in-corporate-compliance/",
+      "source": "Compliance Week",
+      "date": "2026-12-16T04:41:19+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "The DOJ’s new AI Memo shows how prosecutors will evaluate corporate AI governance, from delegated authority to board oversight. Companies can hand tasks to AI, but they can’t hand off accountability for compliance. The post The DOJ speaks on artificial intelligence: A new chapter...",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "AI decryption advances prompt regulators to call for faster post-quantum transition",
+      "link": "https://www.complianceweek.com/artificial-intelligence/ai-decryption-advances-prompt-regulators-to-call-for-faster-post-quantum-transition/",
+      "source": "Compliance Week",
+      "date": "2026-12-16T03:39:30+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "Regulators worldwide have told banks and other organizations to accelerate transition towards post-quantum encryption. The post AI decryption advances prompt regulators to call for faster post-quantum transition appeared first on Compliance Week .",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
+      "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
+      "source": "Krebs on Security",
+      "date": "2026-12-16T03:00:29+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusio...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Beijing-owned agriculture giant fined $15m for market manipulation - AFR",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGgyNG1wT2RqcnlBWi1tUFB2VG5iZkdORHo0WXBXTHZKdDdkc0JyRXJUb2RHd3ByMUJiLVdJbFpXMmRaZGY5UlhJaDRka0ZWaWlhY3hjYllnUEY3eWxoM3d5SnlxUWtaN1lTMzNkelE2NjR0eUY5QldNMEQ5c2JBZ0RObGI4SEYyRW5QdjRnRUZPd3RxREJHRmtTaXQ3MUxlSDhObko5dWhnN3NnMVJWb3VldEg0ZUtibzduYkJB?oc=5",
+      "source": "AFR",
+      "date": "2026-12-16T02:59:00+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "Beijing-owned agriculture giant fined $15m for market manipulation AFR",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "California bill could put auditors inside OpenAI, Anthropic and add a kill switch",
+      "link": "https://www.complianceweek.com/artificial-intelligence/california-bill-could-put-auditors-inside-openai-anthropic-and-add-a-kill-switch/",
+      "source": "Compliance Week",
+      "date": "2026-12-16T00:20:22+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "California lawmakers introduced a bill that would embed independent auditors inside major AI companies. The post California bill could put auditors inside OpenAI, Anthropic and add a kill switch appeared first on Compliance Week .",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "UnitedHealth issues mixed 2027 outlook as it works on turnaround",
+      "link": "https://www.cnbc.com/2026/12/15/unitedhealth-2027-financial-outlook.html",
+      "source": "CNBC",
+      "date": "2026-12-15T23:16:17+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "UnitedHealth issued its 2027 guidance ahead of an investor day on Wednesday.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "How Do You Know What You Don’t Know About AI?",
+      "link": "https://www.corporatecomplianceinsights.com/how-do-you-know-what-you-dont-know-about-ai/",
+      "source": "Corporate Compliance Insights",
+      "date": "2026-12-15T23:05:31+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "The post How Do You Know What You Don’t Know About AI? appeared first on Corporate Compliance Insights .",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Goldman Sued by Pension Fund Over ‘VIP’ Shareholder Voting Plan - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQNjlUZ2RlODBLOXJyTHpvNk1CdVpRNWFFdGtGamFjTnZqS0ZEbmZVbXVUY1B4QmRNYXhCVVh3YkdWT2ljYmFVaDY0NUMwOTNtQ0hxX2dJbVFSajVjd2ZWcVNYdmlUeXFNaWFpbTN3VHd4QkxaeGJwZzFLc2NqY2dSRHo0RzJmRlhuaFliNmhHOTFCLXlFRjN5NWw4MklkSVh1UFBEeTVmTC1XNDJSLUpRdzBR?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-12-15T21:53:20+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "Goldman Sued by Pension Fund Over ‘VIP’ Shareholder Voting Plan Bloomberg",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "What Is Justice Dept. Fraud Division Doing?",
+      "link": "https://www.radicalcompliance.com/2026/12/15/what-is-justice-dept-fraud-division-doing/",
+      "source": "Radical Compliance",
+      "date": "2026-12-15T19:40:06+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "Last week the head of the Justice Department’s new Fraud Division delivered a speech on how he wants to crack down on fraud against the government — and honestly, compliance folks, I have questions. I’m not sure the Fraud Division’s ambitions will mean all that much for the compl...",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "ICC urges EU to act ‘now’ to protect it against US sanctions - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMDFxV2pqS1M1NUZLRkhnQzB2b25fQ3gtNFpuem5ZemRwZGh6ZFlXc3RKc01vb2Z0dzMzNlVOSm5sSkcySjhjcmJUeU9RR0RoSGNyRy1LYUhFc084dFo5dzlzTVZJdldiY2x3RTlaZjk4cFlscHp3R09PQkVMb0R5bVdoN2xLc0RpZ2VZMGRoaFFxc1phM2dneHloLTFYYW9kc0djT2FVZ2V2aHc1QnJsa05QVWtJUUtyc0l4TjFwSnF0UG9xcUtfX2RlUkJydkk4TjFIcTJGSG52eVdmYmlGaGNVVmVHNGs?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-15T18:40:32+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "ICC urges EU to act ‘now’ to protect it against US sanctions The Australian",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "SEC Hosts Examinations Summit With CFTC, FINRA and NFA",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-133-sec-hosts-examinations-summit-cftc-finra-nfa",
+      "source": "SEC Press Releases",
+      "date": "2026-12-15T18:00:14+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "As part of ongoing harmonization efforts, today senior officials from the Securities and Exchange Commission (SEC) and the Commodity Futures Trading Commission (CFTC) participated in a summit with officials from the Financial Industry Regulatory…",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "India court pauses probe of Walmart's Myntra after potential $535 million penalty warning - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPeGp5MTJyZjIta3dKWFB4cHpnNWRFazB5M0xSZU4teEJFYUxQa2VOaDJDdEc4NW5vSndoejAxcGtKODZVbTBnMXQzVDNMb0lhRk5xQ1ZKTGpMcU5GV3FYbjQwOUhsOGlXRnZZMnVObWxPMmRydFdSM2lNSXZpd0VucC0zRWZJaWFHeU0taDFfMUVCWktrSGtiTg?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-15T16:26:51+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "India court pauses probe of Walmart's Myntra after potential $535 million penalty warning Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
     {
       "title": "Measured, Not Modeled: Why Data Center Sustainability Needs Continuous Emissions Data",
       "link": "https://www.esgtoday.com/measured-not-modeled-why-data-center-sustainability-needs-continuous-emissions-data/?utm_source=rss&utm_medium=rss&utm_campaign=measured-not-modeled-why-data-center-sustainability-needs-continuous-emissions-data",
@@ -69,17 +234,6 @@
       ]
     },
     {
-      "title": "ACCC demands crackdown on port giants over ‘market failure’ - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNm5kVll1SHJFTk83NHB3N3I4OU9FWlZUUW9fUlhUaVBVT1g2dUVXUTBfc1RuWTNSNGlnRDVOaHpxNlJSdFh5TEh6NkNHS1BhLU9RclkydHBRVWdEdUJ3RkIyMEkxcTB5UERqU0thX3hoSXVlTVU4NEVvd1F5UTFzSlBkQzFUbGlDNWtDZTJ1MkUwNFBOM0EyVmZjbnBIN0VkRGNpaW43d3FUNnNwX0tCRHZ4NE9aclJTcTJkdmk3S1dBY2RSdFI1ZzBQYzJCM1gweDc2X29RNU1WTGRXUlFqS3FB?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-15T13:53:32+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "ACCC demands crackdown on port giants over ‘market failure’ The Australian",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "CDP Issues Italy’s First Digital Green Bond",
       "link": "https://www.esgtoday.com/cdp-issues-italys-first-digital-green-bond/?utm_source=rss&utm_medium=rss&utm_campaign=cdp-issues-italys-first-digital-green-bond",
       "source": "ESG Today",
@@ -88,17 +242,6 @@
       "summary": "Italian state-backed development bank Cassa Depositi e Prestiti (CDP) announced the issuance of Italy’s first […]",
       "topics": [
         "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "ICC urges EU to act ‘now’ to protect it against US sanctions - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPMDFxV2pqS1M1NUZLRkhnQzB2b25fQ3gtNFpuem5ZemRwZGh6ZFlXc3RKc01vb2Z0dzMzNlVOSm5sSkcySjhjcmJUeU9RR0RoSGNyRy1LYUhFc084dFo5dzlzTVZJdldiY2x3RTlaZjk4cFlscHp3R09PQkVMb0R5bVdoN2xLc0RpZ2VZMGRoaFFxc1phM2dneHloLTFYYW9kc0djT2FVZ2V2aHc1QnJsa05QVWtJUUtyc0l4TjFwSnF0UG9xcUtfX2RlUkJydkk4TjFIcTJGSG52eVdmYmlGaGNVVmVHNGs?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-15T12:45:08+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "ICC urges EU to act ‘now’ to protect it against US sanctions The Australian",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -186,6 +329,17 @@
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
       "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or poten...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verificat...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -335,6 +489,17 @@
       ]
     },
     {
+      "title": "Tech giants still failing to detect child sexual abuse material",
+      "link": "https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-15T11:49:22+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "Regulator eSafety warns technology giants are failing to address critical safety gaps, with artificial intelligence creating \"new pathways of abuse\".",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
       "title": "Power Sustainable Raises Over $500 Million for Energy Transition Infrastructure Fund",
       "link": "https://www.esgtoday.com/power-sustainable-raises-over-500-million-for-energy-transition-infrastructure-fund/?utm_source=rss&utm_medium=rss&utm_campaign=power-sustainable-raises-over-500-million-for-energy-transition-infrastructure-fund",
       "source": "ESG Today",
@@ -354,6 +519,17 @@
       "summary": "UK sanctions South Sudan individuals suspected of driving atrocities and instability Reuters",
       "topics": [
         "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "ACCC demands crackdown on port giants over ‘market failure’ - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNm5kVll1SHJFTk83NHB3N3I4OU9FWlZUUW9fUlhUaVBVT1g2dUVXUTBfc1RuWTNSNGlnRDVOaHpxNlJSdFh5TEh6NkNHS1BhLU9RclkydHBRVWdEdUJ3RkIyMEkxcTB5UERqU0thX3hoSXVlTVU4NEVvd1F5UTFzSlBkQzFUbGlDNWtDZTJ1MkUwNFBOM0EyVmZjbnBIN0VkRGNpaW43d3FUNnNwX0tCRHZ4NE9aclJTcTJkdmk3S1dBY2RSdFI1ZzBQYzJCM1gweDc2X29RNU1WTGRXUlFqS3FB?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-15T10:23:32+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "ACCC demands crackdown on port giants over ‘market failure’ The Australian",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -380,25 +556,14 @@
       ]
     },
     {
-      "title": "‘It’s happening everywhere’: Hotel guests hit by WhatsApp phishing scam after booking hack - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXB6VWxINTJwQ1RoU0lTem91Z2VfU25memlIeUtra3gtY1FjRzJwQW95MW9QN0FVVFNaQW1mdzRNOW4xSHh4UkJPa2dxMDhBREMtUzJMaVlieEJRR2NndnJncEdzbVFfTG44cUtSYTBKNExUU2h4MEVqVmRQQjNJZ3J5NG55Zkd5RkZEMU1DN3M5eGllOWlrMWNmRzRuek9QZ3ZFV25SSnJPb3NQd0pMZl9lMVVMeklMSHY2YTV3YXdJUzZiR2otajgyVWYzb3Iyc3RqZ2tiakNFRGdHbXp0VWJtMzFCQkdxWTFRRV9ma3ZiUUt2MXhmakJvM3RZX0dD?oc=5",
+      "title": "Excite expands renewables cyber and IT contract - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOM0NGa2VGODQzcTVsMFAwMUxUUEJQWWNKekVXX1J3aXgxZHl5R1pfclJsSlFFY2lSd0tFRXJXc3BUN29nX1dMZWZZTF9jX0l6Ykt5c0VwSmxycmtqN25INGlPQ1BPZU5jRURIV1VJazFBOTZMOVZ4Vmt4RHNmSlVhZzRjVlhhYWF3WVVfMnBtaE5SV1F1Y3NBdmM0QWFrWndNMGMwV2FIcVVJVnBPVUVvSk9yTHhrN0NkMmhndEk1dkRYODdXN2xmb0dES1J3cHBvd0JGMEpESDd3cjRWNlJCNU5ncW5iWkIyV3owbzBiRjBHcEN1VmNjbklkSzFkbnozVmdmYg?oc=5",
       "source": "The Australian",
-      "date": "2026-12-15T08:50:40+00:00",
+      "date": "2026-12-15T07:25:04+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "‘It’s happening everywhere’: Hotel guests hit by WhatsApp phishing scam after booking hack The Australian",
+      "summary": "Excite expands renewables cyber and IT contract The Australian",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "How new EU sanctions could move major sport abroad - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPT01OUjFpZGZ4bV9LZUFNbG8tNW9pQUxQcXg3V3NMbGJFYnJQaUFHNERUSW5lSTdpcTAwY0NxQnJmNVFPeklYUVJ0clYyZWxVSW5FM2lCYkJqaVg1cW9KVnVNN2xvR21MTV96LVM1MG1uWUsyNklOdVM1WlR6OXFtR1lkWWN2WnJ1UzAwMjNRQk5rZ0NuNk5NTFh6dVU2UUVVbHU5RmkwLVNWXzNJX01UcXpHU1d1MXRqczFteFl5dklyVmFTaWZMV0RTSFZuTUNCWXY0cmJtYzlSWTFOZlJ0NjluMlFlMms2a1dJdVhxM1RXVFNRLUpkQUdZSHFBb2JqLXRkOXVR?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-15T08:24:03+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "How new EU sanctions could move major sport abroad The Australian",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -413,12 +578,12 @@
       ]
     },
     {
-      "title": "Excite expands renewables cyber and IT contract - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOM0NGa2VGODQzcTVsMFAwMUxUUEJQWWNKekVXX1J3aXgxZHl5R1pfclJsSlFFY2lSd0tFRXJXc3BUN29nX1dMZWZZTF9jX0l6Ykt5c0VwSmxycmtqN25INGlPQ1BPZU5jRURIV1VJazFBOTZMOVZ4Vmt4RHNmSlVhZzRjVlhhYWF3WVVfMnBtaE5SV1F1Y3NBdmM0QWFrWndNMGMwV2FIcVVJVnBPVUVvSk9yTHhrN0NkMmhndEk1dkRYODdXN2xmb0dES1J3cHBvd0JGMEpESDd3cjRWNlJCNU5ncW5iWkIyV3owbzBiRjBHcEN1VmNjbklkSzFkbnozVmdmYg?oc=5",
+      "title": "‘It’s happening everywhere’: Hotel guests hit by WhatsApp phishing scam after booking hack - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXB6VWxINTJwQ1RoU0lTem91Z2VfU25memlIeUtra3gtY1FjRzJwQW95MW9QN0FVVFNaQW1mdzRNOW4xSHh4UkJPa2dxMDhBREMtUzJMaVlieEJRR2NndnJncEdzbVFfTG44cUtSYTBKNExUU2h4MEVqVmRQQjNJZ3J5NG55Zkd5RkZEMU1DN3M5eGllOWlrMWNmRzRuek9QZ3ZFV25SSnJPb3NQd0pMZl9lMVVMeklMSHY2YTV3YXdJUzZiR2otajgyVWYzb3Iyc3RqZ2tiakNFRGdHbXp0VWJtMzFCQkdxWTFRRV9ma3ZiUUt2MXhmakJvM3RZX0dD?oc=5",
       "source": "The Australian",
-      "date": "2026-12-15T06:55:03+00:00",
+      "date": "2026-12-15T05:55:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "Excite expands renewables cyber and IT contract The Australian",
+      "summary": "‘It’s happening everywhere’: Hotel guests hit by WhatsApp phishing scam after booking hack The Australian",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -447,17 +612,6 @@
       ]
     },
     {
-      "title": "Poultry giant flags $20m hit and food waste as Woolies cyber woes bite",
-      "link": "https://www.smh.com.au/business/companies/poultry-giant-flags-20m-hit-and-food-waste-as-woolies-cyber-woes-bite-20261215-p61miz.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-12-15T00:30:14+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "Ingham’s will take a significant financial hit from the Woolworths cyberattack, and many other suppliers also face food wastage issues.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Public-private financial crime partnerships are combating soaring global fraud says FATF report",
       "link": "https://www.complianceweek.com/aml/public-private-financial-crime-partnerships-are-combating-soaring-global-fraud-says-fatf-report/",
       "source": "Compliance Week",
@@ -469,14 +623,36 @@
       ]
     },
     {
-      "title": "CFTC Sued by 24 States in Fight for Control of Sports Betting - Bloomberg.com",
+      "title": "UK sets out regulatory plan for approving personalised cancer therapies - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTjFGdkY0cmJHTXhacDkxX0FEWUp0WE5ybURaV2hNOENqWWpYWEQ5UWhGQkp4aDhIWmZvUW1vVk9xZmdvRTZUS1NubTMzaXZFaWN2bWNLT1BidURON0xxTWcxUmZLbTc4cE9TS2VQN3JaSTRiOUxyZVVOSjFNbkdqdzE2T0JmdzdxRWYxYlRzMjQ4cTYzTi04WEFjaDdfSkZnOUt2MlVPbnpmb202dDZQWUZMOE9VSXZ5S1oxWQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-14T23:34:45+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "UK sets out regulatory plan for approving personalised cancer therapies Reuters",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "CFTC Sued by 24 States in Fight for Control of Sports Betting - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNMHVkaFpCTHAyOGpZei1FSDFRRjZ1Z1loemdCcG5ZT1U1U3BrZWZvckpkdlpuSW9DeHlEQnVIUko3MjV5MktYVXNxNG9NeEhvNUFabWFRTlFYdjZCajJCTWNvUHZ5RWduT2llekVSM2NkV1k2N2NIS21OaG9pYXUzWFJJMDBZQ3BWRjlscE9kNEJ5dUx4SUdTdXBZbDJTUDMyb1FHUzZOcElZbmhYaklrcXF3?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-14T23:03:55+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "CFTC Sued by 24 States in Fight for Control of Sports Betting Bloomberg.com",
+      "summary": "CFTC Sued by 24 States in Fight for Control of Sports Betting Bloomberg",
       "topics": [
         "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "How new EU sanctions could move major sport abroad - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPT01OUjFpZGZ4bV9LZUFNbG8tNW9pQUxQcXg3V3NMbGJFYnJQaUFHNERUSW5lSTdpcTAwY0NxQnJmNVFPeklYUVJ0clYyZWxVSW5FM2lCYkJqaVg1cW9KVnVNN2xvR21MTV96LVM1MG1uWUsyNklOdVM1WlR6OXFtR1lkWWN2WnJ1UzAwMjNRQk5rZ0NuNk5NTFh6dVU2UUVVbHU5RmkwLVNWXzNJX01UcXpHU1d1MXRqczFteFl5dklyVmFTaWZMV0RTSFZuTUNCWXY0cmJtYzlSWTFOZlJ0NjluMlFlMms2a1dJdVhxM1RXVFNRLUpkQUdZSHFBb2JqLXRkOXVR?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-14T21:08:00+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "How new EU sanctions could move major sport abroad The Australian",
+      "topics": [
+        "AML & Sanctions"
       ]
     },
     {
@@ -535,12 +711,12 @@
       ]
     },
     {
-      "title": "Wall Street Regulator Warns Broker-Dealers of Microcap IPOs - Bloomberg.com",
+      "title": "Wall Street Regulator Warns Broker-Dealers of Microcap IPOs - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUh5Q2dYUXVSajVuQ1Jkclk3TzRJNk5RTHpCSHhKQlZubHhNd0tGRmZTTTZ1bEYyQmFJNy1sZFFOY2w2YXBLZVFHajl2aUJib0FUYlBSdF9CSWxOdTNaU1FseTlyR1RsS3dEUDd0d2c5MmplTUkzeVdUYnZLYkxPMGJIUWs1N2JXSUxuelVaZUhlSWplYTluMzk5bGtYN0tidXJjZlZLQjQ4LXFpLWc?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-14T17:24:15+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "Wall Street Regulator Warns Broker-Dealers of Microcap IPOs Bloomberg.com",
+      "summary": "Wall Street Regulator Warns Broker-Dealers of Microcap IPOs Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -579,23 +755,12 @@
       ]
     },
     {
-      "title": "Australia's corporate regulator proposes tougher rules for private credit funds - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUV3dW9acFlfUmk0RG1UVHNBbzhwNXVNM0NOS080YmZvQWNndTdfa1NqX3QxRG40Njh5VGZlZ196NnRjNzZ2bFNpSTZrdVQxamozVExzSWM2aVNuUnpPeFY0TFA2ckg1X3BLV0VIUERNbEJYbS01ZGt1cm4wQnppaUxEWGhIcGN2UFAzWWZucUFsUXFMOWdqOC1TTUhYdnVLTmc3M2JnWnJxV1NBSW15NmxfTGxacWhuMDA2NmQ4eTR1OHdPOWc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-14T16:30:11+00:00",
-      "display_date": "Dec 14, 2026",
-      "summary": "Australia's corporate regulator proposes tougher rules for private credit funds Reuters",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push - Bloomberg.com",
+      "title": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOcWl6cFdsa2E0cElLSnB2WDNGOFhHaVdyUVpCNTFGMlBHQlhCOWtRekNuYnhvZUt6bUN4aDZET1VuS2lQc1F0TV91LU5ZYnBTOGtZUzZSYnF6Q3pENTNQWDhpOUVvdzJnd19odkZwd2xmZjdJYVd0OEdEZ2RwY3JVQ2NVQ0dpaGRrSkkxLVZybFBzODdqR0xwM1ROQ3M4bWJWb1h4MFVKZkVNWFNVUzRfUHNJTGE?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-14T16:00:26+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push Bloomberg.com",
+      "summary": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -679,23 +844,23 @@
       ]
     },
     {
-      "title": "UK sets out regulatory plan for approving personalised cancer therapies - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQTjFGdkY0cmJHTXhacDkxX0FEWUp0WE5ybURaV2hNOENqWWpYWEQ5UWhGQkp4aDhIWmZvUW1vVk9xZmdvRTZUS1NubTMzaXZFaWN2bWNLT1BidURON0xxTWcxUmZLbTc4cE9TS2VQN3JaSTRiOUxyZVVOSjFNbkdqdzE2T0JmdzdxRWYxYlRzMjQ4cTYzTi04WEFjaDdfSkZnOUt2MlVPbnpmb202dDZQWUZMOE9VSXZ5S1oxWQ?oc=5",
+      "title": "Man City's appeal against 114 financial rule breaches gets under way - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOdHZqc3o3N3ZEa2U4WE5kb0EzaEV4aDFLMWtDSzROdV8wTDF3MlZJS19jaWQ5d25SMjVaQzMtZC1nVDBiZjdVZlJHbkFEMGtkTWtQVzJlSEdJclBaUGxlMGEzTnkxUUxLQ2pjUUxJUGtZaUhOQmMyUmQ2RWZNZE8tWWptcGRFS3JWUF9DY3JnYUlpM3ptbU5ielpQcDZIWnBpRVhsc0Nqd3NWNExuR1E1WkhMQ2JQYjF3?oc=5",
       "source": "Reuters",
-      "date": "2026-12-14T11:28:17+00:00",
+      "date": "2026-12-14T10:54:56+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "UK sets out regulatory plan for approving personalised cancer therapies Reuters",
+      "summary": "Man City's appeal against 114 financial rule breaches gets under way Reuters",
       "topics": [
         "Regulatory Change"
       ]
     },
     {
-      "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com",
+      "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-14T10:22:18+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "China Lifts Sanctions on German Company in ASML Supply Chain Bloomberg.com",
+      "summary": "China Lifts Sanctions on German Company in ASML Supply Chain Bloomberg",
       "topics": [
         "AML & Sanctions",
         "Operational & Enterprise Risk"
@@ -735,47 +900,25 @@
       ]
     },
     {
-      "title": "Fruit piles up at Perth's biggest market as Woolworths hack bites",
-      "link": "https://www.abc.net.au/news/2026-12-14/woolworths-cyber-hack-wa-fresh-produce-growers-impacted/107496642",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-14T08:08:48+00:00",
+      "title": "Putin Criticizes Sanctions, Denies Ukraine War an Invasion in G20 Address - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNdU5uc1hoRUxIMHdYOW5fWDVaZm9PQkROUV9MNzhTa1JjM2RHa191SHV6azNQUFBkRHBjcmd4REhKUzdmUkV2M0Z1Qk5RMTMyNjhuUzdtYlFDWmNBaU5TS0MzdVppNXJCMHd3VGRaRGVxdXFQLTQ4WjJiWEJaaGlwa3h4UlROZ0lqNVdXQTdneng1NnpkbmhwVlU5cUZ0SFhhMVItRTlMdEU4aE1sczY0QUZ1QnpEN1JTUzVtRm1BLXJ0SXZu?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-12-14T08:00:00+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "The Woolworths hack has left some fruits in oversupply, as the ripple effects of the cyber attack are keenly felt by fresh produce growers.",
+      "summary": "Putin Criticizes Sanctions, Denies Ukraine War an Invasion in G20 Address Bloomberg",
       "topics": [
-        "Cybersecurity Risk"
+        "AML & Sanctions"
       ]
     },
     {
       "title": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says - Reuters",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnhzaHM2U040S29EWTc3NzdSb3lGampYNEpCLTdsOFBYM0VNSF83RU55TGNETXpMUDJFa0VVTEppWVRQM1hFR0ZvMk13a21UbTFnMi1pNElROW55SkNoQjdodlJ5V0hUc3NvcG9ZZVIzTVFJRVduTEdvZy1PczUxY1Y1Sy0wdUoyRDBEZzBicElBYXRwanZCblplc3NFUTNBOXZZcWVkMmIzR1VwUVNLNUVrSFRHcjgtb3VHd1ZONFkyNHJOaEt3?oc=5",
       "source": "Reuters",
-      "date": "2026-12-14T07:56:55+00:00",
+      "date": "2026-12-14T07:56:00+00:00",
       "display_date": "Dec 14, 2026",
       "summary": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says Reuters",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Woolworths shares tumble as financial fallout of cyber attack mounts",
-      "link": "https://www.abc.net.au/news/2026-12-14/woolworths-shares-drop-after-cyber-attack-hack/107498898",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-14T07:46:12+00:00",
-      "display_date": "Dec 14, 2026",
-      "summary": "Retail giant Woolworths tumbles on the share market as the company starts to count the financial cost of a highly disruptive cyber attack.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "At least 50 trapped after Indian mine blast as carbon monoxide blocks rescuers",
-      "link": "https://www.abc.net.au/news/2026-12-14/india-mine-blast-traps-miners-rescue-efforts/107498602",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-14T07:09:20+00:00",
-      "display_date": "Dec 14, 2026",
-      "summary": "A deadly explosion has triggered a large-scale rescue operation involving India's air force as well as teams from the national ⁠disaster response agency.",
-      "topics": [
-        "ESG & Sustainability"
       ]
     },
     {
@@ -790,25 +933,14 @@
       ]
     },
     {
-      "title": "Fresh produce returned to Tasmanian farm in wake of Woolworths hack",
-      "link": "https://www.abc.net.au/news/2026-12-14/tas-produce-from-tasmania-affected-by-woolies-hack/107496874",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-14T03:41:21+00:00",
+      "title": "Australia's corporate regulator proposes tougher rules for private credit funds - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUV3dW9acFlfUmk0RG1UVHNBbzhwNXVNM0NOS080YmZvQWNndTdfa1NqX3QxRG40Njh5VGZlZ196NnRjNzZ2bFNpSTZrdVQxamozVExzSWM2aVNuUnpPeFY0TFA2ckg1X3BLV0VIUERNbEJYbS01ZGt1cm4wQnppaUxEWGhIcGN2UFAzWWZucUFsUXFMOWdqOC1TTUhYdnVLTmc3M2JnWnJxV1NBSW15NmxfTGxacWhuMDA2NmQ4eTR1OHdPOWc?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-14T02:00:53+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "Tasmanian produce grown for the interstate market has been unable to leave the island as the fallout from the Woolworths cyber attack continues.",
+      "summary": "Australia's corporate regulator proposes tougher rules for private credit funds Reuters",
       "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Businesses could lose $50k a week due to Woolworths cyber attack",
-      "link": "https://www.abc.net.au/news/2026-12-14/cyber-attack-south-australian-businesses-nippys/107495636",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-14T03:30:40+00:00",
-      "display_date": "Dec 14, 2026",
-      "summary": "Beverage company Nippy's says it could lose tens of thousands of dollars a week if Woolworths deliveries aren't able to be redistributed following the cyber attack.",
-      "topics": [
-        "Cybersecurity Risk"
+        "Regulatory Change"
       ]
     },
     {
@@ -823,23 +955,12 @@
       ]
     },
     {
-      "title": "Woolworths hack means slashed strawberries and 1,000km grocery run in WA",
-      "link": "https://www.abc.net.au/news/2026-12-14/wa-farmers-losses-grocery-runs-woolworths-hack/107494318",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-13T21:57:25+00:00",
-      "display_date": "Dec 13, 2026",
-      "summary": "WA strawberry growers and pastoralists grapple with the fallout of the cyber attack that knocked Woolworths offline.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided - Bloomberg.com",
+      "title": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRElxOHRmcnh5MWtiVzl1UnVrX3RBNFgxaWNoSVhmU1A2aE1IREN3OWpDejNwYU02a25RRTVzWkpvaXpvVXUyV19NbDRFUWcxM2JxdjdqdmdPY2NvcnhOZ2tOeXJxNjR1ZzJBdUkxbmloQ2hBT3ZWTXhPdk5jZXYtWTRwTUJHZW9uVnBLeWlBQzdKclRRaUVrekxkX18zMXN5Y0JNa1lYUENuNENSSXJfaXFtOA?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-13T17:39:02+00:00",
       "display_date": "Dec 13, 2026",
-      "summary": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided Bloomberg.com",
+      "summary": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -966,12 +1087,12 @@
       ]
     },
     {
-      "title": "EU Bans Ex-Russian Soldiers in New Sanctions Package - Bloomberg.com",
+      "title": "EU Bans Ex-Russian Soldiers in New Sanctions Package - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEFYQjhJby1xNW1rMS0ybGZVRHpjVGF3eG4zTUlrVW5Ock1UMjllTnR6VWFBVGdDYUZXQ2wyUkRTWEJneUZyNmszSk1SYVA1STRXT0Nmd0xzZkJxaTlzanNPZVhmMGpzdUdDU3NNUDY1T2pBOUxyLWxBX3poSFFIUnAxV05qUktmb25UaEhhV3RkdGZ6d1ZoU1BIWFZPdVZpY3RZdnZSNVVaUFVzZjdfV25n?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-11T16:19:42+00:00",
       "display_date": "Dec 11, 2026",
-      "summary": "EU Bans Ex-Russian Soldiers in New Sanctions Package Bloomberg.com",
+      "summary": "EU Bans Ex-Russian Soldiers in New Sanctions Package Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1065,12 +1186,12 @@
       ]
     },
     {
-      "title": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief - Bloomberg",
+      "title": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUlhUGVuX2dKZEpMa1I5UW94VkNucWF5MWFwRFNqTGNJSHJTeVI1WER5Yl8zTjVpMlRlMjZUU0ZSM3NUZjkyUWw0eDMwd1VpMHl6Wjk1TVBPNzhXOUc0MjN0VHRoSWtaa1pnUW1BaklhSnFMN2NlVG5pOGxMUjJ4Z2hMWEcwdkpjT25LVUI1NDlvbU9fV2JtNmZqY1VoMXB2SnlzZHB1Sl8zQzQ1NW9xTFhBdmM?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-11T10:30:27+00:00",
       "display_date": "Dec 11, 2026",
-      "summary": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief Bloomberg",
+      "summary": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief Bloomberg.com",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1198,17 +1319,6 @@
       ]
     },
     {
-      "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-10T18:32:02+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "Justice Dept. Plans FCPA Ramp-Up",
       "link": "https://www.radicalcompliance.com/2026/12/10/justice-dept-plans-fcpa-ramp-up/",
       "source": "Radical Compliance",
@@ -1220,12 +1330,12 @@
       ]
     },
     {
-      "title": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push - Bloomberg",
+      "title": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQUzZNR0FOLVQ2eGJzdmhLeWd1QmZKeHQza1BZRl9aMjBLYkhob3J6NUdscmxRMVN5N1pES1c0X1pHdzZCS01ubHpHNTdEbWtmNUhHSmZFNmM2aGthV1QtelVfSFFxNXhnUms0NHdUay1iR0hGMG1fRDRldlhGdDhTMzVjSElCVHFxXzgxVTVLLUttRHZDVmFTd2doNGt4bUQyT1JuOWpfXzl4UE1IMmJIdE05NDU?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-10T17:18:30+00:00",
       "display_date": "Dec 10, 2026",
-      "summary": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push Bloomberg",
+      "summary": "UK Targets Criminal Use of Cryptoassets in Fresh Sanctions Push Bloomberg.com",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1376,17 +1486,6 @@
       ]
     },
     {
-      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/cisa-adds-four-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-10T12:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-0342 Palo Alto PAN-OS Improper Verification of Cryptographic Signature Vulnerability CVE-2026-105519 Microsoft Windows Improper Resolu...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Meta loses fight in EU data dispute, court confirms EU regulatory power - Reuters",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXc5OFV5THlKSnU4N1hoSGlOSDc2d0xKWmdKLXBKRmVLaE1CdjZKdURkOXhWM1RGRUduT2dDazBSWjBLSFR1X2ZraEpyY01tLTU5Z3BHRDZUVmhjQklEcWVOZXZhSHlUNzZ0X3Y0SFhRNThXbS12X3UtTC0tc3RBaHZlZ0lpTFFMSXYzTGhrWFJCaEdMbVlYZ1RiWDRzVVJoekROOVZB?oc=5",
       "source": "Reuters",
@@ -1395,18 +1494,6 @@
       "summary": "Meta loses fight in EU data dispute, court confirms EU regulatory power Reuters",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Hong Kong's ICAC charges Guotai Junan banker, wife and two others with money laundering - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNS2p4WmJUZEJkSi1yeDBaXzB1aFZnYzN0NG9kdFVXdGZQRHBpenFnTHlnX3NVUHZhYWR4LVBpSkRsYi1GZk5YNV8zZ0tKbDNwS0hvMkZZaGNSRXZkYnNfY3lLTF85T05YRGFZTVBqWjFPdnFVQkZYT3pVc1RQczM3azRYV1JKVlUxTUtCNHBPdzNNWW4yS0Q4SEluS2xENFljZWVFTm5MSnE5N2hHS3FPRmJBNHRwemlfaERzUXZiZkU?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-10T10:36:30+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Hong Kong's ICAC charges Guotai Junan banker, wife and two others with money laundering Reuters",
-      "topics": [
-        "Enforcement Actions",
-        "AML & Sanctions"
       ]
     },
     {
@@ -1457,17 +1544,6 @@
       ]
     },
     {
-      "title": "Madagascar ex-president Rajoelina rejects terrorism financing charges - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWVdWX2M3M0o3ZXMxcUlvLUZjOHJDa05mQTNnaFhadllBdG95clVvZlNXMG0zaWxqeEpNSnZCLS01QkxNZV96aEJzbUJlNHZIZ1p0UldzY0d4UEc2dUQteGh1QUlRbFMwbUtKd29iOHV2UV9FVG92blZiTGtGSW5GUmNJZGp5TUVQeGloM2REUkcxUUVBc1pMWDFndGQ2ZFp1dGN1Z3NfcThwZENVa0I4bGpQVVUtalJlM1E?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-10T06:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Madagascar ex-president Rajoelina rejects terrorism financing charges Reuters",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "CFPB Announces Finalization of Rule to Streamline Mortgage Servicing for Borrowers Experiencing Payment Difficulties",
       "link": "https://www.consumerfinance.gov/about-us/newsroom/cfpb-announces-finalization-of-rule-to-streamline-mortgage-servicing-for-borrowers-experiencing-payment-difficulties/",
       "source": "CFPB Newsroom",
@@ -1487,51 +1563,6 @@
       "summary": "The chess kingpin accused of masterminding a $6bn fraud The Australian",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Compliance concerns accumulate as Nvidia delays filing accounts and Congress questions its export controls",
-      "link": "https://www.complianceweek.com/technology/compliance-concerns-accumulate-as-nvidia-delays-filing-accounts-and-congress-questions-its-export-controls/",
-      "source": "Compliance Week",
-      "date": "2026-12-10T00:46:12+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Weak controls, questionable compliance oversight, uncertainty about export security, lack of communication with the board and lawyers – the list of Nvidia’s problems continues to emerge. The post Compliance concerns accumulate as Nvidia delays filing accounts and Congress questio...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "FINRA: Compliance teams at financial firms facing a host of challenges, especially AI governance",
-      "link": "https://www.complianceweek.com/financial-services/finra-compliance-teams-at-financial-firms-facing-a-host-of-challenges-especially-ai-governance/",
-      "source": "Compliance Week",
-      "date": "2026-12-09T22:21:05+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "AI governance and cyber threat mitigation are top compliance issues facing the financial industry, the FINRA said Monday in a new report. The post FINRA: Compliance teams at financial firms facing a host of challenges, especially AI governance appeared first on Compliance Week .",
-      "topics": [
-        "Cybersecurity Risk",
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Agentic AI: The need for trusted data",
-      "link": "https://www.complianceweek.com/best-practices/agentic-ai-the-need-for-trusted-data/",
-      "source": "Compliance Week",
-      "date": "2026-12-09T22:16:26+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Agentic AI can act on a customer's behalf, raising a compliance question: Can institutions prove the data driving autonomous decisions was accurate, current, and governed? The post Agentic AI: The need for trusted data appeared first on Compliance Week .",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "RBA calls on banks to bolster cyber-defences amid growing AI threat - AFR",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPeVJ4d2tqVExTMlJNQ0xSbktNdFROT2tSazRlZE16dU5NQlR3T3RJZVRya2JPYXFmSHQ2LW91MHpQWDhndy1nV1lTZ3c5aUxENWVWaXJwT0NLZm5tNXctTnl6dnRodEFLZ0JpVTJacHNzWm5kSzI3UjNqNlpqV3JZbmRLNnQxVGpoS2hkXzI0T2pfUVI2dy1iQXVqYl9hUlF2SXNPSmdabFpXcTR0dGtkQ1lpTEh5RVVXc2NQUmJ3d25iLUUtbkRiY3ZUM2s?oc=5",
-      "source": "AFR",
-      "date": "2026-12-09T19:46:00+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "RBA calls on banks to bolster cyber-defences amid growing AI threat AFR",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -1565,28 +1596,6 @@
       "summary": "The Business of Risk: Navigating Cyber, Human and AI Disruption | WSJLI The Australian",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Australia hits TikTok with first fine over social media ban - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQc2F5eWJpUFZwdzZBaDFlRGZvUjl6OWxJSWdkazJMRmt2czdBeVByOVlSMVVNZFh3RGQ1VTdLQmM1ZE5FOGUzejMzdGg4NGxTa1poaDF3SWNnRS05c0JZdFRpNUJKakthMVRfem5LVXBoNDFhSkhqRkdIaWdZb19RWUJDd3JSYW15VUNsMGhGZnRyc3pxTHg1WEgtd3RuRkVwU2xUTnM2UjJraTNpcE5nZEZFS0I?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-09T13:56:08+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Australia hits TikTok with first fine over social media ban Reuters",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "EU should weigh sanctions to counter Russia's recruitment of foreign fighters, diplomatic service says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOSFYtc29tNGVHd0Y3UjBxX1Q5c0VSYUR2dUtRTHBqY2tsSGFaZ0QzWHZLTGVsTUlTMXItenV4MlJ6VWZQeDVNVk9hSHk5NjNYeTVlU282M3lUOXhjbEtKWXFCbHFRQ2IwdjJpREtJSWljajluUExQcXZlVnU0UlBGNjV5cXp3ZmJkMXdNNW1MLUxfWU9oaHlCRS11SmVfUTl4elRGeVFWX3Z0eS1MRkE0dm1n?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-09T12:17:43+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "EU should weigh sanctions to counter Russia's recruitment of foreign fighters, diplomatic service says Reuters",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -1634,28 +1643,6 @@
       ]
     },
     {
-      "title": "Millinium Capital Managers hit with licence suspension by ASIC - AFR",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOczZKRTRGVkVjb0g4Vi1JYmpmTlNoYlZHUkRvQ3NsS1dPbVFURzZ4UnkxZGpZMkt0TDlMVHNzSVZuV01Va0xfTW1SaEZYRUFZUnF5Tmp4cTEwN29EeElKTmh4SWlXbE9qNTVfQV80NEdRSy1PbERtTHpjSkZXRUhFam83NjlwYzc3azFNMnA1WGt6WmNMcnhMOHdPY1RQcmlHRkRZaVpMdzFOWXhXWXNDY190czU5bnIwaVE?oc=5",
-      "source": "AFR",
-      "date": "2026-12-09T07:27:00+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Millinium Capital Managers hit with licence suspension by ASIC AFR",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Currency in freefall: Sanctions campaign HAMMERS Iran’s oil and economy - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNTkpPNDl2dkFNcFpsb0FpMmZzZUQwVnFEYkZlVE1RSUNEVHZDYnBGOW91VVBRaTFNN2RsTmhmak05QzZYd2J4UjFlTnZNZG94TmRSMUdhdHN6bUF6TWhzdFdFbXZmYlJsOGRnY0VoTmVVNVlyTVIxcThEWE1hU3d2SkFKYjlHcFlvZ29BS1BjNWlXMjI1VjdXaklGMUp4NTh2UENuVlBEdW42Y2hjVjJPVXZWaHREVVB6NlcwQTY3Z3h6NWxBdy1pSzhyNW1iOGcyanhUclViQUMzSUoyOGZv?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-09T05:13:19+00:00",
-      "display_date": "Dec 09, 2026",
-      "summary": "Currency in freefall: Sanctions campaign HAMMERS Iran’s oil and economy The Australian",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "Microsoft Patches 1,300+ Flaws, Warns of Exchange Zero-Day",
       "link": "https://krebsonsecurity.com/2026/12/microsoft-patches-1300-flaws-warns-of-exchange-zero-day/",
       "source": "Krebs on Security",
@@ -1667,17 +1654,6 @@
       ]
     },
     {
-      "title": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQUzU1QkpLWmhfNFNMSUl3QXhOdktjNHVWX2ZqZ3BlQmFxM3VzX3FQellUTWpaalJTZFoxcE4tR1Y5M3pGVTNDYmZXbkxOLXE0RUY3cTJLZWNoVHJBYko1dnJvMlBvOVVPWWNWTDlDc2ZlS0lPRXBiQ1o0T2RuQ3JhY1lqSlMwaXBwa2tJUg?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-08T20:54:29+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "Bessent says Iran's economy is collapsing as fresh sanctions target oil transport Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "Failing to Grasp What Audit Teams Are For",
       "link": "https://www.radicalcompliance.com/2026/12/08/when-you-dont-get-what-audit-is-for/",
       "source": "Radical Compliance",
@@ -1686,17 +1662,6 @@
       "summary": "Today we have another example of why strong audit and compliance functions matter, courtesy of a federal agency gutting its audit team to save money while letting billions in fraud losses pile up. If you’re a compliance or audit leader still waiting on final approval of your 2027...",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "US regulators keep Citi under consent orders in blow to turnaround effort - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOb2M0bV95S1FvcWRrem5ZeWVXOGNPUjhRR1Fpakw2UnVUQkV6UXQ4bUkzem1CNnYwY081LXFtaGJhZlpaNjRsTEhReGlxMGEwR2g5STJGbGdFd0VlNWl2dEp2WnhBUExSZFNjQTZOV196UG9FUUg3YUNqWTA5MDl4R0dNcng?oc=5",
-      "source": "Financial Times",
-      "date": "2026-12-08T19:25:06+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "US regulators keep Citi under consent orders in blow to turnaround effort Financial Times",
-      "topics": [
-        "Data Privacy"
       ]
     },
     {
@@ -1731,17 +1696,6 @@
       "summary": "The Securities and Exchange Commission today announced charges against 26 individuals and 8 entities as part of a series of enforcement actions combatting cross-border fraud and other misconduct affecting U.S. investors and markets and leading to…",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Test Founder-Dependent Controls While There’s Still Someone to Ask",
-      "link": "https://www.corporatecomplianceinsights.com/test-founder-dependent-controls-while-still-someone-ask/",
-      "source": "Corporate Compliance Insights",
-      "date": "2026-12-08T12:00:57+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "In a founder-run company, many controls are just one person's habits, and the handover is the last chance to test them The post Test Founder-Dependent Controls While There’s Still Someone to Ask appeared first on Corporate Compliance Insights .",
-      "topics": [
-        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -2090,17 +2044,6 @@
       ]
     },
     {
-      "title": "Nvidia Hiring for Worst CCO Job Ever",
-      "link": "https://www.radicalcompliance.com/2026/11/25/nvidia-hiring-for-worst-cco-job-ever/",
-      "source": "Radical Compliance",
-      "date": "2026-11-25T16:19:33+00:00",
-      "display_date": "Nov 25, 2026",
-      "summary": "OK, so that happened: Nvidia chose a complete collapse of corporate governance under pressure from a corrupt U.S. president; and brought back a deeply flawed CEO, to run a business with export control issues and opaque accounting practices. Now the company wants to hire a chief c...",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
       "source": "SEC Press Releases",
@@ -2307,28 +2250,6 @@
       "date": "2026-10-23T14:10:00+00:00",
       "display_date": "Oct 23, 2026",
       "summary": "The Securities and Exchange Commission today announced the Division of Examinations’ Fiscal Year 2027 examination priorities. The annual report identifies key areas of focus as the Division carries out its mission to promote compliance, prevent fraud,…",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Widespread PHP Flaw May Cause Many Site Outages Today",
-      "link": "https://krebsonsecurity.com/2026/10/widespread-php-flaw-may-cause-many-site-outages-today/",
-      "source": "Krebs on Security",
-      "date": "2026-10-21T15:26:07+00:00",
-      "display_date": "Oct 21, 2026",
-      "summary": "Expect to see quite a few websites serving \"404\" or \"Page Not Found\" errors today: Nearly 70 percent of websites need to update their core software to fix a pair of vulnerabilities that allow an attacker to seize full control over affected servers. Experts say there are working e...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "SEC and AMF Announce Supervisory MOU To Enhance Cooperation for Investment Advisers and Investment Service Providers",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-108-sec-amf-announce-supervisory-mou-enhance-cooperation-investment-advisers-investment-service",
-      "source": "SEC Press Releases",
-      "date": "2026-10-20T13:25:16+00:00",
-      "display_date": "Oct 20, 2026",
-      "summary": "The U.S. Securities and Exchange Commission (SEC) and the French Autorité des Marchés Financiers (AMF) announced that they have entered into a Memorandum of Understanding (MOU) designed to facilitate consultation and information-sharing in the…",
       "topics": [
         "Enforcement Actions"
       ]
