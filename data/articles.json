@@ -1,7 +1,73 @@
 {
-  "last_updated": "December 16, 2026 20:45 UTC",
-  "total_count": 218,
+  "last_updated": "December 17, 2026 04:34 UTC",
+  "total_count": 212,
   "articles": [
+    {
+      "title": "Consumers see red as power networks get green light for 'EV charger tax'",
+      "link": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-17T04:12:14+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "A key energy regulator has ruled in favour of letting poles-and-wires companies charge all households for EV chargers whether they drive one or not.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Delivery vehicle nearly struck by landing Jetstar plane",
+      "link": "https://www.smh.com.au/business/companies/delivery-vehicle-nearly-struck-by-landing-jetstar-plane-20261217-p61n9t.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "source": "The Sydney Morning Herald",
+      "date": "2026-12-17T03:55:27+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "The incident, involving a plane with 179 passengers, at RAAF Base Townsville in Queensland remains under investigation.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Final Ethics Approval Granted for EMILI Phase 2b/3 AML Trial and PSI Selected as Global CRO - AFR",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdTJlWGdRZV9pMm91MTFVcDIyaVo1cFNkcl80MG9ybGtWRm5jQ04weGd0YVl0VlMwOHJfV2FxSzBYSHgzd01NOFVQX21BWkRBUUh5NTV1bEF2WWRzV3ZTdGhITGpXdEFKMkozY0hzVXNiRm9RYnZScUlxOEhmSWdCZFpkQUVwbXFheGhsZUpJZw?oc=5",
+      "source": "AFR",
+      "date": "2026-12-17T01:20:10+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "Final Ethics Approval Granted for EMILI Phase 2b/3 AML Trial and PSI Selected as Global CRO AFR",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Massachusetts man pleads guilty to threatening FBI Director Patel's girlfriend - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM1AzSUVWQ1hCSVRWM0tFUFpGS3ZWVk83eXN6aW9FQXBrR25KUDZPVHVSWGQwamF2R0xCbW9vNEcydmQtWnoyM2MzaVhxWkwtZm1ndEZ0U0R0aEpOZ1M1eU11WXZtLV9qc1pnRzhZa0hwZFhYQ1VVUFFObExVWkF6WXhFMnJTaHFPZldtM1I4XzFEMmhMYW83VEhzNmtKajEzQldsdVNLbFd4b1FRSGF3VmduVGRicXAzSVlucHIwWHV1a2FkU2c?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-16T23:53:06+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "Massachusetts man pleads guilty to threatening FBI Director Patel's girlfriend Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
+      "link": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-16T22:28:00+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "Plus, Mark Walter is in talks to resolve a criminal-fraud probe, and inside Japan’s bet on age tech.",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Inside the briefing given to Woolworths staff after cyber attack",
+      "link": "https://www.abc.net.au/news/2026-12-17/woolworths-staff-briefed-by-boss-over-cyber-attack/107509074",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-16T20:50:38+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "Woolworths CEO Amanda Bardwell briefed 8,000 staff internally yesterday afternoon, saying the situation remained \"live and dynamic\".",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
     {
       "title": "Audit Committee Oversight of AI Risks",
       "link": "https://www.radicalcompliance.com/2026/12/16/audit-committee-oversight-of-ai-risks/",
@@ -167,6 +233,17 @@
       "summary": "From “fig-leaf” ethics to the pitfalls of anonymous hotline reporting and many more ethical conundrums in between, Ask an Ethicist columnist Vera Cherepanova gave insights into an eventful year for the convergence of corporate decision-making and ethical choices. The post Our 202...",
       "topics": [
         "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "CISA Adds 22 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/16/cisa-adds-22-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-16T12:00:00+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerabi...",
+      "topics": [
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -365,17 +442,6 @@
       "summary": "Guest post by: Daniel Mullen, Senior Manager, Product Management, Environmental and Process Monitoring, Thermo Fisher […]",
       "topics": [
         "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "Comptroller Jonathan V. Gould Testifies on Agency Priorities",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-116.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-15T15:15:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "Comptroller Jonathan V. Gould today testified on the Office of the Comptroller of the Currency's (OCC) priorities and activities before the Committee on Banking, Housing, and Urban Affairs of the U.S. Senate.",
-      "topics": [
-        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -656,17 +722,6 @@
       ]
     },
     {
-      "title": "Tech giants still failing to detect child sexual abuse material",
-      "link": "https://www.abc.net.au/news/2026-12-15/child-sexual-abuse-exploitation-gaps-identified/107503282",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-15T11:49:22+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "Regulator eSafety warns technology giants are failing to address critical safety gaps, with artificial intelligence creating \"new pathways of abuse\".",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "UK sanctions South Sudan individuals suspected of driving atrocities and instability - Reuters",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOck5mZjcwZ19xMHRZbk00Y0RkNlBWNzhWZm5PQktMTjktdjBsMTBOU2FjZkxRRG1hSlE2amh2X2VYWXZTeWpjejd2TmJKZDFIOWRTMWR6Y1BpQm5qVWR1aFFFLXF5YjRtRmJQQ2w0eTZoMkpjT1k5aldrUnR6Tl82a2pQeVQ0OWo2RkhDWnBnMHRYaV9ZRlo1am1hdzl0d2p1ZzE5TW9USWw4UmhZMG5ocTdPYUtWOHpPY08xZjFHWQ?oc=5",
       "source": "Reuters",
@@ -844,17 +899,6 @@
       ]
     },
     {
-      "title": "OCC Accepting Applications and Waiver Requests for Payment Stablecoin Issuers",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-115.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-14T17:00:00+00:00",
-      "display_date": "Dec 14, 2026",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today published a booklet of its Comptroller's Licensing Manual on granting licenses to payment stablecoin issuers and announced it is accepting applications and waiver requests under the Guiding and Establishing National Innova...",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "SEC Approves 2027 PCAOB Budget and Accounting Support Fee",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-132-sec-approves-2027-pcaob-budget-accounting-support-fee",
       "source": "SEC Press Releases",
@@ -885,6 +929,17 @@
       "summary": "EU to Explore Tighter Russian Visa Curbs in Next Sanctions Push Bloomberg.com",
       "topics": [
         "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "US charges ex-Bahamian police chief on drug charges, firearm offenses - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExXU3RHN2ZoLWdIblFTcjBNU2lQdlE0LUFQSTJVU3RvNG4zXzRaazJfazRZQ1A3NXpVRkd5Sld3S1I1RUhzXzl1TUIydm8yOFBwS09IaFFobDBtY2R4VlYzX3VLMzJ5bHctbUxyc0RvNl9UREREdFlFbzdIQkJJeUk2TWVseTgySHJYU2VsSWQ3TjVpMmlBMC11NHFBZHFtRzU4QnhXRFBwZTVwOTBLQXlFRUNhd0V1T0Z1U01McHdYZHRJMTY1RHVwYw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-14T15:46:35+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "US charges ex-Bahamian police chief on drug charges, firearm offenses Reuters",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -944,12 +999,12 @@
       ]
     },
     {
-      "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg",
+      "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-14T10:22:18+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "China Lifts Sanctions on German Company in ASML Supply Chain Bloomberg",
+      "summary": "China Lifts Sanctions on German Company in ASML Supply Chain Bloomberg.com",
       "topics": [
         "AML & Sanctions",
         "Operational & Enterprise Risk"
@@ -1000,6 +1055,17 @@
       ]
     },
     {
+      "title": "What's in the EU's 22nd package of sanctions against Russia? - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUC1sWjV1UnNFcDNFeFFtSm5ZSnRZXzhQeXVZY2ZJbHhJd2cxQXFUNEN6YkdMeDBsdjljRExyYnhZTllUQ1BMWS1FMVgyVmI5ZzFxYlROVkVTNEZzcGNnSmpLcGZ0SHpUMEpFM3pCZjNMdjE0RFlMakRNVnRiWGFVZFZPTThoX3Z0eWV6V3k2eVhGREQ3NjJNQmkxaHFwWV9idEJkcV9nb3hzUjBaWFJQNGc4b3BoT2FMaWFZemswUkIwTUk?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-14T08:00:00+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "What's in the EU's 22nd package of sanctions against Russia? Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
       "title": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says - Reuters",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQNnhzaHM2U040S29EWTc3NzdSb3lGampYNEpCLTdsOFBYM0VNSF83RU55TGNETXpMUDJFa0VVTEppWVRQM1hFR0ZvMk13a21UbTFnMi1pNElROW55SkNoQjdodlJ5V0hUc3NvcG9ZZVIzTVFJRVduTEdvZy1PczUxY1Y1Sy0wdUoyRDBEZzBicElBYXRwanZCblplc3NFUTNBOXZZcWVkMmIzR1VwUVNLNUVrSFRHcjgtb3VHd1ZONFkyNHJOaEt3?oc=5",
       "source": "Reuters",
@@ -1030,17 +1096,6 @@
       "summary": "Australia's corporate regulator proposes tougher rules for private credit funds Reuters",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "US charges ex-Bahamian police chief on drug charges, firearm offenses - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOVExXU3RHN2ZoLWdIblFTcjBNU2lQdlE0LUFQSTJVU3RvNG4zXzRaazJfazRZQ1A3NXpVRkd5Sld3S1I1RUhzXzl1TUIydm8yOFBwS09IaFFobDBtY2R4VlYzX3VLMzJ5bHctbUxyc0RvNl9UREREdFlFbzdIQkJJeUk2TWVseTgySHJYU2VsSWQ3TjVpMmlBMC11NHFBZHFtRzU4QnhXRFBwZTVwOTBLQXlFRUNhd0V1T0Z1U01McHdYZHRJMTY1RHVwYw?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-13T22:34:00+00:00",
-      "display_date": "Dec 13, 2026",
-      "summary": "US charges ex-Bahamian police chief on drug charges, firearm offenses Reuters",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -1341,17 +1396,6 @@
       ]
     },
     {
-      "title": "Comptroller Gould Issues Statement at Financial Stability Oversight Council Meeting",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-114.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-10T23:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Comptroller of the Currency Jonathan V. Gould issued the following statement today at the Financial Stability Oversight Council (FSOC) meeting about nonbank designations.",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "EU to sanction 3 Iranians, entity over French supermarket cyber attack, diplomats say - Reuters",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxQMVpLaW9pc2ZhbHFPc05ka3N1NUt2VDVmbmRFTFk1R29Ia0F0ZnlJQmxwUEN0bzg1OElhbFJncmZUTkVsSFRvTE5vdEVLVm12S25VUkxjVFdYNURmSWotZHRoVG03cUJkbXRZTGUzbHVhMS15UFhibmRMdlEzTmdxZ3RTRUYzc2NfTmJFMThlQ2w0Xy1oLWFaTlpKcFpPa1NXVVF2Sms0TTRYZmp4bW9wWlZRcGwzdHNzWk5YYTk3RG80MmJoRWNhSzFSY2xXZVE?oc=5",
       "source": "Reuters",
@@ -1408,28 +1452,6 @@
       ]
     },
     {
-      "title": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-113.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-10T16:00:01+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework WASHINGTON - Comptroller of the Currency Jonathan V. Gould issued the following statement today regarding the final rule to modernize the regulatory capital framework for banking organizations of all size...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Agencies Issue Final Rules to Modernize the Regulatory Capital Framework and Maintain the Strength of the Banking System",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-ia-2026-112.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-10T16:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "The federal bank regulatory agencies today finalized a rule to modernize the regulatory capital framework for banks of all sizes. The rule streamlines capital requirements and better aligns them with risk while maintaining the safety and soundness of the banking system. The rule ...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "Trump says he is looking at Epstein files enforcement bill - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNUnZDY1JxWEdjVzdGWV9KMzNnUzBtT1Y1UlpLNzhIMENtV2RudGhwSjFjU2NIZVlFdEx0bENMTmx2Q3piczZmS2NSZ3pYUDZ5dV9pUFdfYmdyak44TDJfT0FRa0Nnc3VqcFhycXYwbm5pTy03WVgwZ08tNVJZU0VKRDFMV3VCMmZCTFBFMFZNcVVQS1NIUW1jTWc0ZGxqS1o0TVE?oc=5",
       "source": "Reuters",
@@ -1460,17 +1482,6 @@
       "summary": "Nobel laureate Pillay urges Europe to back ICC facing US sanctions The Australian",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-01",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-10T12:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to cause a denial-of-service condition. The following versions of Cirrus Link Solutions, LLC. MQTT Engine module for Inductive Automation Ignition are affected: AWS Injector (Kinesis / Dyna...",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -1553,17 +1564,6 @@
       ]
     },
     {
-      "title": "Meta loses fight in EU data dispute, court confirms EU regulatory power - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPRXc5OFV5THlKSnU4N1hoSGlOSDc2d0xKWmdKLXBKRmVLaE1CdjZKdURkOXhWM1RGRUduT2dDazBSWjBLSFR1X2ZraEpyY01tLTU5Z3BHRDZUVmhjQklEcWVOZXZhSHlUNzZ0X3Y0SFhRNThXbS12X3UtTC0tc3RBaHZlZ0lpTFFMSXYzTGhrWFJCaEdMbVlYZ1RiWDRzVVJoekROOVZB?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-10T10:43:58+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Meta loses fight in EU data dispute, court confirms EU regulatory power Reuters",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "Making fca.org.uk simpler, clearer and easier to use",
       "link": "https://www.fca.org.uk/news/blogs/making-fca-org-simpler-clearer-and-easier-use",
       "source": "FCA UK Regulatory News",
@@ -1608,17 +1608,6 @@
       "summary": "Today, the Consumer Financial Protection Bureau announced the finalization of its rule entitled Streamlining Mortgage Servicing for Borrowers Experiencing Payment Difficulties; Regulation X (Final Rule), delivering regulatory relief both for borrowers struggling to make payments ...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "The chess kingpin accused of masterminding a $6bn fraud - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxQSW9wN1FPVlF3RTY5NG1wVHItY0xucm9yemFTWVM1VGFwUEhEU1JCNVFCZ21TcXRaenkzZklsUS1QTTlMRUtCaXI5SWpaME1aa0VsQVBwVFVUQkt3VUdSS2FQY3hBeFg2dDlzTHNKM1ByV1NSQW1XWWtKQkZGQnlRQjBWMXpqZkRpVHVoMDRZc0xFQ3UxVmRqM3JiSWk2R0tzdm93UWpLNFBYcFJZRjFEeVNoX3F1cWNna2I2RWVpUmMtOHlsdHJwRmozZThLc1VHd240enBORHlldGlXZDFseUp5QXBicjJQaGNTek11UDJzSGlGMnRxeElGa1Y1eS1L?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-10T01:38:40+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "The chess kingpin accused of masterminding a $6bn fraud The Australian",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -1732,17 +1721,6 @@
       ]
     },
     {
-      "title": "Comptroller Statement on FFIEC Final Recommendation to Make Changes to the Uniform Financial Institutions Rating System",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-111.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-04T20:30:00+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Comptroller of the Currency Jonathan V. Gould issued the following statement today about the Federal Financial Institutions Examination Council's (FFIEC) recommendation to make changes to the Uniform Financial Institutions Rating System, commonly known as the CAMELS rating system...",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "Feds Give Double Shot of AI Guidance",
       "link": "https://www.radicalcompliance.com/2026/12/04/feds-give-double-shot-of-ai-guidance/",
       "source": "Radical Compliance",
@@ -1821,17 +1799,6 @@
       ]
     },
     {
-      "title": "OCC Clarifies Bank Authority to Invest in Venture Capital Funds",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-110.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-02T21:00:00+00:00",
-      "display_date": "Dec 02, 2026",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today confirmed national banks' authority to invest in certain venture capital funds.",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "SEC Publishes Guidance Regarding Proxy Voting Responsibilities for Investment Advisers",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-120-sec-publishes-guidance-regarding-proxy-voting-responsibilities-investment-advisers",
       "source": "SEC Press Releases",
@@ -1899,28 +1866,6 @@
       ]
     },
     {
-      "title": "OCC Reduces Assessment Rates for National Banks and Federal Savings Associations",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-109.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-01T20:00:00+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today announced that it is reducing rates in its general assessment, independent trust, and independent credit card fee schedules by 25 percent for Calendar Year 2027.",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "OCC Releases CRA Performance Evaluations for 28 National Banks and Federal Savings Associations",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-108.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-01T18:00:00+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today released a list of Community Reinvestment Act (CRA) performance evaluations that became public during the period of November 1, 2026, through November 30, 2026.",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "The danger of waiting for certainty",
       "link": "https://www.fca.org.uk/news/speeches/danger-waiting-certainty",
       "source": "FCA UK Regulatory News",
@@ -1940,17 +1885,6 @@
       "summary": "On 23 November 2026, M.R. Ratcliffe Consultants Limited entered administration. Lloyd Hinton and Kelly Knight of Insolve Plus were appointed joint administrators. The joint administrators are responsible for managing the affairs of the firm during the administration process. They...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Comptroller Gould Testifies on Agency Priorities",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-107.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-01T15:00:00+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "Comptroller Jonathan V. Gould today testified on the Office of the Comptroller of the Currency's (OCC) priorities and activities before the U.S. House of Representatives Committee on Financial Services.",
-      "topics": [
-        "Operational & Enterprise Risk"
       ]
     },
     {
