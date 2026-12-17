@@ -1,7 +1,73 @@
 {
-  "last_updated": "December 17, 2026 14:50 UTC",
-  "total_count": 223,
+  "last_updated": "December 17, 2026 20:15 UTC",
+  "total_count": 222,
   "articles": [
+    {
+      "title": "When Controls and Reports Say Everything Is Fine: Fraud, False Assurance, and the Cost of Control Failures",
+      "link": "https://www.complianceweek.com/ebook/when-controls-and-reports-say-everything-is-fine-fraud-false-assurance-and-the-cost-of-control-failures/",
+      "source": "Compliance Week",
+      "date": "2026-12-17T19:03:19+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "A dashboard full of completed actions can still hide a problem. Policies get issued, controls get introduced, remediation items get closed, and risk can stay where it was. This e-Book brings together five recent stories on that gap. Topics include new Institute of Internal Audito...",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-17T18:15:56+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "EU adopts new Russia sanctions package targeting athletes and crypto Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Australia's first known AI-assisted hack hit Coles harder than reported",
+      "link": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-17T18:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "AT&T to Pay $59 Million to Settle Allegations It Failed to Protect Customer Data",
+      "link": "https://www.wsj.com/business/telecom/at-t-to-pay-59-million-to-settle-allegations-it-failed-to-protect-customer-data-f5ec1254?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-17T17:13:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "The company also agreed to strengthen its data-security practices, including its incident-response and data-loss-prevention practices, according to the office of New York Attorney General Letitia James.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "OCC Announces Enforcement Actions for December 2026",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-118.html",
+      "source": "Office of the Comptroller of the Currency",
+      "date": "2026-12-17T16:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "The Office of the Comptroller of the Currency (OCC) today released enforcement actions for December 2026.",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "ESMA Finds Widespread Gaps in Corporate Net Zero and Climate Transition Disclosures",
+      "link": "https://www.esgtoday.com/esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures/?utm_source=rss&utm_medium=rss&utm_campaign=esma-finds-widespread-gaps-in-corporate-net-zero-and-climate-transition-disclosures",
+      "source": "ESG Today",
+      "date": "2026-12-17T15:39:56+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "More than half of companies disclosing net zero targets under the European Sustainability Reporting Standards […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
     {
       "title": "Modvion Raises €11 Million to Build Taller Wind Turbine Towers out of Wood",
       "link": "https://www.esgtoday.com/modvion-raises-e11-million-to-build-taller-wind-turbine-towers-out-of-wood/?utm_source=rss&utm_medium=rss&utm_campaign=modvion-raises-e11-million-to-build-taller-wind-turbine-towers-out-of-wood",
@@ -25,17 +91,6 @@
       ]
     },
     {
-      "title": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-17T14:00:55+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "EU adopts new Russia sanctions package targeting athletes and crypto Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "‘Like a slot machine’: TikTok fined $3 billion by EU over addictive design",
       "link": "https://www.smh.com.au/business/companies/like-a-slot-machine-tiktok-fined-3-billion-by-eu-over-addictive-design-20261218-p61nfd.html?ref=rss&utm_medium=rss&utm_source=rss_business",
       "source": "The Sydney Morning Herald",
@@ -47,6 +102,17 @@
       ]
     },
     {
+      "title": "EU sanctions Kyrgyzstan's biggest private bank over Russia sanctions evasion - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPNmxfZVBSeDN0VUxuRFVzQjc2dHQ4ZGpyVXIxRml0Tng5emMwMk0tT1FNdmdEendNdFd2cWhSeEtOcjZhbTBpUHk4WEZFdC1tRWVxU003VVJycDgwUUEzOEpqLWRZVHlGT2YzblNaNWstc3FzVU0xbzNWU1VkMGlMN2FiUUxkcG5LNXJIWFVydTlLNnZNd3hESjZmSzRwMEg2U25oYkJ4V2pYSmROem5MeW1CUG15M2Mtck9TQk5Tdi1TNjUwUVFn?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-17T13:24:48+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "EU sanctions Kyrgyzstan's biggest private bank over Russia sanctions evasion Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
       "title": "Octopus Expands U.S. Clean Energy Footprint with Acquisition of California, Illinois Solar Farms",
       "link": "https://www.esgtoday.com/octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms/?utm_source=rss&utm_medium=rss&utm_campaign=octopus-expands-u-s-clean-energy-footprint-with-acquisition-of-two-new-solar-farms",
       "source": "ESG Today",
@@ -55,6 +121,17 @@
       "summary": "UK-based renewable energy company Octopus Energy Generation announced the acquisition of two solar farms in […]",
       "topics": [
         "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOWloxM2VlUm9YWkg0NlJtemVVampsZ3ZibVFKU0psU0NfZ2NPQk1NZnZ2cWN5WGdScmRadGg2YjVSSGZJcHpTN0VvUmxBNWFvOWhRSGdleTdRdmdaQVZubC1hWDN2RFlWV010eXZ5NmFub0JXWUNQWm1sbUY0V2xjdTBWQndIZ3Y4ck1PZTJnMlZVNzRwOU9hY1Vpd3VpVG4zVHltUHFnbUN2dXRSQ3BQWmE5dHIwaXFNbGpORmdPX3Y?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-17T13:16:08+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "EU sanctions Russian businessman who helped fund Trump Jr's Bahamas wedding Reuters",
+      "topics": [
+        "AML & Sanctions"
       ]
     },
     {
@@ -88,6 +165,129 @@
       "summary": "Renewable energy infrastructure investment manager Alcazar Energy announced today that it has raised €341 million […]",
       "topics": [
         "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Inductive Automation Ignition",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow modification of database records within the datasource account's permissions. The following versions of Inductive Automation Ignition are affected: Ignition Gateway >=8.3.0|<=8.3.10, 8.1 (CVE-2026-146833) C...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Lantronix Inc. EDS5000",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-05",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to make the root-privileged service create or overwrite a predictable file with attacker supplied content. The following versions of Lantronix Inc. EDS5000 are affected: EDS500...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "DPS Telecom NetGuardian832-G5",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-02",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to take full control of the device. The following versions of DPS Telecom NetGuardian832-G5 are affected: NetGuardian832-G5 >=v5.0B|<=v5.6I.0093 (CVE-2026-134590, CVE-2026-134906, CVE-2026-...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Crebri Technologies ERP",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to take over user accounts. The following versions of Crebri Technologies ERP are affected: ERP vers:all/* (CVE-2026-147536) CVSS Vendor Equipment v3 9.8 Crebri Technologies ER...",
+      "topics": [
+        "Cybersecurity Risk",
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Tenda Technology Co. HG15",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-07",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 ...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Tozed Kangwei ZLT X300 5G CPE Router",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to inject arbitrary commands, which would result in code execution. The following versions of Tozed Kangwei ZLT X300 5G CPE Router are affected: ZLT X300 / X300A 5G CPE Router <=V7.0.0.0 (CVE-...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Tycon Systems TPDIN-SC48-20",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to operate relays and port power without authorization, disclose stored credentials, cause a denial-of-service condition, and execute arbitrary code. The following versions of Tycon Systems...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "OFFIS DCMTK",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to trigger a memory leak or cause a denial-of-service condition. The following versions of OFFIS DCMTK are affected: Toolkit <3.6.9, <3.7.1 (CVE-2026-125131, CVE-2026-44031, CVE-2026-125131...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Netis Systems MW5360",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Route...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Oxford Instruments Imaris Viewer",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-1234, CVE-2026-12345) CVSS Ven...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "LPD-MAX LPD-503",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equip...",
+      "topics": [
+        "Cybersecurity Risk",
+        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -270,7 +470,7 @@
       "title": "Robinhood seeks US regulatory approval for national trust bank - Reuters",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2ZxRDNocjlwZW9qVjdMb0k5RGxtNlgzYnRER0NCbTRwR3BfdGdscjZ3WGdHV1dTbDlGeXpEdzRoYTJRemtDZVhScmk2c3l3Y0lZZ1pPNnhQTkdlYW5kOEhaNnJ6UGh5OHpnMEdkSUtKcTAyX2U2d3R1YldyRENoN1ZSRjZrYkFSa1N4WjRrRjBWSm9OSU41ZVlYV016Um9temNKa21MOGJWREVOSFF4bA?oc=5",
       "source": "Reuters",
-      "date": "2026-12-16T21:19:23+00:00",
+      "date": "2026-12-16T21:00:58+00:00",
       "display_date": "Dec 16, 2026",
       "summary": "Robinhood seeks US regulatory approval for national trust bank Reuters",
       "topics": [
@@ -309,6 +509,17 @@
       "topics": [
         "Cybersecurity Risk",
         "Data Privacy"
+      ]
+    },
+    {
+      "title": "OCC Reports Mortgage Performance for Third Quarter of 2026",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-117.html",
+      "source": "Office of the Comptroller of the Currency",
+      "date": "2026-12-16T18:00:00+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "The Office of the Comptroller of the Currency (OCC) reported on the performance of first-lien mortgages in the federal banking system during the third quarter of 2026.",
+      "topics": [
+        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -401,28 +612,6 @@
       ]
     },
     {
-      "title": "The Morning Risk Report: Meta Fined Nearly $300 Million for Online Ad Practices",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-meta-fined-nearly-300-million-for-online-ad-practices-f6b88bae?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-16T12:36:00+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "Plus, Klarna fined by FTC and DoorDash merger attracts Democrats’ scrutiny.",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "SLR Acquires Environmental and Sustainability Engineering Company GICON",
-      "link": "https://www.esgtoday.com/slr-acquires-environmental-and-sustainability-engineering-company-gicon/?utm_source=rss&utm_medium=rss&utm_campaign=slr-acquires-environmental-and-sustainability-engineering-company-gicon",
-      "source": "ESG Today",
-      "date": "2026-12-16T12:01:20+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "UK-based sustainability-focused consulting firm SLR announced today the acquisition of environmental and sustainability engineering company […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
       "title": "Executive Alignment Is an Advantage Every Organization Should Seek",
       "link": "https://www.corporatecomplianceinsights.com/executive-alignment-advantage-every-organization-should-seek/",
       "source": "Corporate Compliance Insights",
@@ -467,17 +656,6 @@
       ]
     },
     {
-      "title": "BT Group’s Rescue Deal for Telecom Rival TalkTalk Cleared by U.K. Government",
-      "link": "https://www.wsj.com/business/telecom/bt-groups-rescue-deal-for-telecom-rival-talktalk-cleared-by-u-k-government-16316ee3?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-16T08:16:00+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "The U.K. Secretary of State for Digital, Culture, Media and Sport Lisa Nandy said that further regulatory uncertainty could threaten TalkTalk’s financial and operational stability.",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "Calls grow for more law enforcement as safety concerns sweep NYC - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOVRxQVhLckVySWEyLW9vS0NhSm5lclIyY2gwVlc2WDNwZTN1d1ZBVnpkMXBZM1duZGtIamMwd290RTY1SzR2SmhwZ3BndXM1RW9OUGxkOC0wTGZjRjMtWXBUNlJCc3RIRG5uWklVcFdiWkk3QlpyUTJoSUZsc3RCYWxVckd1Wm1NeE9GT25oMTJUS0NYOGdNTU5NNDlDTEZFajBXSERxSm1rczdHX3E1N2NIOHhLamt3NEt0MDNNdWdRMDE3Y3FpOWNtYVlSUnpqaDF2TlRacWFDRnYxVC1kcEdpYzZ6bU0?oc=5",
       "source": "The Australian",
@@ -486,17 +664,6 @@
       "summary": "Calls grow for more law enforcement as safety concerns sweep NYC The Australian",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Canberra's wealth and prosperity make it a target for cyber attacks",
-      "link": "https://www.abc.net.au/news/2026-12-16/canberra-government-security-amid-cyber-crime-spike/107504802",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-16T05:07:35+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "As a range of recent high-profile organisations have suffered digital assaults, the ACT's chief information security officer says the territory is as well-placed as anyone to resist the cyber attacks.",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -577,6 +744,17 @@
       ]
     },
     {
+      "title": "Members-Only Spotlight: Speak-Up Culture as a Governance Signal",
+      "link": "https://www.complianceweek.com/regulatory-policy/eci-compliance-week-monthly-membership-spotlight-speak-up-culture-as-a-governance-signal/",
+      "source": "Compliance Week",
+      "date": "2026-12-15T21:43:18+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "In this session, we will examine what separates a speak-up program that functions as governance infrastructure from one that only looks like it does on a quarterly report. The post Members-Only Spotlight: Speak-Up Culture as a Governance Signal appeared first on Compliance Week .",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
       "title": "What Is Justice Dept. Fraud Division Doing?",
       "link": "https://www.radicalcompliance.com/2026/12/15/what-is-justice-dept-fraud-division-doing/",
       "source": "Radical Compliance",
@@ -643,23 +821,12 @@
       ]
     },
     {
-      "title": "Meta Fined Nearly $300 Million in France Over Online Ad Practices",
-      "link": "https://www.wsj.com/tech/meta-fined-nearly-300-million-in-france-over-online-ad-practices-d5095fbe?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-15T14:20:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "France’s competition watchdog fined Meta Platforms $295.5 million, saying the Facebook owner abused its dominant position in the market for online display advertising on social media.",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff - Bloomberg.com",
+      "title": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjhtS25TVEtUR012N3ZWQWxDZFpyZlhJN2x0MnFTb2F0eXh2azdCU2d2WnVsTHo0d3lSLXVBOU5oM0FtMVpjNGs5dGFxX3liU1dneU95Ukx3azZZMDJBdUI1RFltZTIteTM0SHNRQk8tVTNjN0RGNk5TQW9xaUhBSmtGTDg5RThfRDcwaUIyZ2h3RlZtZnU0Y1FtWmdybmdjanpwa2lHNzhScGhSZ1g3UmRqTnM5NW8?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-15T13:03:05+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff Bloomberg.com",
+      "summary": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -687,26 +854,69 @@
       ]
     },
     {
-      "title": "Siemens Polarion",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+      "title": "Mitsubishi Electric GX Works3",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The...",
+      "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in G...",
       "topics": [
         "Cybersecurity Risk"
       ]
     },
     {
-      "title": "Siemens COMOS",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-07",
+      "title": "CISA Malcolm",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary COMOS is affected by multiple heap-based buffer overflows in the third-party component PDFium. An attacker could exploit these vulnerabilities to achieve arbitrary code execution by tricking a user into importing or opening a crafted PDF file. Siemens has releas...",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm <=26.09.0 (CVE-2026-140285, CVE...",
       "topics": [
-        "Cybersecurity Risk",
-        "Operational & Enterprise Risk"
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens SICAM FCM Configurator",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not y...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verificat...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens SIMATIC S7-1500",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availa...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Private Mendix Platform",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is...",
+      "topics": [
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -732,34 +942,23 @@
       ]
     },
     {
-      "title": "Siemens SENTRON 7KT PAC1261 Data Manager",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-11",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary SENTRON 7KT PAC1261 Data Manager is affected by CVE-2026-98432. The vulnerability is a use-after-free in the Linux kernel’s IPv4 TCP connection handling that could allow an unauthenticated remote attacker to cause memory corruption, a denial of service, or poten...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verificat...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Siemens SIMATIC S7 PLCs Web Server",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful...",
+      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Advance Care IP Nurse Call System",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -810,12 +1009,12 @@
       ]
     },
     {
-      "title": "Siemens Tecnomatix Plant Simulation",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+      "title": "Siemens Polarion",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arb...",
+      "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -832,67 +1031,12 @@
       ]
     },
     {
-      "title": "Advance Care IP Nurse Call System",
-      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
+      "title": "Siemens Tecnomatix Plant Simulation",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens Private Mendix Platform",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens SIMATIC S7-1500",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availa...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens SICAM FCM Configurator",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not y...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "CISA Malcolm",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-01",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to access unauthorized information, obtain credentials, and cause a denial-of-service condition. The following versions of CISA Malcolm are affected: Malcolm <=26.09.0 (CVE-2026-140285, CVE...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Mitsubishi Electric GX Works3",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in G...",
+      "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arb...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1153,17 +1297,6 @@
       ]
     },
     {
-      "title": "G7 Cybersecurity Working Group Statement on Strengthening Small and Medium-Sized Enterprises’ Cybersecurity Capabilities",
-      "link": "https://www.cisa.gov/resources-tools/resources/g7-cybersecurity-working-group-statement-strengthening-small-and-medium-sized-enterprises",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-14T12:00:00+00:00",
-      "display_date": "Dec 14, 2026",
-      "summary": "This joint statement from the Cybersecurity and Infrastructure Security Agency (CISA) and Group of Seven (G7) Cybersecurity Working Group partners recognizes the important role small and medium enterprises (SMEs) play in national economies, employment, and global supply chains. C...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
       "source": "Bloomberg.com",
@@ -1215,17 +1348,6 @@
       "date": "2026-12-14T08:00:00+00:00",
       "display_date": "Dec 14, 2026",
       "summary": "Putin Criticizes Sanctions, Denies Ukraine War an Invasion in G20 Address Bloomberg",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "What's in the EU's 22nd package of sanctions against Russia? - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQUC1sWjV1UnNFcDNFeFFtSm5ZSnRZXzhQeXVZY2ZJbHhJd2cxQXFUNEN6YkdMeDBsdjljRExyYnhZTllUQ1BMWS1FMVgyVmI5ZzFxYlROVkVTNEZzcGNnSmpLcGZ0SHpUMEpFM3pCZjNMdjE0RFlMakRNVnRiWGFVZFZPTThoX3Z0eWV6V3k2eVhGREQ3NjJNQmkxaHFwWV9idEJkcV9nb3hzUjBaWFJQNGc4b3BoT2FMaWFZemswUkIwTUk?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-14T08:00:00+00:00",
-      "display_date": "Dec 14, 2026",
-      "summary": "What's in the EU's 22nd package of sanctions against Russia? Reuters",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1297,6 +1419,17 @@
       ]
     },
     {
+      "title": "Deloitte says US employee payroll data affected by cybersecurity incident - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-11T22:08:28+00:00",
+      "display_date": "Dec 11, 2026",
+      "summary": "Deloitte says US employee payroll data affected by cybersecurity incident Reuters",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez - Reuters",
       "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5zODU4M0N2T3NxMmgzYjhJV0dzVzFiYnNubGx5N1FnUUZIN0JwZE4zbVpHSHpXODdVMFBXcDFuOVFUMThzbUl3eThUY29KbzBvUUFyM3JqczFpeWZFb3BIWUhpWjRwcEJQLTJkalFWd1lrZ0VkaVJZNlk1ZnZId05Ga3dFNmNJTENuUjJEcHEtUmdlWWw5Q3FZZE5SQnVYUkhtMXRDSmZBS0NLVl9Z?oc=5",
       "source": "Reuters",
@@ -1363,12 +1496,12 @@
       ]
     },
     {
-      "title": "EU Bans Ex-Russian Soldiers in New Sanctions Package - Bloomberg.com",
+      "title": "EU Bans Ex-Russian Soldiers in New Sanctions Package - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdEFYQjhJby1xNW1rMS0ybGZVRHpjVGF3eG4zTUlrVW5Ock1UMjllTnR6VWFBVGdDYUZXQ2wyUkRTWEJneUZyNmszSk1SYVA1STRXT0Nmd0xzZkJxaTlzanNPZVhmMGpzdUdDU3NNUDY1T2pBOUxyLWxBX3poSFFIUnAxV05qUktmb25UaEhhV3RkdGZ6d1ZoU1BIWFZPdVZpY3RZdnZSNVVaUFVzZjdfV25n?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-11T16:19:42+00:00",
       "display_date": "Dec 11, 2026",
-      "summary": "EU Bans Ex-Russian Soldiers in New Sanctions Package Bloomberg.com",
+      "summary": "EU Bans Ex-Russian Soldiers in New Sanctions Package Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1451,23 +1584,12 @@
       ]
     },
     {
-      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/11/cisa-adds-one-known-exploited-vulnerability-catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-11T12:00:00+00:00",
-      "display_date": "Dec 11, 2026",
-      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-140097 Vite Improper Encoding or Escaping of Output Vulnerability This type of vulnerability is a frequent attack vector for malicious cy...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief - Bloomberg.com",
+      "title": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUlhUGVuX2dKZEpMa1I5UW94VkNucWF5MWFwRFNqTGNJSHJTeVI1WER5Yl8zTjVpMlRlMjZUU0ZSM3NUZjkyUWw0eDMwd1VpMHl6Wjk1TVBPNzhXOUc0MjN0VHRoSWtaa1pnUW1BaklhSnFMN2NlVG5pOGxMUjJ4Z2hMWEcwdkpjT25LVUI1NDlvbU9fV2JtNmZqY1VoMXB2SnlzZHB1Sl8zQzQ1NW9xTFhBdmM?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-11T10:30:27+00:00",
       "display_date": "Dec 11, 2026",
-      "summary": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief Bloomberg.com",
+      "summary": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1492,28 +1614,6 @@
       "summary": "Westpac tackles issues at its SME business to win APRA peace deal AFR",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Dow Jones report highlights geopolitical volatility as a rising compliance concern",
-      "link": "https://www.complianceweek.com/risk-management/dow-jones-report-highlights-geopolitical-volatility-as-a-rising-compliance-concern/",
-      "source": "Compliance Week",
-      "date": "2026-12-10T23:53:36+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Geopolitical tensions and global instability are now a compliance issue, as countries use coercive trade rules to boost political power, according to the latest report from Dow Jones intelligence company Dragonfly. The post Dow Jones report highlights geopolitical volatility as a...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Three AI powers, three rulebooks shape the global governance race",
-      "link": "https://www.complianceweek.com/artificial-intelligence/three-ai-powers-three-rulebooks-shape-the-global-governance-race/",
-      "source": "Compliance Week",
-      "date": "2026-12-10T23:36:18+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "China, the US, and the EU are taking sharply different paths to AI governance, and companies operating across all three markets face real compliance consequences. The post Three AI powers, three rulebooks shape the global governance race appeared first on Compliance Week .",
-      "topics": [
-        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -1547,17 +1647,6 @@
       "summary": "Plus: Communication with compliance teams a struggle for tech leaders The post Investors Back Directors at Record Rate, but Committee Chairs Feel the Heat appeared first on Corporate Compliance Insights .",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQci1sZ3BYbU0zMmNTMlRfZUVvREJpeU1MblhwYjU4N2hhY0ZmaGU3UUhIR3VLa0VraDY0ZE1zekpHenNRTlozT09tSlZyQlhHVnVpQUdPSUFza1l2SEQ4LWJOR0pTdm9YODRFTzk1UHJybFV1UDNDSGF3bkNqMktQdjRfWWl0SElUeDZnVFFWbkJZSzJlZjVPcUprY2M4YVdSMndzTlFaaHFqY29iMEhFU3NEc1g2b2pMaTd3el9VTEo2SDdxMjg0dGVxa2o2QQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-10T18:32:02+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Nobel Peace Prize laureate Pillay urges Europe to give practical support to ICC facing US sanctions Reuters",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -1602,85 +1691,6 @@
       "summary": "The Securities and Exchange Commission today proposed amendments to modernize the recordkeeping rule under the Investment Advisers Act of 1940 to better reflect current business practices and technological capabilities. The Commission also proposed a…",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Systerel S2OPC",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-06",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-10T12:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability may allow an attacker to forge a discovery entry. The following versions of Systerel S2OPC are affected: S2OPC >=1.0.0|<1.7.4 (CVE-2026-142466) CVSS Vendor Equipment v3 6.5 Systerel S2OPC 1 Vulnerability Missing Auth...",
-      "topics": [
-        "Cybersecurity Risk",
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Sunhillo Sureline",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-05",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-10T12:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could result in unauthenticated access, execution of arbitrary commands, and data exfiltration on the target device. The following versions of Sunhillo Sureline are affected: Sureline <9.1.5 (CVE-2026-105819, CVE-...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Dynon SkyView HDX EFIS",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-03",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-10T12:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to execute unauthorized commands, which would impact the confidentiality, integrity, and availability of the product. The following versions of Dynon SkyView HDX EFIS are affected: SkyView ...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Sungrow Logger1000A",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-04",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-10T12:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow for an attacker to execute arbitrary code, gain unauthorized access to privileged accounts, or access hard-coded credentials. The following versions of Sungrow Logger1000A are affected: Logger1000A CVS...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "CyberPower Systems PowerPanel Business Edition (PPBE)",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-344-02",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-10T12:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to upload and execute arbitrary code. The following versions of CyberPower Systems PowerPanel Business Edition (PPBE) are affected: PowerPanel Business 4.12.4 (CVE-2026-120992, CVE-2026-123...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Mindray TE5, TE7, TE7 Max Ultrasound Machines",
-      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-344-01",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-10T12:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to utilize an insecure update mechanism, obtain sensitive information, and use hard-coded credentials. The following versions of Mindray TE5, TE7, TE7 Max Ultrasound Machines are affected: ...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Critical Vulnerabilities Impacting ASP.NET and .NET Framework Require Immediate Patching",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/10/critical-vulnerabilities-impacting-aspnet-and-net-framework-require-immediate-patching",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-10T12:00:00+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Update December 14, 2026: CISA has updated this Alert to include new guidance from Microsoft on the exploitation of these vulnerabilities and steps to take if compromised. Update December 11, 2026 : CISA has updated this Alert to include CVE-2026-105519 and reflect its addition t...",
-      "topics": [
-        "Regulatory Change",
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -1983,17 +1993,6 @@
       ]
     },
     {
-      "title": "OCC Releases CRA Performance Evaluations for 28 National Banks and Federal Savings Associations",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-108.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-01T18:00:00+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today released a list of Community Reinvestment Act (CRA) performance evaluations that became public during the period of November 1, 2026, through November 30, 2026.",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "The danger of waiting for certainty",
       "link": "https://www.fca.org.uk/news/speeches/danger-waiting-certainty",
       "source": "FCA UK Regulatory News",
@@ -2013,17 +2012,6 @@
       "summary": "On 23 November 2026, M.R. Ratcliffe Consultants Limited entered administration. Lloyd Hinton and Kelly Knight of Insolve Plus were appointed joint administrators. The joint administrators are responsible for managing the affairs of the firm during the administration process. They...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Comptroller Gould Testifies on Agency Priorities",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-107.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-01T15:00:00+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "Comptroller Jonathan V. Gould today testified on the Office of the Comptroller of the Currency's (OCC) priorities and activities before the U.S. House of Representatives Committee on Financial Services.",
-      "topics": [
-        "Operational & Enterprise Risk"
       ]
     },
     {
