@@ -1,27 +1,104 @@
 {
-  "last_updated": "December 18, 2026 03:51 UTC",
-  "total_count": 220,
+  "last_updated": "December 18, 2026 10:18 UTC",
+  "total_count": 227,
   "articles": [
     {
-      "title": "Plugin hack hits RipCurl, Bonds and Kathmandu, sparking identity theft fears",
+      "title": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece",
+      "link": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/?utm_source=rss&utm_medium=rss&utm_campaign=iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece",
+      "source": "ESG Today",
+      "date": "2026-12-18T09:38:46+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Spanish multinational energy company Iberdrola announced an agreement to acquire an onshore wind portfolio in […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "NBCUniversal Promotes Audrey Vinant-Tang to SVP Sustainability",
+      "link": "https://www.esgtoday.com/nbcuniversal-promotes-audrey-vinant-tang-to-svp-sustainability/?utm_source=rss&utm_medium=rss&utm_campaign=nbcuniversal-promotes-audrey-vinant-tang-to-svp-sustainability",
+      "source": "ESG Today",
+      "date": "2026-12-18T08:59:04+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Media and entertainment giant NBCUniversal has appointed Audrey Vinant-Tang as SVP, Sustainability, responsible for leading […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Nearly 5,000 people affected by AMP Bank cyber attack",
+      "link": "https://www.abc.net.au/news/2026-12-18/amp-confirms-cyber-attack-affecting-nearly-5000-people/107518942",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-18T07:58:55+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Financial services giant AMP Bank is the latest victim of Australian businesses targeted by cybercriminals, with the data of nearly 5,000 people leaked.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Plug-in hacks hit AMP loan customers, Rip Curl, Bonds and Kathmandu, sparking identity theft fears",
       "link": "https://www.smh.com.au/business/companies/plugin-hack-hits-ripcurl-bonds-and-kathmandu-sparking-identity-theft-fears-20261218-p61nj1.html?ref=rss&utm_medium=rss&utm_source=rss_business",
       "source": "The Sydney Morning Herald",
-      "date": "2026-12-18T03:43:13+00:00",
+      "date": "2026-12-18T07:51:25+00:00",
       "display_date": "Dec 18, 2026",
-      "summary": "A single cyberattack of a third-party platform called Yotpo has compromised the customer data of thousands of companies globally.",
+      "summary": "A single attack on a third-party platform called Yotpo has compromised thousands of companies globally, as AMP data is breached via a separate provider.",
       "topics": [
         "Operational & Enterprise Risk"
       ]
     },
     {
-      "title": "Judge blasts AusSuper over ‘corporate governance by inertia’ - AFR",
+      "title": "Is FOGO set for the scrap heap in Perth?",
+      "link": "https://www.abc.net.au/news/2026-12-18/perth-mandurah-fogo-bin-rollout-mixed-signals/107517412",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-18T05:47:50+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "The future of Perth's FOGO rollout remains uncertain amid rising costs, growing council resistance and mixed signals from policy makers.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Racura clears ethics hurdle for AML trial - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObG82ZkZ1bDNTMmhjQkgtcnl5Y2I4ZHUweUM4d3d4QnZ2UkZDZWVpLTk3Qm03M3lBZUlQUkRQeVB0alNzdEVkMC1JOGZVOFkxZ0p0RVFQQ2YwWjBPM3hvWHUzdWZKekxLRy1IRVFfYzZLU1RBOVB4UWtKV0dPRm9YWXAtdF9aeGwyRGRoS2R6Yl9aX2EtRHRJd3VjUzdSOTJPejJSWGtaSTVYQW9jZ2RCRUJxSXFCVUhSN2M4U2xRQkxORFNrUTdMTHBSbmFTTEZUMHlXeWF4X0o4dG9ON3p5WmhJV2hMOTIxNHk4Vm4yQ1NkMTN5VF94Q1M1eFlqZkI1d0RaRW1CbjRjTGNLU2c3QzdHWHF5Q2pYMjBRVzVMNVpSUQ?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-18T04:24:10+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Racura clears ethics hurdle for AML trial The Australian",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Blue dye found in place of unapproved peptide in TGA testing",
+      "link": "https://www.abc.net.au/news/2026-12-18/tga-urgent-warning-unapproved-peptides/107516906",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-18T03:38:34+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "An unapproved peptide containing nearly seven times the labelled amount and another containing only blue-coloured dye, has prompted an urgent warning from the medicines regulator.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Federal Court blasts AusSuper over ‘corporate governance by inertia’ - AFR",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUk9ZdzRQWlk5ZmViWi1ZdHFQZW9xTm1jSVpqQjJ0RWY0ZjB2aEQwSmpoVXY4VTFGYXJVU3VvUTRZai0xY3NFRDRFbjIxbXg2YzM2MnNMRTVkZzRJR2llZkx4VlIzZE9TS0RqUmYxQmlBaWtwTkZLdXNMQVlHTFVyNXdYMHlqVTRhSTU2TTFoUVg4YUdvTlNJYVN5QzZ5ekh0amZUbFZvelpmaGhTX1lMS0M4M1BFV1J2M0hCZmVWWEY?oc=5",
       "source": "AFR",
       "date": "2026-12-18T02:46:00+00:00",
       "display_date": "Dec 18, 2026",
-      "summary": "Judge blasts AusSuper over ‘corporate governance by inertia’ AFR",
+      "summary": "Federal Court blasts AusSuper over ‘corporate governance by inertia’ AFR",
       "topics": [
         "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "The Bond Girl, the Missing Millions and the Secrets of a Swiss Financier",
+      "link": "https://www.wsj.com/finance/ursuala-andress-bond-girl-hermes-eric-freymond-094fbe79?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-18T02:00:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Ursula Andress’s $21 million fortune disappeared into a web of Swiss bank accounts, fine art and obscure African ventures.",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -114,6 +191,28 @@
       ]
     },
     {
+      "title": "Coles says 'shop early' for Christmas this year as US markets soar — as it happened",
+      "link": "https://www.abc.net.au/news/2026-12-18/asx-markets-business-news-live-updates/107514924",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-17T20:20:21+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "Coles has urged customers to only buy what they need. Meanwhile, NAB customers have reported an outage, but it is not linked to a cyber attack.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Congo regulator orders cancellation of Kamoa-Kakula open-pit mining tender - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWTl5Zzl6THRQZFVWWHB2a1dLTWV3Wl9YNWhFX2Y4UWhqWW9HWGFtUkNONkZyck54eG5GcW05T0JnaXVMc2pGdGFGU2Jja2lnMHZfR3J5QS1GRk5ZRXJsY25jaTB5Q21pUFBkV1BQcTlmVHZ3NVRBdXUzNFBSbE16Y2lhVXFoN0RxZ1M5TkwtQ1N2eUhrbVUwMm4zLUhyY1ZXYUk3VVU2MDU3LUtPVk1LOUdGUEU2STZEdVl3UQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-17T19:12:04+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "Congo regulator orders cancellation of Kamoa-Kakula open-pit mining tender Reuters",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
       "title": "When Controls and Reports Say Everything Is Fine: Fraud, False Assurance, and the Cost of Control Failures",
       "link": "https://www.complianceweek.com/ebook/when-controls-and-reports-say-everything-is-fine-fraud-false-assurance-and-the-cost-of-control-failures/",
       "source": "Compliance Week",
@@ -199,6 +298,17 @@
       "summary": "Plus: 12 hours of terror aboard a tanker attacked twice by Iran, and data centers in Indiana are lowering power bills.",
       "topics": [
         "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNVWkxS3hiR2Z4ZWRmUWNyNE1PaVpQZDNyNDZsbHcyZ1NrTlc0a0s2ZEJwaGJCNHNHR0NobUhjNV9jTkNxV3lXSS1yLVMtSk14M2pNNFFzTmxCdy0tcFQ5WDVobTYzellVeUJJRkJsNVhodUdlUTJTXzg1RENLTGtrRDlZZExRREdxQ1hSV04tNElIaVZpUjZMS2ZUVFNtTFF2VXFDR2MxS2JmaENrd3pVUG1pajJSUkVDMlEtb2p6YU9hZw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-17T14:12:07+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports Reuters",
+      "topics": [
+        "AML & Sanctions"
       ]
     },
     {
@@ -424,17 +534,6 @@
       ]
     },
     {
-      "title": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1U1OU5MejVLVjl3MHhEWHA3NXpITlg4cG1XdUx1VDEydXBaZVI0NzF2TjNJRXE1aHBiUmdKNmVzUzBpNFdSU1JJYmtmN293b19hQUNENlctbUVmeGZMbERSaDRSSEFCRWJINmRnOWcyeXV3ZlN1ZGRUVTBYdDlmZHY4aWtMWk11QkpIOHlTZHQ4Q0U2RnJTXzF3Z2ZSb095Tm1kNlNUY1RRcFFCTEE?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-17T10:42:38+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "Australia to Invest A$1 Billion in Clean Fuel Sector to Decarbonize Hard-to-Electrify Industries",
       "link": "https://www.esgtoday.com/australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries/?utm_source=rss&utm_medium=rss&utm_campaign=australia-to-invest-a1-billion-in-clean-fuels-to-decarbonize-hard-to-electrify-industries",
       "source": "ESG Today",
@@ -556,14 +655,25 @@
       ]
     },
     {
-      "title": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US - Bloomberg",
+      "title": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaTdVMlpiSHhxTWhZNlcxY1NWRkY5bHAwMTd5TXZ4WGZUWmNrdWpEdUhGbVFaOFdnbW5PZHJpTDRKbExVckQ1MGVnaUpiRlU4ZDZHUEdUeWRoZ2VkQ29VcUdaOGl3V2V3eGRZdGpxa2I0eDJqWTBZanNuWktrWjYwbFdJLXlha2NPLUl2TDU1V1NNTzNYX0dFdGc0enVoQmdGLXVLaTBZTy1xRUdEMW9OaDZKNA?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-16T23:02:22+00:00",
       "display_date": "Dec 16, 2026",
-      "summary": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US Bloomberg",
+      "summary": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US Bloomberg.com",
       "topics": [
         "Regulatory Change"
+      ]
+    },
+    {
+      "title": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1U1OU5MejVLVjl3MHhEWHA3NXpITlg4cG1XdUx1VDEydXBaZVI0NzF2TjNJRXE1aHBiUmdKNmVzUzBpNFdSU1JJYmtmN293b19hQUNENlctbUVmeGZMbERSaDRSSEFCRWJINmRnOWcyeXV3ZlN1ZGRUVTBYdDlmZHY4aWtMWk11QkpIOHlTZHQ4Q0U2RnJTXzF3Z2ZSb095Tm1kNlNUY1RRcFFCTEE?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-16T22:44:00+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring Reuters",
+      "topics": [
+        "AML & Sanctions"
       ]
     },
     {
@@ -664,28 +774,6 @@
       "summary": "EU ambassadors agree to temporarily extend Venezuela sanctions Reuters",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "BCG, Bain Sign Reforestation-based Carbon Removal Deals with Mombak",
-      "link": "https://www.esgtoday.com/bcg-bain-sign-reforestation-based-carbon-removal-deals-with-mombak/?utm_source=rss&utm_medium=rss&utm_campaign=bcg-bain-sign-reforestation-based-carbon-removal-deals-with-mombak",
-      "source": "ESG Today",
-      "date": "2026-12-16T14:00:47+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "Brazil-based carbon project developer Mombak announced that it has signed a series of new carbon […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "Bureau Veritas Acquires European Renewables Advisory Platform Everoze Group",
-      "link": "https://www.esgtoday.com/bureau-veritas-acquires-european-renewables-advisory-platform-everoze-group/?utm_source=rss&utm_medium=rss&utm_campaign=bureau-veritas-acquires-european-renewables-advisory-platform-everoze-group",
-      "source": "ESG Today",
-      "date": "2026-12-16T12:49:11+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "France-based testing, inspection and certification services provider Bureau Veritas announced the acquisition of European renewables […]",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -876,12 +964,12 @@
       ]
     },
     {
-      "title": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff - Bloomberg.com",
+      "title": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjhtS25TVEtUR012N3ZWQWxDZFpyZlhJN2x0MnFTb2F0eXh2azdCU2d2WnVsTHo0d3lSLXVBOU5oM0FtMVpjNGs5dGFxX3liU1dneU95Ukx3azZZMDJBdUI1RFltZTIteTM0SHNRQk8tVTNjN0RGNk5TQW9xaUhBSmtGTDg5RThfRDcwaUIyZ2h3RlZtZnU0Y1FtWmdybmdjanpwa2lHNzhScGhSZ1g3UmRqTnM5NW8?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-15T13:03:05+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff Bloomberg.com",
+      "summary": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1119,17 +1207,6 @@
       ]
     },
     {
-      "title": "‘It’s happening everywhere’: Hotel guests hit by WhatsApp phishing scam after booking hack - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXB6VWxINTJwQ1RoU0lTem91Z2VfU25memlIeUtra3gtY1FjRzJwQW95MW9QN0FVVFNaQW1mdzRNOW4xSHh4UkJPa2dxMDhBREMtUzJMaVlieEJRR2NndnJncEdzbVFfTG44cUtSYTBKNExUU2h4MEVqVmRQQjNJZ3J5NG55Zkd5RkZEMU1DN3M5eGllOWlrMWNmRzRuek9QZ3ZFV25SSnJPb3NQd0pMZl9lMVVMeklMSHY2YTV3YXdJUzZiR2otajgyVWYzb3Iyc3RqZ2tiakNFRGdHbXp0VWJtMzFCQkdxWTFRRV9ma3ZiUUt2MXhmakJvM3RZX0dD?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-15T05:55:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "‘It’s happening everywhere’: Hotel guests hit by WhatsApp phishing scam after booking hack The Australian",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Excite expands renewables cyber and IT contract - The Australian",
       "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOM0NGa2VGODQzcTVsMFAwMUxUUEJQWWNKekVXX1J3aXgxZHl5R1pfclJsSlFFY2lSd0tFRXJXc3BUN29nX1dMZWZZTF9jX0l6Ykt5c0VwSmxycmtqN25INGlPQ1BPZU5jRURIV1VJazFBOTZMOVZ4Vmt4RHNmSlVhZzRjVlhhYWF3WVVfMnBtaE5SV1F1Y3NBdmM0QWFrWndNMGMwV2FIcVVJVnBPVUVvSk9yTHhrN0NkMmhndEk1dkRYODdXN2xmb0dES1J3cHBvd0JGMEpESDd3cjRWNlJCNU5ncW5iWkIyV3owbzBiRjBHcEN1VmNjbklkSzFkbnozVmdmYg?oc=5",
       "source": "The Australian",
@@ -1185,12 +1262,12 @@
       ]
     },
     {
-      "title": "EU Sanctions Head of Rwanda Mines Board for Illicit Congo Trade - Bloomberg.com",
+      "title": "EU Sanctions Head of Rwanda Mines Board for Illicit Congo Trade - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxORi1CYzB2bzhKbHJrTnNic0JtSEtzUHVQcmFmcDZFQ3M2N25EMG15U0tyWExGNnZFTEpCaTdrQTVFQk8tbnlVdzZNeW1IQk85VlFyTmwydzZKcU84TWxaM1dVV3FiZWR1SG1YbjdxSTZvODFFQkd6T2s2TmlENFY4VlNycWZhY3hvVkNGR0t1Mnk3QmNpZUNuZk1mc29jUjJDOTExTktwZXlDemV4cm1tajBSVGw?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-14T19:09:57+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "EU Sanctions Head of Rwanda Mines Board for Illicit Congo Trade Bloomberg.com",
+      "summary": "EU Sanctions Head of Rwanda Mines Board for Illicit Congo Trade Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1318,12 +1395,12 @@
       ]
     },
     {
-      "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com",
+      "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-14T10:22:18+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "China Lifts Sanctions on German Company in ASML Supply Chain Bloomberg.com",
+      "summary": "China Lifts Sanctions on German Company in ASML Supply Chain Bloomberg",
       "topics": [
         "AML & Sanctions",
         "Operational & Enterprise Risk"
@@ -1396,12 +1473,23 @@
       ]
     },
     {
-      "title": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided - Bloomberg.com",
+      "title": "Australia's corporate regulator proposes tougher rules for private credit funds - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUV3dW9acFlfUmk0RG1UVHNBbzhwNXVNM0NOS080YmZvQWNndTdfa1NqX3QxRG40Njh5VGZlZ196NnRjNzZ2bFNpSTZrdVQxamozVExzSWM2aVNuUnpPeFY0TFA2ckg1X3BLV0VIUERNbEJYbS01ZGt1cm4wQnppaUxEWGhIcGN2UFAzWWZucUFsUXFMOWdqOC1TTUhYdnVLTmc3M2JnWnJxV1NBSW15NmxfTGxacWhuMDA2NmQ4eTR1OHdPOWc?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-14T02:00:53+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "Australia's corporate regulator proposes tougher rules for private credit funds Reuters",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRElxOHRmcnh5MWtiVzl1UnVrX3RBNFgxaWNoSVhmU1A2aE1IREN3OWpDejNwYU02a25RRTVzWkpvaXpvVXUyV19NbDRFUWcxM2JxdjdqdmdPY2NvcnhOZ2tOeXJxNjR1ZzJBdUkxbmloQ2hBT3ZWTXhPdk5jZXYtWTRwTUJHZW9uVnBLeWlBQzdKclRRaUVrekxkX18zMXN5Y0JNa1lYUENuNENSSXJfaXFtOA?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-13T17:39:02+00:00",
       "display_date": "Dec 13, 2026",
-      "summary": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided Bloomberg.com",
+      "summary": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1437,17 +1525,6 @@
       "summary": "Deloitte says US employee payroll data affected by cybersecurity incident Reuters",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPMU5zODU4M0N2T3NxMmgzYjhJV0dzVzFiYnNubGx5N1FnUUZIN0JwZE4zbVpHSHpXODdVMFBXcDFuOVFUMThzbUl3eThUY29KbzBvUUFyM3JqczFpeWZFb3BIWUhpWjRwcEJQLTJkalFWd1lrZ0VkaVJZNlk1ZnZId05Ga3dFNmNJTENuUjJEcHEtUmdlWWw5Q3FZZE5SQnVYUkhtMXRDSmZBS0NLVl9Z?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-11T22:00:48+00:00",
-      "display_date": "Dec 11, 2026",
-      "summary": "Spain calls on EU to postpone decision to lift sanctions on Venezuela's Rodriguez Reuters",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
