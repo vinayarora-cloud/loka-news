@@ -1,7 +1,108 @@
 {
-  "last_updated": "December 18, 2026 17:21 UTC",
-  "total_count": 225,
+  "last_updated": "December 18, 2026 23:20 UTC",
+  "total_count": 226,
   "articles": [
+    {
+      "title": "Kmart becomes latest to reveal customer data breach via third party",
+      "link": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-18T22:35:45+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.",
+      "topics": [
+        "Cybersecurity Risk",
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Hobart students pull invasive starfish from local waterway",
+      "link": "https://www.abc.net.au/news/2026-12-19/northern-pacific-seastar-tasmanian-waters-invasive/107496178",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-18T21:51:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "The Taroona High School students have pulled more than 3,000 northern Pacific seastars from the Derwent Estuary, as they learn about environmental issues and invasive species.",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Kalshi to pay Michigan $150,000 to settle contempt motion",
+      "link": "https://www.complianceweek.com/regulatory-enforcement/kalshi-to-pay-michigan-150000-to-settle-contempt-motion/",
+      "source": "Compliance Week",
+      "date": "2026-12-18T21:46:38+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Kalshi will pay the state of Michigan $150,000 to compensate it for investigation costs and for bringing its contempt motion. The state’s lawsuit against Kalshi continues, however. The post Kalshi to pay Michigan $150,000 to settle contempt motion appeared first on Compliance Wee...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Racura clears ethics hurdle for AML trial - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObG82ZkZ1bDNTMmhjQkgtcnl5Y2I4ZHUweUM4d3d4QnZ2UkZDZWVpLTk3Qm03M3lBZUlQUkRQeVB0alNzdEVkMC1JOGZVOFkxZ0p0RVFQQ2YwWjBPM3hvWHUzdWZKekxLRy1IRVFfYzZLU1RBOVB4UWtKV0dPRm9YWXAtdF9aeGwyRGRoS2R6Yl9aX2EtRHRJd3VjUzdSOTJPejJSWGtaSTVYQW9jZ2RCRUJxSXFCVUhSN2M4U2xRQkxORFNrUTdMTHBSbmFTTEZUMHlXeWF4X0o4dG9ON3p5WmhJV2hMOTIxNHk4Vm4yQ1NkMTN5VF94Q1M1eFlqZkI1d0RaRW1CbjRjTGNLU2c3QzdHWHF5Q2pYMjBRVzVMNVpSUQ?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-18T21:45:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Racura clears ethics hurdle for AML trial The Australian",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Effective AML and CFT require risk-based processes, not box-ticking compliance, says FATF",
+      "link": "https://www.complianceweek.com/aml/effective-aml-and-cft-require-risk-based-processes-not-box-ticking-compliance-says-fatf/",
+      "source": "Compliance Week",
+      "date": "2026-12-18T21:40:35+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "The Financial Action Task Force has called on all jurisdictions to move beyond “process-driven compliance” to combat global financial crime risks. It is urging companies, governments and regulators to prioritize measures that deliver meaningful risk mitigation and stronger outcom...",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "SEC Rescinds Regulation NMS Rules 611 and 610(e)",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-136-sec-rescinds-regulation-nms-rules-611-610e",
+      "source": "SEC Press Releases",
+      "date": "2026-12-18T21:12:39+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjJ3T2FXdTJGcTJBTGE1NlFIaFRDUXVVbWVNdWtKVWRBU18tWGFBWDVPT2t0OHVDcWVoY2d2YnVibllhYXRJeGJSOU1UZ0hhNEh5T0dUWTBEV05ENEN4LU9iYjRpT2R3YTF2MGtWWjRQTnkxWTNJY3RwQ1NQZ3dzU0hMTGZwSU01SGdvTmRRcmhScFlNTDNGRzBRa2VUQU1hSzRkMlUxM1k4bU9PQjBLaTFwX2I?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-18T18:59:40+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels Bloomberg.com",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-18T18:11:49+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Block Pays $964M for ‘Piss Poor’ AML Controls",
+      "link": "https://www.radicalcompliance.com/2026/12/18/block-pays-964m-for-piss-poor-aml-controls/",
+      "source": "Radical Compliance",
+      "date": "2026-12-18T17:40:01+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Oh dear: Block Inc., operator of the popular payments platform CashApp, has agreed to pay $964 million to settle charges that the company deliberately eliminated anti-money laundering controls in the early 2020s to encourage rapid growth of the business, which subsequently turned...",
+      "topics": [
+        "Enforcement Actions",
+        "AML & Sanctions"
+      ]
+    },
     {
       "title": "FCA secures court order to shut down Beauforce Corporation Limited",
       "link": "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited",
@@ -36,6 +137,17 @@
       ]
     },
     {
+      "title": "Water polo-Russia thrown out of women's World Cup event after EU sanctions - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWGRZNGR6V3dDSFlGWndIdGZHUnBzRFhTSEtCY0s2dDBLcFR3VGtRRVJHem11WGxXZFFsQ3ZUVFktUjIwT2loY3llMHAzVWlGUld5V3BwRUc0OFZDekNNSlBBRkJ3UXEzQkFxM05DbjVDNms5RTVLMXFDS0pobXd1RDlPX1NQWlNtX2NtSmExNnVxY3M4a0tMZlVPSEJLNDBhRUtrZnZpLXhnSlhpb3JyMGNHRQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-18T13:22:47+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Water polo-Russia thrown out of women's World Cup event after EU sanctions Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
       "title": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
       "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-faces-bipartisan-grilling-287d0eea?mod=pls_whats_news_us_business_f",
       "source": "Wall Street Journal",
@@ -56,6 +168,17 @@
       "summary": "Proposal promises clearer, more concise pay disclosure, but the burden would move from box-checking to documented judgment The post SEC Executive Compensation Disclosure Reform: Key Changes for Public Companies appeared first on Corporate Compliance Insights .",
       "topics": [
         "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/18/cisa-adds-10-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-18T12:00:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "CISA has added 10 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-146857 Mitel MiCollab SQL Injection Vulnerability CVE-2026-146859 Mitel MiCollab OS Command Injection Vulnerability CVE-2026-146868 Mite...",
+      "topics": [
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -158,17 +281,6 @@
       ]
     },
     {
-      "title": "Racura clears ethics hurdle for AML trial - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObG82ZkZ1bDNTMmhjQkgtcnl5Y2I4ZHUweUM4d3d4QnZ2UkZDZWVpLTk3Qm03M3lBZUlQUkRQeVB0alNzdEVkMC1JOGZVOFkxZ0p0RVFQQ2YwWjBPM3hvWHUzdWZKekxLRy1IRVFfYzZLU1RBOVB4UWtKV0dPRm9YWXAtdF9aeGwyRGRoS2R6Yl9aX2EtRHRJd3VjUzdSOTJPejJSWGtaSTVYQW9jZ2RCRUJxSXFCVUhSN2M4U2xRQkxORFNrUTdMTHBSbmFTTEZUMHlXeWF4X0o4dG9ON3p5WmhJV2hMOTIxNHk4Vm4yQ1NkMTN5VF94Q1M1eFlqZkI1d0RaRW1CbjRjTGNLU2c3QzdHWHF5Q2pYMjBRVzVMNVpSUQ?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-18T04:24:10+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "Racura clears ethics hurdle for AML trial The Australian",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "Blue dye found in place of unapproved peptide in TGA testing",
       "link": "https://www.abc.net.au/news/2026-12-18/tga-urgent-warning-unapproved-peptides/107516906",
       "source": "ABC News Business (AU)",
@@ -177,6 +289,17 @@
       "summary": "An unapproved peptide containing nearly seven times the labelled amount and another containing only blue-coloured dye, has prompted an urgent warning from the medicines regulator.",
       "topics": [
         "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Live Webinar: How Do You Know What You Don’t Know About AI?",
+      "link": "https://www.corporatecomplianceinsights.com/how-do-you-know-what-you-dont-know-about-ai/",
+      "source": "Corporate Compliance Insights",
+      "date": "2026-12-18T03:19:46+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "The post Live Webinar: How Do You Know What You Don’t Know About AI? appeared first on Corporate Compliance Insights .",
+      "topics": [
+        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -332,17 +455,6 @@
       "summary": "EU adopts new Russia sanctions package targeting athletes and crypto Reuters",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Australia's first known AI-assisted hack hit Coles harder than reported",
-      "link": "https://www.abc.net.au/news/2026-12-18/coles-supermarket-ai-cyber-attack-bigger-than-reported/107512394",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-17T18:00:00+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "A hacker who broke into multiple Coles systems last month likely used artificial intelligence to carry out a rapid cyber attack that caused more disruption than was publicly reported, the ABC can reveal.",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -600,17 +712,6 @@
       ]
     },
     {
-      "title": "Oxford Instruments Imaris Viewer",
-      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-17T12:00:00+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS ...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "LPD-MAX LPD-503",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
       "source": "CISA Cybersecurity Advisories",
@@ -620,6 +721,17 @@
       "topics": [
         "Cybersecurity Risk",
         "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Oxford Instruments Imaris Viewer",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS ...",
+      "topics": [
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -697,28 +809,6 @@
       "summary": "Mexico must beef up money laundering fight, says global finance crime watchdog Reuters",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Chinese state-owned grain company fined for illegal Australian wheat trading",
-      "link": "https://www.abc.net.au/news/2026-12-17/cofco-fined-15-million-for-illegal-australian-wheat-market-moves/107510778",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-17T05:34:49+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "Chinese food company COFCO has been fined $15 million by the Federal Court for Australian wheat market manipulation in 2022.",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Critics see red as power networks get green light for 'EV charger tax'",
-      "link": "https://www.abc.net.au/news/2026-12-17/aemc-approves-ev-charger-tax-for-networks/107512134",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-17T04:12:14+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "A key energy regulator has ruled in favour of letting poles-and-wires companies charge all households for EV chargers whether they drive one or not.",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -910,17 +1000,6 @@
       ]
     },
     {
-      "title": "AI decryption advances prompt regulators to call for faster post-quantum transition",
-      "link": "https://www.complianceweek.com/artificial-intelligence/ai-decryption-advances-prompt-regulators-to-call-for-faster-post-quantum-transition/",
-      "source": "Compliance Week",
-      "date": "2026-12-16T03:39:30+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "Regulators worldwide have told banks and other organizations to accelerate transition towards post-quantum encryption. The post AI decryption advances prompt regulators to call for faster post-quantum transition appeared first on Compliance Week .",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
       "link": "https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/",
       "source": "Krebs on Security",
@@ -940,17 +1019,6 @@
       "summary": "Beijing-owned agriculture giant fined $15m for market manipulation AFR",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "California bill could put auditors inside OpenAI, Anthropic and add a kill switch",
-      "link": "https://www.complianceweek.com/artificial-intelligence/california-bill-could-put-auditors-inside-openai-anthropic-and-add-a-kill-switch/",
-      "source": "Compliance Week",
-      "date": "2026-12-16T00:20:22+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "California lawmakers introduced a bill that would embed independent auditors inside major AI companies. The post California bill could put auditors inside OpenAI, Anthropic and add a kill switch appeared first on Compliance Week .",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -1075,28 +1143,6 @@
       ]
     },
     {
-      "title": "Siemens WIBU CodeMeter Runtime",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected ...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Mitsubishi Electric GX Works3",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-02",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary A security bypass vulnerability exists in the Block Password function of GX Works3. Successful exploitation of this vulnerability could allow a local attacker to bypass Block Password authentication by directly opening the control program information stored in G...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Siemens Polarion",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
       "source": "CISA Cybersecurity Advisories",
@@ -1119,23 +1165,23 @@
       ]
     },
     {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verificat...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Siemens SIMATIC S7-1500",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
       "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availa...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "CISA has added two new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-123903 Broadcom VMware vCenter Server Improper Authentication Vulnerability CVE-2026-142119 ONLYOFFICE Workspace Insufficient Verificat...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1163,12 +1209,23 @@
       ]
     },
     {
-      "title": "Siemens debsbom",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+      "title": "Advance Care IP Nurse Call System",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages...",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected ...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1180,28 +1237,6 @@
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
       "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment fo...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens Tecnomatix Plant Simulation",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arb...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Advance Care IP Nurse Call System",
-      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1252,6 +1287,28 @@
       ]
     },
     {
+      "title": "Siemens debsbom",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Tecnomatix Plant Simulation",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arb...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "UK sanctions South Sudan individuals suspected of driving atrocities and instability - Reuters",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOck5mZjcwZ19xMHRZbk00Y0RkNlBWNzhWZm5PQktMTjktdjBsMTBOU2FjZkxRRG1hSlE2amh2X2VYWXZTeWpjejd2TmJKZDFIOWRTMWR6Y1BpQm5qVWR1aFFFLXF5YjRtRmJQQ2w0eTZoMkpjT1k5aldrUnR6Tl82a2pQeVQ0OWo2RkhDWnBnMHRYaV9ZRlo1am1hdzl0d2p1ZzE5TW9USWw4UmhZMG5ocTdPYUtWOHpPY08xZjFHWQ?oc=5",
       "source": "Reuters",
@@ -1282,6 +1339,17 @@
       "summary": "We have decided it is no longer in the public interest to continue to defend the legal challenges to the motor finance compensation scheme. We previously disclosed errors in how data used to calculate compensation was categorised. As we continued to prepare our response to the le...",
       "topics": [
         "Regulatory Change"
+      ]
+    },
+    {
+      "title": "‘It’s happening everywhere’: Hotel guests hit by WhatsApp phishing scam after booking hack - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNMXB6VWxINTJwQ1RoU0lTem91Z2VfU25memlIeUtra3gtY1FjRzJwQW95MW9QN0FVVFNaQW1mdzRNOW4xSHh4UkJPa2dxMDhBREMtUzJMaVlieEJRR2NndnJncEdzbVFfTG44cUtSYTBKNExUU2h4MEVqVmRQQjNJZ3J5NG55Zkd5RkZEMU1DN3M5eGllOWlrMWNmRzRuek9QZ3ZFV25SSnJPb3NQd0pMZl9lMVVMeklMSHY2YTV3YXdJUzZiR2otajgyVWYzb3Iyc3RqZ2tiakNFRGdHbXp0VWJtMzFCQkdxWTFRRV9ma3ZiUUt2MXhmakJvM3RZX0dD?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-15T05:55:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "‘It’s happening everywhere’: Hotel guests hit by WhatsApp phishing scam after booking hack The Australian",
+      "topics": [
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -1326,17 +1394,6 @@
       "summary": "How new EU sanctions could move major sport abroad The Australian",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "UK's AJ Bell hit by customer data breach - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSUhUd2hScW0tVmxrLUlSNTZ4REhfUjR3OXRmUFdtOUlzV2UzQVVJWHhSQU1QOFAtVVUtM0ZxQkZYWFl2bVlBd2NCYThhZDJENlZIVjlvNzBLNldfb2FCclBvOElpa3RRaU1KQjhhRmR0TkNiZy1rSXhXaTlCLW9PMHUzc3pvNVBTbGpTVA?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-14T21:07:26+00:00",
-      "display_date": "Dec 14, 2026",
-      "summary": "UK's AJ Bell hit by customer data breach Reuters",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -1484,12 +1541,12 @@
       ]
     },
     {
-      "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg",
+      "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-14T10:22:18+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "China Lifts Sanctions on German Company in ASML Supply Chain Bloomberg",
+      "summary": "China Lifts Sanctions on German Company in ASML Supply Chain Bloomberg.com",
       "topics": [
         "AML & Sanctions",
         "Operational & Enterprise Risk"
@@ -1562,6 +1619,17 @@
       ]
     },
     {
+      "title": "Australia's corporate regulator proposes tougher rules for private credit funds - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUV3dW9acFlfUmk0RG1UVHNBbzhwNXVNM0NOS080YmZvQWNndTdfa1NqX3QxRG40Njh5VGZlZ196NnRjNzZ2bFNpSTZrdVQxamozVExzSWM2aVNuUnpPeFY0TFA2ckg1X3BLV0VIUERNbEJYbS01ZGt1cm4wQnppaUxEWGhIcGN2UFAzWWZucUFsUXFMOWdqOC1TTUhYdnVLTmc3M2JnWnJxV1NBSW15NmxfTGxacWhuMDA2NmQ4eTR1OHdPOWc?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-14T02:00:53+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "Australia's corporate regulator proposes tougher rules for private credit funds Reuters",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
       "title": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRElxOHRmcnh5MWtiVzl1UnVrX3RBNFgxaWNoSVhmU1A2aE1IREN3OWpDejNwYU02a25RRTVzWkpvaXpvVXUyV19NbDRFUWcxM2JxdjdqdmdPY2NvcnhOZ2tOeXJxNjR1ZzJBdUkxbmloQ2hBT3ZWTXhPdk5jZXYtWTRwTUJHZW9uVnBLeWlBQzdKclRRaUVrekxkX18zMXN5Y0JNa1lYUENuNENSSXJfaXFtOA?oc=5",
       "source": "Bloomberg.com",
@@ -1584,17 +1652,6 @@
       ]
     },
     {
-      "title": "Wall Street regulator rolls out changes to post-GameStop short-selling disclosure rules - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPX1RpZGtoVHlLaGVHbG5vcDRiSVJwNlpoLUFxR2NDd0duNHctUkIzN1ltQ1ZQbzhfbmN2eXpCYUpWejdyQzBpRjZUV1N3TGNabm8wRTNCYVdsWDBhemRmbFZ1ZjFSdGRTQzFQM05jekROTGxHNmQxUVhDOE5qazRhMEhHRzJESHFSb3MxS2dzbWV0QkR6dUNkSUhEQnlYUjFHS1dWTlZhM2pDWDZuZng4QTV5cDRSODYwa0xFa2lfTE1ZdmlNUUkwZXhlTQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-11T22:21:56+00:00",
-      "display_date": "Dec 11, 2026",
-      "summary": "Wall Street regulator rolls out changes to post-GameStop short-selling disclosure rules Reuters",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "SEC Proposes Amendments to Reduce Burdens and Streamline Reporting of Securities Loans, Short Positions",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-131-sec-proposes-amendments-reduce-burdens-streamline-reporting-securities-loans-short-positions",
       "source": "SEC Press Releases",
@@ -1603,17 +1660,6 @@
       "summary": "The Securities and Exchange Commission today proposed amendments to Exchange Act Rule 10c-1a to simplify and reduce the burdens associated with reporting information about covered securities loans to a registered national securities association (RNSA).…",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "‘I wish I was there’: Ex-Woolworths boss Brad Banducci on cyber attacks crushing Christmas - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxQY2Jtd2dPRnZIS0hDOXNFM3FnaWpnTkdsY3FNa1k2WUhicVF6OGJ5WUZ4SS1qVUxVbUU0MC1CSm1lOVEyRzZ3cnRjb1RYa2c1QWQyV19ma3daUmNGVzFBQnFDeFVZZDFlX2s5TmM4OTVLVE9nWmpzNDBRTndJMF9FdXJ5ZHp2blpueXZLT2lhSGd0elBwVFJBTDZlODlYeG1NMVdueGFQbWRrUkFKcmpsZWUtdnNrcUJUZGtYUXRQWXZrbUlsQ2paRExMVnBYTi1nVUJzRTZwblF2OG8xMXp1SkYyY0oyamZxVF84UXZpQ3p4QmI1ZDk0aQ?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-11T18:00:00+00:00",
-      "display_date": "Dec 11, 2026",
-      "summary": "‘I wish I was there’: Ex-Woolworths boss Brad Banducci on cyber attacks crushing Christmas The Australian",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -1722,17 +1768,6 @@
       "date": "2026-12-10T23:00:00+00:00",
       "display_date": "Dec 10, 2026",
       "summary": "Comptroller of the Currency Jonathan V. Gould issued the following statement today at the Financial Stability Oversight Council (FSOC) meeting about nonbank designations.",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "GRC Business Roundup: Caseware, Incode, LeapXpert, Sirion & More",
-      "link": "https://www.corporatecomplianceinsights.com/grc-business-roundup-caseware-incode-leapxpert-sirion-more/",
-      "source": "Corporate Compliance Insights",
-      "date": "2026-12-10T18:46:57+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "The business of GRC is ever-expanding, GRC technology is one of the fastest-growing segments in enterprise software, and compliance professions are rapidly evolving. Here’s the latest from across the industry. New products & platforms Caseware, an AI platform for assurance and fi...",
       "topics": [
         "Operational & Enterprise Risk"
       ]
@@ -1978,17 +2013,6 @@
       "summary": "Yesterday, we explained that we had identified weaknesses in the claims management market.Those weaknesses are being exploited through widespread poor practice and in some instances suspected criminality.Third-party litigation funding (litigation funding) provides the financial m...",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Nvidia Makes Terrible CCO Role Even Worse",
-      "link": "https://www.radicalcompliance.com/2026/12/02/nvidia-makes-terrible-cco-role-even-worse/",
-      "source": "Radical Compliance",
-      "date": "2026-12-02T22:59:43+00:00",
-      "display_date": "Dec 02, 2026",
-      "summary": "Today we return to Nvidia and its quest to find its first-ever chief compliance officer. More details have emerged about how the AI chipmaking giant is trying to structure the role — and the more Nvidia discloses its thinking, the worse this whole mess looks. One struggles to see...",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -2276,17 +2300,6 @@
       "date": "2026-11-03T02:24:31+00:00",
       "display_date": "Nov 03, 2026",
       "summary": "Google said today it worked with industry partners to dismantle a botnet made up of more than 1.3 million Android TV set-top boxes that ship with malicious software which secretly rents the user's Internet connection out to strangers and conducts advertising fraud. Experts involv...",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "SEC Issues Exemptive Relief from Treasury Clearing Requirements for Certain Inter-Affiliate and Non-U.S. Repo Transactions",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-111-sec-issues-exemptive-relief-treasury-clearing-requirements-certain-inter-affiliate-non-us-repo",
-      "source": "SEC Press Releases",
-      "date": "2026-10-30T19:30:00+00:00",
-      "display_date": "Oct 30, 2026",
-      "summary": "The Securities and Exchange Commission took another step forward today to assist broker-dealers and other market participants on the path to central clearing of U.S. Treasury securities by issuing exemptive relief related to inter-affiliate repo…",
       "topics": [
         "Enforcement Actions"
       ]
