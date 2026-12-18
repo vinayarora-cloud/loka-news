@@ -1,7 +1,107 @@
 {
-  "last_updated": "December 18, 2026 10:18 UTC",
-  "total_count": 227,
+  "last_updated": "December 18, 2026 17:21 UTC",
+  "total_count": 225,
   "articles": [
+    {
+      "title": "FCA secures court order to shut down Beauforce Corporation Limited",
+      "link": "https://www.fca.org.uk/news/news-stories/fca-secures-court-order-shut-down-beauforce-corporation-limited",
+      "source": "FCA UK Regulatory News",
+      "date": "2026-12-18T16:19:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "We applied to the Court to shut down Beauforce Corporation Limited (Beauforce) following evidence that it had continued providing debt management services despite restrictions put in place to protect consumers. Beauforce arranged debt management plans where customers made regular...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Compliance Jobs Report: Dec. 18",
+      "link": "https://www.radicalcompliance.com/2026/12/18/compliance-jobs-report-dec-18-2/",
+      "source": "Radical Compliance",
+      "date": "2026-12-18T15:39:43+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "We may be entering the final stretch of 2026 but the Compliance Jobs Report takes no breaks! This week we have a changing of the compliance guard at Citigroup, plus more hiring news at SoFi, Henry Schein, HF Sinclair, and elsewhere. The CCO of GE Healthcare just had her role expa...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "SEC Publishes Updated Market Statistics, Highlighting Increases in Proceeds Raised From IPO and Follow-On Offerings",
+      "link": "https://www.sec.gov/newsroom/press-releases/2026-135-sec-publishes-updated-market-statistics-highlighting-increases-proceeds-raised-ipo-follow-offerings",
+      "source": "SEC Press Releases",
+      "date": "2026-12-18T13:50:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-faces-bipartisan-grilling-287d0eea?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-18T12:31:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Plus, TikTok hit by record $2 billion EU fine and cyber risk gets trickier to manage.",
+      "topics": [
+        "Enforcement Actions",
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "SEC Executive Compensation Disclosure Reform: Key Changes for Public Companies",
+      "link": "https://www.corporatecomplianceinsights.com/sec-executive-compensation-disclosure-reform-key-changes-public-companies/",
+      "source": "Corporate Compliance Insights",
+      "date": "2026-12-18T12:00:50+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Proposal promises clearer, more concise pay disclosure, but the burden would move from box-checking to documented judgment The post SEC Executive Compensation Disclosure Reform: Key Changes for Public Companies appeared first on Corporate Compliance Insights .",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "FCA fines Equifax £781,000 over failures to protect consumer credit data",
+      "link": "https://www.fca.org.uk/news/press-releases/fca-fines-equifax-failures-protect-consumer-credit-data",
+      "source": "FCA UK Regulatory News",
+      "date": "2026-12-18T11:27:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "The FCA has fined Equifax Limited (Equifax) £781,000 after it gave an unregulated overseas firm access to UK consumers’ data when it should not have had access. Equifax is a credit reference agency that holds consumer credit data relating to most UK adults.In April 2025, Equifax ...",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Former German chancellor Schroeder leaves Russian company board after EU sanctions - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQLVZCb09ES2FGTVdwWTJ2UHZ4R1o5QmJjLVFXVWtzVlJVdGwxTjJVU0Q3aGlpcjNFXzZjZVVVdDJGZWlsQUhxeUI4MENmd2xzTkZMQnBtdUFJTEk4d3lVVkh0ZWJMODdFUGh3S3BRcGF5cTNGeGRYZDFTOUJONEZLOXhOQ2RzeXhKWjVLRlpNUl9iRHlSV19UUlNrbmcxWUVlb1RmbEdoWVZaVmpMX2RsU1dKR2ROakp4ZDZZaVFMSHVCZmJFN3A4?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-18T11:16:51+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Former German chancellor Schroeder leaves Russian company board after EU sanctions Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Google, Anthropic Join $84 Million Deal to Remove and Store Carbon Using Mining Waste",
+      "link": "https://www.esgtoday.com/google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste/?utm_source=rss&utm_medium=rss&utm_campaign=google-anthropic-join-84-million-deal-to-remove-and-store-carbon-using-mining-waste",
+      "source": "ESG Today",
+      "date": "2026-12-18T10:37:39+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Carbon removal advanced market commitment (AMC) coalition Frontier a series of offtake agreements with Canada-based […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "FCA acts to support consumers affected by invalid latent defects insurance",
+      "link": "https://www.fca.org.uk/news/statements/fca-acts-support-consumers-affected-invalid-latent-defects-insurance",
+      "source": "FCA UK Regulatory News",
+      "date": "2026-12-18T10:24:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "We have taken action to protect customers affected by invalid latent defects insurance policies following the administration of BCR Legal Group. BCR Latent Defects Ltd (BCR), previously known as BCR Legal Group, has entered administration.BCR was responsible for arranging latent ...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
     {
       "title": "Iberdrola Acquires More than 400 MW of Wind Capacity in Greece",
       "link": "https://www.esgtoday.com/iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece/?utm_source=rss&utm_medium=rss&utm_campaign=iberdrola-acquires-more-than-400-mw-of-wind-capacity-in-greece",
@@ -655,12 +755,12 @@
       ]
     },
     {
-      "title": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US - Bloomberg.com",
+      "title": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaTdVMlpiSHhxTWhZNlcxY1NWRkY5bHAwMTd5TXZ4WGZUWmNrdWpEdUhGbVFaOFdnbW5PZHJpTDRKbExVckQ1MGVnaUpiRlU4ZDZHUEdUeWRoZ2VkQ29VcUdaOGl3V2V3eGRZdGpxa2I0eDJqWTBZanNuWktrWjYwbFdJLXlha2NPLUl2TDU1V1NNTzNYX0dFdGc0enVoQmdGLXVLaTBZTy1xRUdEMW9OaDZKNA?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-16T23:02:22+00:00",
       "display_date": "Dec 16, 2026",
-      "summary": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US Bloomberg.com",
+      "summary": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -674,17 +774,6 @@
       "summary": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring Reuters",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Google Agrees to Record $1 Billion Settlement Over AI for Kids",
-      "link": "https://www.wsj.com/business/google-agrees-to-record-1-billion-settlement-over-ai-for-kids-8d09c46c?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-16T22:28:00+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "Plus, Mark Walter is in talks to resolve a criminal-fraud probe, and inside Japan’s bet on age tech.",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -752,17 +841,6 @@
       "topics": [
         "Enforcement Actions",
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Assurance Is Coming: Is Your ESG Data Audit-Ready?",
-      "link": "https://www.esgtoday.com/assurance-is-coming-is-your-esg-data-audit-ready/?utm_source=rss&utm_medium=rss&utm_campaign=assurance-is-coming-is-your-esg-data-audit-ready",
-      "source": "ESG Today",
-      "date": "2026-12-16T14:26:05+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "Guest post by: Josiani Silveira, CEO of SoftExpert On November 12, the European Commission opened […]",
-      "topics": [
-        "ESG & Sustainability"
       ]
     },
     {
@@ -964,12 +1042,12 @@
       ]
     },
     {
-      "title": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff - Bloomberg",
+      "title": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjhtS25TVEtUR012N3ZWQWxDZFpyZlhJN2x0MnFTb2F0eXh2azdCU2d2WnVsTHo0d3lSLXVBOU5oM0FtMVpjNGs5dGFxX3liU1dneU95Ukx3azZZMDJBdUI1RFltZTIteTM0SHNRQk8tVTNjN0RGNk5TQW9xaUhBSmtGTDg5RThfRDcwaUIyZ2h3RlZtZnU0Y1FtWmdybmdjanpwa2lHNzhScGhSZ1g3UmRqTnM5NW8?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-15T13:03:05+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff Bloomberg",
+      "summary": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff Bloomberg.com",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1251,6 +1329,17 @@
       ]
     },
     {
+      "title": "UK's AJ Bell hit by customer data breach - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOSUhUd2hScW0tVmxrLUlSNTZ4REhfUjR3OXRmUFdtOUlzV2UzQVVJWHhSQU1QOFAtVVUtM0ZxQkZYWFl2bVlBd2NCYThhZDJENlZIVjlvNzBLNldfb2FCclBvOElpa3RRaU1KQjhhRmR0TkNiZy1rSXhXaTlCLW9PMHUzc3pvNVBTbGpTVA?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-14T21:07:26+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "UK's AJ Bell hit by customer data breach Reuters",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "EU sanctions senior Rwandan mining official over minerals trafficked from Congo - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPajR3bUVmVzN6M1BaOGJYalFLTm9Xc0d1MnFVd0FicE9temxONi1fSTV2UXhjZFJ4a2s0MHN2bDY1RUJOTWtYRUNKaElYeDhhTjlDTVV4UkRnaDFYOURmeWR5OXpWdGRacXdNZHN5NW5YUF8tZjUxR3E0dkJ4VThqaTFFWi1mZVkzUUV1dHd4SmZxUEJGU1NmTGtmN2FzdVFyRjlSY002OVR5Wnc1djZuNUNxRGM4UDU4NDdXS0huLVQ?oc=5",
       "source": "Reuters",
@@ -1295,12 +1384,12 @@
       ]
     },
     {
-      "title": "Wall Street Regulator Warns Broker-Dealers of Microcap IPOs - Bloomberg",
+      "title": "Wall Street Regulator Warns Broker-Dealers of Microcap IPOs - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQeUh5Q2dYUXVSajVuQ1Jkclk3TzRJNk5RTHpCSHhKQlZubHhNd0tGRmZTTTZ1bEYyQmFJNy1sZFFOY2w2YXBLZVFHajl2aUJib0FUYlBSdF9CSWxOdTNaU1FseTlyR1RsS3dEUDd0d2c5MmplTUkzeVdUYnZLYkxPMGJIUWs1N2JXSUxuelVaZUhlSWplYTluMzk5bGtYN0tidXJjZlZLQjQ4LXFpLWc?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-14T17:24:15+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "Wall Street Regulator Warns Broker-Dealers of Microcap IPOs Bloomberg",
+      "summary": "Wall Street Regulator Warns Broker-Dealers of Microcap IPOs Bloomberg.com",
       "topics": [
         "Regulatory Change"
       ]
@@ -1473,23 +1562,12 @@
       ]
     },
     {
-      "title": "Australia's corporate regulator proposes tougher rules for private credit funds - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOUUV3dW9acFlfUmk0RG1UVHNBbzhwNXVNM0NOS080YmZvQWNndTdfa1NqX3QxRG40Njh5VGZlZ196NnRjNzZ2bFNpSTZrdVQxamozVExzSWM2aVNuUnpPeFY0TFA2ckg1X3BLV0VIUERNbEJYbS01ZGt1cm4wQnppaUxEWGhIcGN2UFAzWWZucUFsUXFMOWdqOC1TTUhYdnVLTmc3M2JnWnJxV1NBSW15NmxfTGxacWhuMDA2NmQ4eTR1OHdPOWc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-14T02:00:53+00:00",
-      "display_date": "Dec 14, 2026",
-      "summary": "Australia's corporate regulator proposes tougher rules for private credit funds Reuters",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided - Bloomberg",
+      "title": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNRElxOHRmcnh5MWtiVzl1UnVrX3RBNFgxaWNoSVhmU1A2aE1IREN3OWpDejNwYU02a25RRTVzWkpvaXpvVXUyV19NbDRFUWcxM2JxdjdqdmdPY2NvcnhOZ2tOeXJxNjR1ZzJBdUkxbmloQ2hBT3ZWTXhPdk5jZXYtWTRwTUJHZW9uVnBLeWlBQzdKclRRaUVrekxkX18zMXN5Y0JNa1lYUENuNENSSXJfaXFtOA?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-13T17:39:02+00:00",
       "display_date": "Dec 13, 2026",
-      "summary": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided Bloomberg",
+      "summary": "Eisenkot Seeks to Reset EU Ties, Wants Sanctions Motions Voided Bloomberg.com",
       "topics": [
         "AML & Sanctions"
       ]
@@ -1514,17 +1592,6 @@
       "summary": "Wall Street regulator rolls out changes to post-GameStop short-selling disclosure rules Reuters",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Deloitte says US employee payroll data affected by cybersecurity incident - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxQSE82YlFQcXliNVZXMHZlSTZDZG4zdERfcWtjZ2JSbnE5WU9wU2taaENYTjdlVG9ES2tTdV95QnJxbGhnVnhXVHAtNjRBcmRvdVNFLWE0UFJpeVUxcElhQmhfT0JOUnAwTFRCZFFxLUw1eGhwZDJ6emQzVnlJOUFzSkNzb0xBLXRKNXRTTFB4UmNqMWtxaFFCcHoyMTBBbDBPY1VMWVB0RUtHVHhBRXo2UGRMZ0NDdGY2NnRaMw?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-11T22:08:28+00:00",
-      "display_date": "Dec 11, 2026",
-      "summary": "Deloitte says US employee payroll data affected by cybersecurity incident Reuters",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -1558,17 +1625,6 @@
       "summary": "The Securities and Exchange Commission is seeking candidates for appointment as members of the SEC’s Investor Advisory Committee, established pursuant to Section 39 of the Securities Exchange Act of 1934, to help protect investors and improve…",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPZkJyNnRVb005U0VaZVc2ZUJvWWtoNGlBSlhRbkVIZnpqYXdzcndqa0Rvd2hQYlB6enJjbXRuQ0F1aERqRmRhb2MzaWdnS2VfNXVJUXhHeHpicFNRaXViVEpHWndfVldqSkhvcnVxcU9nbnZOV3NDd18tMldqdGhISXktdTZsMHlzUi1TRjBueWx0OC1uRm1qSG55T2c5N18xczhnQ0t1S3I2WTZINmtmSEZBLW4?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-11T17:07:20+00:00",
-      "display_date": "Dec 11, 2026",
-      "summary": "EU envoys agree new Russia sanctions, banning Russian combatants and athletes Reuters",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -1649,17 +1705,6 @@
       ]
     },
     {
-      "title": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQQUlhUGVuX2dKZEpMa1I5UW94VkNucWF5MWFwRFNqTGNJSHJTeVI1WER5Yl8zTjVpMlRlMjZUU0ZSM3NUZjkyUWw0eDMwd1VpMHl6Wjk1TVBPNzhXOUc0MjN0VHRoSWtaa1pnUW1BaklhSnFMN2NlVG5pOGxMUjJ4Z2hMWEcwdkpjT25LVUI1NDlvbU9fV2JtNmZqY1VoMXB2SnlzZHB1Sl8zQzQ1NW9xTFhBdmM?oc=5",
-      "source": "Bloomberg",
-      "date": "2026-12-11T10:30:27+00:00",
-      "display_date": "Dec 11, 2026",
-      "summary": "Russian Tourist Visa Ban Is Floated by EU’s New Sanctions Chief Bloomberg",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "FCA confirms changes to listing rules for closed-ended investment funds",
       "link": "https://www.fca.org.uk/news/press-releases/fca-confirms-changes-listing-rules-closed-ended-investment-funds",
       "source": "FCA UK Regulatory News",
@@ -1688,17 +1733,6 @@
       "date": "2026-12-10T18:46:57+00:00",
       "display_date": "Dec 10, 2026",
       "summary": "The business of GRC is ever-expanding, GRC technology is one of the fastest-growing segments in enterprise software, and compliance professions are rapidly evolving. Here’s the latest from across the industry. New products & platforms Caseware, an AI platform for assurance and fi...",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Investors Back Directors at Record Rate, but Committee Chairs Feel the Heat",
-      "link": "https://www.corporatecomplianceinsights.com/news-roundup-december-10-2026/",
-      "source": "Corporate Compliance Insights",
-      "date": "2026-12-10T18:39:55+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Plus: Communication with compliance teams a struggle for tech leaders The post Investors Back Directors at Record Rate, but Committee Chairs Feel the Heat appeared first on Corporate Compliance Insights .",
       "topics": [
         "Operational & Enterprise Risk"
       ]
@@ -2069,52 +2103,6 @@
       ]
     },
     {
-      "title": "IIA Pulls 2027 Conference Out of Middle East",
-      "link": "https://www.radicalcompliance.com/2026/11/30/iia-pulls-2027-conference-out-of-middle-east/",
-      "source": "Radical Compliance",
-      "date": "2026-12-01T00:02:24+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "The Institute of Internal Auditors has decided to relocate its 2027 global conference from Saudi Arabia to Brazil, citing “the current geopolitical situation” of war in the Middle East. Thousands of audit professionals, GRC vendors, and other folks in the internal audit community...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Financial capability in a digital age",
-      "link": "https://www.fca.org.uk/news/speeches/financial-capability-digital-age",
-      "source": "FCA UK Regulatory News",
-      "date": "2026-11-30T17:00:00+00:00",
-      "display_date": "Nov 30, 2026",
-      "summary": "Speech by Nikhil Rathi, FCA chief executive at the Future of Financial Capability and Financial Services. Today in Newcastle, I've seen how technology is reshaping financial lives, and heard from those seeing the effects first-hand. It’s reinforced just how much financial decisio...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Bank Sepah International Plc intention to enter administration",
-      "link": "https://www.fca.org.uk/news/statements/bank-sepah-international-plc-intention-enter-administration",
-      "source": "FCA UK Regulatory News",
-      "date": "2026-11-30T10:34:00+00:00",
-      "display_date": "Nov 30, 2026",
-      "summary": "We note Bank Sepah's intention to petition the court to enter administration. We note further the statement from the Bank of England and Prudential Regulation Authority (PRA) that they are minded not to object.Following the application of UN sanctions on 28 September 2025, UK san...",
-      "topics": [
-        "Regulatory Change",
-        "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Cyber resilience: building confidence as threats evolve",
-      "link": "https://www.fca.org.uk/news/speeches/cyber-resilience-building-confidence-threats-evolve",
-      "source": "FCA UK Regulatory News",
-      "date": "2026-11-27T09:34:00+00:00",
-      "display_date": "Nov 27, 2026",
-      "summary": "Speech by Mark Francis, director of specialists at the Cyber Security in Financial Services Summit. There is no shortage of material for a speech about cyber security at the moment.Recent months have provided some stark reminders of just how interconnected our digital economy has...",
-      "topics": [
-        "Cybersecurity Risk",
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
       "source": "SEC Press Releases",
@@ -2299,17 +2287,6 @@
       "date": "2026-10-30T19:30:00+00:00",
       "display_date": "Oct 30, 2026",
       "summary": "The Securities and Exchange Commission took another step forward today to assist broker-dealers and other market participants on the path to central clearing of U.S. Treasury securities by issuing exemptive relief related to inter-affiliate repo…",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Two Entities Charged in $130 Million Fraud Scheme That Used False SEC Filings to Boost Investor Confidence",
-      "link": "https://www.sec.gov/newsroom/press-releases/2026-110-two-entities-charged-130-million-fraud-scheme-used-false-sec-filings-boost-investor-confidence",
-      "source": "SEC Press Releases",
-      "date": "2026-10-29T16:42:37+00:00",
-      "display_date": "Oct 29, 2026",
-      "summary": "The Securities and Exchange Commission today charged two foreign-operated, Colorado-incorporated entities, BG Wealth Sharing Ltd and DSJ Exchange Pty Ltd, for orchestrating a fraud scheme that used false SEC filings to boost confidence in their…",
       "topics": [
         "Enforcement Actions"
       ]
