@@ -1,21 +1,43 @@
 {
-  "last_updated": "December 18, 2026 23:20 UTC",
-  "total_count": 226,
+  "last_updated": "December 19, 2026 03:46 UTC",
+  "total_count": 230,
   "articles": [
     {
-      "title": "Kmart becomes latest to reveal customer data breach via third party",
+      "title": "Trump administration sued over use of airline passenger data for immigration arrests - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZGpvQVF1TmlGbzFFbnVDM0hwemJULXl6UUtmWENXZF9sbEQzdjFyNjcwRUNIR1FQdHQ4YzJfX2ZYMFVYMkI1bEdjVVlnR1NHSzFzS3hyX3ZzMTZCdDJTQVZoRm1OZktaQzU5eDhldjlVZFUyRlZrVnc2U2NNdVdkUHcwUDc0WTVkb2RYZldZcnoyR1QxRk5ZNmhVTkJNemNHeFcwZzA2X3hXeEstazdoUVNuY0VNS2xfOEN1UHpKbjlnUjV0d3BneEtn?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-19T01:11:36+00:00",
+      "display_date": "Dec 19, 2026",
+      "summary": "Trump administration sued over use of airline passenger data for immigration arrests Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVNfNk81NVhtWkx2SHZtYVVacVZGcng4ZGJfaXVLRkkyS281bWVNN3FXcFBBMmN4VktEbjNFYm5FUlNrUUF0dF90cklJZkwzWHc5ejZud1JFczIwWU5LRmZNZ0VKa2Z4YmFVUk0yaFZCYmlFTkxOUEtXazZOczNMdHFMa1RJeVg4WlpBWDh1aVFGMXFCQWI0YUVXTU1jSXRoeDdSbUVIeHZzcGs?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-12-19T00:37:00+00:00",
+      "display_date": "Dec 19, 2026",
+      "summary": "Wall Street Regulator Scraps Equities Trade-Through Rule Bloomberg",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Kmart, Officeworks latest to reveal customer data breach via third party",
       "link": "https://www.abc.net.au/news/2026-12-19/kmart-yotpo-data-breach/107519640",
       "source": "ABC News Business (AU)",
       "date": "2026-12-18T22:35:45+00:00",
       "display_date": "Dec 18, 2026",
-      "summary": "The retail giant issues a notice to customers confirming their data has been accessed following a cybersecurity breach at third-party provider Yotpo.",
+      "summary": "Retail giants Kmart and Officeworks issue a notice to customers confirming their data has been accessed following cybersecurity breaches at third-party providers.",
       "topics": [
         "Cybersecurity Risk",
         "Operational & Enterprise Risk"
       ]
     },
     {
-      "title": "Hobart students pull invasive starfish from local waterway",
+      "title": "Students pull thousands of invasive starfish from local waterway",
       "link": "https://www.abc.net.au/news/2026-12-19/northern-pacific-seastar-tasmanian-waters-invasive/107496178",
       "source": "ABC News Business (AU)",
       "date": "2026-12-18T21:51:00+00:00",
@@ -23,6 +45,17 @@
       "summary": "The Taroona High School students have pulled more than 3,000 northern Pacific seastars from the Derwent Estuary, as they learn about environmental issues and invasive species.",
       "topics": [
         "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Racura clears ethics hurdle for AML trial - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObG82ZkZ1bDNTMmhjQkgtcnl5Y2I4ZHUweUM4d3d4QnZ2UkZDZWVpLTk3Qm03M3lBZUlQUkRQeVB0alNzdEVkMC1JOGZVOFkxZ0p0RVFQQ2YwWjBPM3hvWHUzdWZKekxLRy1IRVFfYzZLU1RBOVB4UWtKV0dPRm9YWXAtdF9aeGwyRGRoS2R6Yl9aX2EtRHRJd3VjUzdSOTJPejJSWGtaSTVYQW9jZ2RCRUJxSXFCVUhSN2M4U2xRQkxORFNrUTdMTHBSbmFTTEZUMHlXeWF4X0o4dG9ON3p5WmhJV2hMOTIxNHk4Vm4yQ1NkMTN5VF94Q1M1eFlqZkI1d0RaRW1CbjRjTGNLU2c3QzdHWHF5Q2pYMjBRVzVMNVpSUQ?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-18T21:49:13+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Racura clears ethics hurdle for AML trial The Australian",
+      "topics": [
+        "AML & Sanctions"
       ]
     },
     {
@@ -34,17 +67,6 @@
       "summary": "Kalshi will pay the state of Michigan $150,000 to compensate it for investigation costs and for bringing its contempt motion. The state’s lawsuit against Kalshi continues, however. The post Kalshi to pay Michigan $150,000 to settle contempt motion appeared first on Compliance Wee...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Racura clears ethics hurdle for AML trial - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObG82ZkZ1bDNTMmhjQkgtcnl5Y2I4ZHUweUM4d3d4QnZ2UkZDZWVpLTk3Qm03M3lBZUlQUkRQeVB0alNzdEVkMC1JOGZVOFkxZ0p0RVFQQ2YwWjBPM3hvWHUzdWZKekxLRy1IRVFfYzZLU1RBOVB4UWtKV0dPRm9YWXAtdF9aeGwyRGRoS2R6Yl9aX2EtRHRJd3VjUzdSOTJPejJSWGtaSTVYQW9jZ2RCRUJxSXFCVUhSN2M4U2xRQkxORFNrUTdMTHBSbmFTTEZUMHlXeWF4X0o4dG9ON3p5WmhJV2hMOTIxNHk4Vm4yQ1NkMTN5VF94Q1M1eFlqZkI1d0RaRW1CbjRjTGNLU2c3QzdHWHF5Q2pYMjBRVzVMNVpSUQ?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-18T21:45:00+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "Racura clears ethics hurdle for AML trial The Australian",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -70,12 +92,23 @@
       ]
     },
     {
-      "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg.com",
+      "title": "Weed Stocks Slump After Judge Rejects Easing Cannabis Regulation - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQU3lDWFJyZ21NbzNBT3NsUWlMNkNpMVZzZVZ5cmNsVlRyeGpaOThOaFhzLXhhOXRXS3BLSENXWkMzQnN4R0VPQjNGYnVCcnhwaVlfVXozcUtNaENsNi01UmNtaGNKVmJLU0p6T0txemI0dk1vSEJ5VVItQTEtWC1hZ3ZEUDVoNGp4SzNKcE1VcWlIX2drOE02UmVVVEZiZ1VNTU9oSnV1ZlZRZGpLTl9pRElkWktydw?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-12-18T20:36:11+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Weed Stocks Slump After Judge Rejects Easing Cannabis Regulation Bloomberg",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjJ3T2FXdTJGcTJBTGE1NlFIaFRDUXVVbWVNdWtKVWRBU18tWGFBWDVPT2t0OHVDcWVoY2d2YnVibllhYXRJeGJSOU1UZ0hhNEh5T0dUWTBEV05ENEN4LU9iYjRpT2R3YTF2MGtWWjRQTnkxWTNJY3RwQ1NQZ3dzU0hMTGZwSU01SGdvTmRRcmhScFlNTDNGRzBRa2VUQU1hSzRkMlUxM1k4bU9PQjBLaTFwX2I?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-18T18:59:40+00:00",
       "display_date": "Dec 18, 2026",
-      "summary": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels Bloomberg.com",
+      "summary": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -278,6 +311,17 @@
       "summary": "The future of Perth's FOGO rollout remains uncertain amid rising costs, growing council resistance and mixed signals from policy makers.",
       "topics": [
         "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Elizabeth Holmes Asks Court to Vacate Fraud Conviction",
+      "link": "https://www.wsj.com/us-news/law/elizabeth-holmes-asks-court-to-vacate-fraud-conviction-e1738f6a?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-18T04:38:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "The Theranos founder’s lawyers said in a filing that they recently discovered data they argue was critical to Holmes’s case.",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -804,7 +848,7 @@
       "title": "Mexico must beef up money laundering fight, says global finance crime watchdog - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYlpFWWx2ckNMLXU5THFCTUtfeXgwTUNoeV9IbVdYNUxPc3RnY3NDeHR4NThra0hfMVptZFoxdkZGLW8wQTZISGZaNUxRVkVuVmhYSmE4TDJPZFpmaDlhRFRiOGk0TUlUMkgxbTVIVU1QTHRtSzJITktYajh0NjlQN0NDSzN4ZU5yYXVVdzg2M05mNWtrWmVDV2NuYWs4bnU3OXJtbUM2Ni1tNGhacEFCVUJyNnl1cHllaGtLbHF5N1FKOWFoNG9SYmpn?oc=5",
       "source": "Reuters",
-      "date": "2026-12-17T06:04:14+00:00",
+      "date": "2026-12-17T06:04:00+00:00",
       "display_date": "Dec 17, 2026",
       "summary": "Mexico must beef up money laundering fight, says global finance crime watchdog Reuters",
       "topics": [
@@ -1541,12 +1585,12 @@
       ]
     },
     {
-      "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg.com",
+      "title": "China Lifts Sanctions on German Company in ASML Supply Chain - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQTEJSajZsWHFnLVUzc0N3UXVDS0VLajUxSWhFbVhHeGdac3h5QmhNV0JIa3FrNlc5eDMwazVyWXJEWFFyTndydG0zNU5FMnBRYlFITTQybHNKRk1xMWkxd2p2MjBoNFJSNW9qcmJuajZLLTVzYm1PRE9IbnFGUVBkZkRUU2d0SGZVb1laNFNsSmY5OWd4cUMxZUIwZEhscXlzdmVKYUVYNFRNTmF3MGNkU3E3Q2l4TG80bjNKUHNpcFpWd3dNU2c?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-14T10:22:18+00:00",
       "display_date": "Dec 14, 2026",
-      "summary": "China Lifts Sanctions on German Company in ASML Supply Chain Bloomberg.com",
+      "summary": "China Lifts Sanctions on German Company in ASML Supply Chain Bloomberg",
       "topics": [
         "AML & Sanctions",
         "Operational & Enterprise Risk"
