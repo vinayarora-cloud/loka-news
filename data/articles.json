@@ -1,7 +1,18 @@
 {
-  "last_updated": "December 20, 2026 23:02 UTC",
-  "total_count": 206,
+  "last_updated": "December 21, 2026 03:51 UTC",
+  "total_count": 222,
   "articles": [
+    {
+      "title": "Pemba-backed ctrl:cyber caps off year of M&A with new acquisition - AFR",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPY1RiSHl0MjYxS1BxWGlBUE43NjhyLUl4M3BDOHhZU2gtNVpUTENDWmIxZjVFa2VPelU0c0V3SFZNTVJnVnFlN3ZOZE5VQ0Q5MGdJWURtd0VKSDhNTEEzN0o2VGlkVGdaZW9NUXRlQ3Z5MUNtQXlDX3gzVm9YZ1QycDUxbER5RHVIVnJ5aGNXc3VJYWYweHlLWHI5R1dxU24yekd2Z1UxODVFLUdPTUkxTTQ4UjBmYTBE?oc=5",
+      "source": "AFR",
+      "date": "2026-12-21T00:30:00+00:00",
+      "display_date": "Dec 21, 2026",
+      "summary": "Pemba-backed ctrl:cyber caps off year of M&A with new acquisition AFR",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
     {
       "title": "Government takes $500 from man's bank account to pay someone else's fine",
       "link": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
@@ -49,6 +60,17 @@
       ]
     },
     {
+      "title": "Coles issued cyber attack warning to Woolworths weeks before doom - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOelNoTmZPc1pKdURja2FRZXBtU0tManpUV2FsSFRkX3ZDdGw3V2lROFJRRk5YQm1OcHZMelBXazlxaGVyVTdsdlhDcXoyOUJwYXdseFhPdEZOLUtGSklOZ01LMnp2Z3pOSnE2TnREbkJEMG80OVRoUDlYUzd2RWpwM05MZm5xSVMtbnAtSWFkVnlLUk53TFBPc2VMdUxuTnNuWEpPUURPOEpqOW9pNUxEQjNCZ3Q2ODhObkF2QjFhbWFIQkVpUUYtVmo0MEF4V2JGbHdfOHp4eHhEdE5qUVIyYnZkMU5WeUl2V3RueHhTSUsxRjFzaXBzRVhIYVJlTVIzZ0E?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-20T07:05:29+00:00",
+      "display_date": "Dec 20, 2026",
+      "summary": "Coles issued cyber attack warning to Woolworths weeks before doom The Australian",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "Experts warn of privacy concerns with AI toys targeted at children",
       "link": "https://www.abc.net.au/news/2026-12-20/ai-toys-could-threaten-childhood-privacy/107513550",
       "source": "ABC News Business (AU)",
@@ -79,6 +101,28 @@
       "summary": "US Treasury lifts sanctions on six companies and nine tankers Reuters",
       "topics": [
         "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Learning platform hit with $12m penalty - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQnVKVGR4SVRoMG9MYVJyV2E1aHRpUXdZTHJnbDRBUGlYaE9TTjNTbXg3VHcwTVU4bHh4NVpXRElwMnIwQy1sNjMtNFNKaDE3QjVDdzN6Z1lGekxCYVFGcVNBNDZNR05udUtjUkRwMjhGbGRsM3RoRXJUN0d3bEZkaG9TQ2hIc016WklXSS1zT0JFUnZIbHcyZXpsclRUWlJGY256UnhwdW1EamJNZndtVjROY1pfX0NncktGWFNpa2NDajM2LXBpNDJ4ZDJ3dm9EanA4YWdNTlVMUGNTeTVVdURBVWdPTXlpakc1bnNwcXJGTl9Ua0Fr?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-19T07:01:23+00:00",
+      "display_date": "Dec 19, 2026",
+      "summary": "Learning platform hit with $12m penalty The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Attacking law enforcement seen as ‘entertainment’ as sickening arrest scene emerges - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYWxld0xQbHdZZVJxMkRSNkJ2R2RYUDdVSUJRM3pNSkR0Y2pNMTNaYmZrTkh2bk9yRlFzaXgzQlN2dXpsRjBSaEt5eTR3RGFFanRVVlpZZm56eHkwV2tKZFZDSVI5RldadndabGl6MkR3OFZBWm1maHRROVJEZEVsUWw5a0VzOVp5WEMyTXFqdE5rWkx3bmlDMEN1a1JVVmFPVlZoYV9aUTdiN2Fsa1VXbEJkdXZ4ZkdkTUxDVU5kenh3aWtGb1piRWs1aHE0Y2lVWkttenZkOUhkd1B0U1NuMldjdWlBSmNWR2ZoZFFsemNya1hkUlhzSEVpSFpudw?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-19T03:53:30+00:00",
+      "display_date": "Dec 19, 2026",
+      "summary": "Attacking law enforcement seen as ‘entertainment’ as sickening arrest scene emerges The Australian",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -171,12 +215,12 @@
       ]
     },
     {
-      "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg",
+      "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjJ3T2FXdTJGcTJBTGE1NlFIaFRDUXVVbWVNdWtKVWRBU18tWGFBWDVPT2t0OHVDcWVoY2d2YnVibllhYXRJeGJSOU1UZ0hhNEh5T0dUWTBEV05ENEN4LU9iYjRpT2R3YTF2MGtWWjRQTnkxWTNJY3RwQ1NQZ3dzU0hMTGZwSU01SGdvTmRRcmhScFlNTDNGRzBRa2VUQU1hSzRkMlUxM1k4bU9PQjBLaTFwX2I?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-18T18:59:40+00:00",
       "display_date": "Dec 18, 2026",
-      "summary": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels Bloomberg",
+      "summary": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels Bloomberg.com",
       "topics": [
         "AML & Sanctions"
       ]
@@ -257,18 +301,6 @@
       "summary": "Water polo-Russia thrown out of women's World Cup event after EU sanctions Reuters",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "The Morning Risk Report: Lutnick Faces Bipartisan Grilling",
-      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-lutnick-faces-bipartisan-grilling-287d0eea?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-18T12:31:00+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "Plus, TikTok hit by record $2 billion EU fine and cyber risk gets trickier to manage.",
-      "topics": [
-        "Enforcement Actions",
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -371,6 +403,17 @@
       ]
     },
     {
+      "title": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOaHFTRkVGcXlLMzhYcGdUMXhwcTZnQW9lNWd2YXN3akMzR01kSmZ6WmFIVXBXMTBEbmQxR05UbmtXaHVUbzZUWE1jYzdkalJFcXBMQm05dVIxUzNvLWlSNURILVQ0b0ljTkRuMjM5RGExTTQ0MlliVmJGbXF0NUQxb0ltR0VfWEJ3TzBkdEJCSnJJdzh5YjdWa0N0OFE3WTJiRFFDbTdxNUhQOFd4Qzl0MFpHMnA4TEVmUGpWVzA4TG5rTzBsZnc?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-18T08:00:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Canadian oil and gas M&A surges in 2026, boosted by high crude prices, policy shifts Reuters",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
       "title": "Plug-in hacks hit AMP loan customers, Rip Curl, Bonds and Kathmandu, sparking identity theft fears",
       "link": "https://www.smh.com.au/business/companies/plugin-hack-hits-ripcurl-bonds-and-kathmandu-sparking-identity-theft-fears-20261218-p61nj1.html?ref=rss&utm_medium=rss&utm_source=rss_business",
       "source": "The Sydney Morning Herald",
@@ -382,12 +425,34 @@
       ]
     },
     {
+      "title": "Racura clears ethics hurdle for AML trial - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObG82ZkZ1bDNTMmhjQkgtcnl5Y2I4ZHUweUM4d3d4QnZ2UkZDZWVpLTk3Qm03M3lBZUlQUkRQeVB0alNzdEVkMC1JOGZVOFkxZ0p0RVFQQ2YwWjBPM3hvWHUzdWZKekxLRy1IRVFfYzZLU1RBOVB4UWtKV0dPRm9YWXAtdF9aeGwyRGRoS2R6Yl9aX2EtRHRJd3VjUzdSOTJPejJSWGtaSTVYQW9jZ2RCRUJxSXFCVUhSN2M4U2xRQkxORFNrUTdMTHBSbmFTTEZUMHlXeWF4X0o4dG9ON3p5WmhJV2hMOTIxNHk4Vm4yQ1NkMTN5VF94Q1M1eFlqZkI1d0RaRW1CbjRjTGNLU2c3QzdHWHF5Q2pYMjBRVzVMNVpSUQ?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-18T04:23:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Racura clears ethics hurdle for AML trial The Australian",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
       "title": "Live Webinar: How Do You Know What You Don’t Know About AI?",
       "link": "https://www.corporatecomplianceinsights.com/how-do-you-know-what-you-dont-know-about-ai/",
       "source": "Corporate Compliance Insights",
       "date": "2026-12-18T03:19:46+00:00",
       "display_date": "Dec 18, 2026",
       "summary": "The post Live Webinar: How Do You Know What You Don’t Know About AI? appeared first on Corporate Compliance Insights .",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Federal Court blasts AusSuper over ‘corporate governance by inertia’ - AFR",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUk9ZdzRQWlk5ZmViWi1ZdHFQZW9xTm1jSVpqQjJ0RWY0ZjB2aEQwSmpoVXY4VTFGYXJVU3VvUTRZai0xY3NFRDRFbjIxbXg2YzM2MnNMRTVkZzRJR2llZkx4VlIzZE9TS0RqUmYxQmlBaWtwTkZLdXNMQVlHTFVyNXdYMHlqVTRhSTU2TTFoUVg4YUdvTlNJYVN5QzZ5ekh0amZUbFZvelpmaGhTX1lMS0M4M1BFV1J2M0hCZmVWWEY?oc=5",
+      "source": "AFR",
+      "date": "2026-12-18T02:46:00+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Federal Court blasts AusSuper over ‘corporate governance by inertia’ AFR",
       "topics": [
         "Operational & Enterprise Risk"
       ]
@@ -589,17 +654,6 @@
       "summary": "EU lifts sanctions on Georgian oil refinery after it halted Russian imports Reuters",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "‘Like a slot machine’: TikTok fined $3 billion by EU over addictive design",
-      "link": "https://www.smh.com.au/business/companies/like-a-slot-machine-tiktok-fined-3-billion-by-eu-over-addictive-design-20261218-p61nfd.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-12-17T13:45:16+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "TikTok has until May to submit its plan on changes, or else face “periodic penalty payments”. The company said it would appeal.",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -825,6 +879,17 @@
       ]
     },
     {
+      "title": "McPherson’s agrees settlement in ASIC Proceeding - AFR",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTFJlbDI0dzRZLVZpN1Q0eDRkS3o4aHZ4WnhTc0xZRXotbUJFcVFOWnVYQmVqNjVQQ1FLUTM4aGxhS1ZQTHFFZkdMUGI0Tjl4WUdEQ2VaMVAwS19CV2YzdGt4Mzc1RVBtYlJiOTRzRXc3eG1lanZuQ2RFWXI0bG03eHhYZDZvQ1R6akJLX3FJcw?oc=5",
+      "source": "AFR",
+      "date": "2026-12-17T09:58:01+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "McPherson’s agrees settlement in ASIC Proceeding AFR",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "Making mortgages fit real lives, for all of life",
       "link": "https://www.fca.org.uk/news/blogs/making-mortgages-fit-real-lives-all-life",
       "source": "FCA UK Regulatory News",
@@ -858,12 +923,34 @@
       ]
     },
     {
+      "title": "nib Australia standard letter template - AFR",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNLXA1TTg0bnRVaWg3NzBib05EVjdUY2NWLWNaR0hwa29VdUdjY2pUQl96bjVuTU1EWVBaRVRNUzRQb1ZhTDluVy1Mc2NhbmZ6Q1ZLdC1lZDdQLTVtSlgwNWtEVndGenNpTEIzS2xpZ0hWdk8xNlFvdlYyTWw4aFpSSklzYmZZNkpNX0Nac2ZhTQ?oc=5",
+      "source": "AFR",
+      "date": "2026-12-17T06:37:29+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "nib Australia standard letter template AFR",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
       "title": "Mexico must beef up money laundering fight, says global finance crime watchdog - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYlpFWWx2ckNMLXU5THFCTUtfeXgwTUNoeV9IbVdYNUxPc3RnY3NDeHR4NThra0hfMVptZFoxdkZGLW8wQTZISGZaNUxRVkVuVmhYSmE4TDJPZFpmaDlhRFRiOGk0TUlUMkgxbTVIVU1QTHRtSzJITktYajh0NjlQN0NDSzN4ZU5yYXVVdzg2M05mNWtrWmVDV2NuYWs4bnU3OXJtbUM2Ni1tNGhacEFCVUJyNnl1cHllaGtLbHF5N1FKOWFoNG9SYmpn?oc=5",
       "source": "Reuters",
       "date": "2026-12-17T06:04:00+00:00",
       "display_date": "Dec 17, 2026",
       "summary": "Mexico must beef up money laundering fight, says global finance crime watchdog Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Final Ethics Approval Granted for EMILI Phase 2b/3 AML Trial and PSI Selected as Global CRO - AFR",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNdTJlWGdRZV9pMm91MTFVcDIyaVo1cFNkcl80MG9ybGtWRm5jQ04weGd0YVl0VlMwOHJfV2FxSzBYSHgzd01NOFVQX21BWkRBUUh5NTV1bEF2WWRzV3ZTdGhITGpXdEFKMkozY0hzVXNiRm9RYnZScUlxOEhmSWdCZFpkQUVwbXFheGhsZUpJZw?oc=5",
+      "source": "AFR",
+      "date": "2026-12-17T01:20:10+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "Final Ethics Approval Granted for EMILI Phase 2b/3 AML Trial and PSI Selected as Global CRO AFR",
       "topics": [
         "AML & Sanctions"
       ]
@@ -891,12 +978,23 @@
       ]
     },
     {
-      "title": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US - Bloomberg",
+      "title": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQaTdVMlpiSHhxTWhZNlcxY1NWRkY5bHAwMTd5TXZ4WGZUWmNrdWpEdUhGbVFaOFdnbW5PZHJpTDRKbExVckQ1MGVnaUpiRlU4ZDZHUEdUeWRoZ2VkQ29VcUdaOGl3V2V3eGRZdGpxa2I0eDJqWTBZanNuWktrWjYwbFdJLXlha2NPLUl2TDU1V1NNTzNYX0dFdGc0enVoQmdGLXVLaTBZTy1xRUdEMW9OaDZKNA?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-16T23:02:22+00:00",
       "display_date": "Dec 16, 2026",
-      "summary": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US Bloomberg",
+      "summary": "Oil Pipeline Akin to Keystone XL Faces Regulatory Delays in US Bloomberg.com",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Chevron wins Texas regulator permit approval for data center power plant - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxOempqU0VyZ2tLcXYyWEJMbUFFT3lWM0VPdEY3VV9nU3FZTXQwYnZtUE85VVpvMU10ZWpGdkFaX2g0Z21sYWlIaE02QVlpZlQzeGhidXcwS1Fyb09oeFRDWjk3LUJSelR6azh4d25VQjRMZ3JzVTJYNVBPQ2xrdHZ5NmNNSVdWZWd5bFlFT002blRSR3FEbmdjMm9ha212RFpkMm1CRE1rT3gxa0djN2lPdmlyX0ZEZ1VfVnlWcw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-16T20:57:46+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "Chevron wins Texas regulator permit approval for data center power plant Reuters",
       "topics": [
         "Regulatory Change"
       ]
@@ -991,6 +1089,28 @@
       ]
     },
     {
+      "title": "‘National emergency’: Employers demand Covid-style cyber plan after 20+ hacks hit Australia - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxQcGFpUEg3aHpVRFJQY3RfRFktWHVqejlaRFRYc1E4dUUyYzBGQzd4ZlF0cTBsNEJrN1JWNDFjZTBJSHIwX3JhOEw4dHlfS0lPUmRCZVdCQ0ozeDRYdl8xRFpCZkx6T1BXZjZkbUlQU2FlY20zcXRBNkZtOUhvOHRRLXdQTnMwUnF1QW10bElEX3hGRENWdFNJVms1cE5DM29oRFlfanFLaXlzUVFxU1kyU3d6U1Bsa2JPMGpsZlltd05Qc3I0dlF5MTQ4YjJPVjV1eHc?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-16T09:30:00+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "‘National emergency’: Employers demand Covid-style cyber plan after 20+ hacks hit Australia The Australian",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Calls grow for more law enforcement as safety concerns sweep NYC - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOVRxQVhLckVySWEyLW9vS0NhSm5lclIyY2gwVlc2WDNwZTN1d1ZBVnpkMXBZM1duZGtIamMwd290RTY1SzR2SmhwZ3BndXM1RW9OUGxkOC0wTGZjRjMtWXBUNlJCc3RIRG5uWklVcFdiWkk3QlpyUTJoSUZsc3RCYWxVckd1Wm1NeE9GT25oMTJUS0NYOGdNTU5NNDlDTEZFajBXSERxSm1rczdHX3E1N2NIOHhLamt3NEt0MDNNdWdRMDE3Y3FpOWNtYVlSUnpqaDF2TlRacWFDRnYxVC1kcEdpYzZ6bU0?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-16T07:51:19+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "Calls grow for more law enforcement as safety concerns sweep NYC The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "The DOJ speaks on artificial intelligence: A new chapter in corporate compliance",
       "link": "https://www.complianceweek.com/artificial-intelligence/the-doj-speaks-on-artificial-intelligence-a-new-chapter-in-corporate-compliance/",
       "source": "Compliance Week",
@@ -1013,12 +1133,12 @@
       ]
     },
     {
-      "title": "UFC coach, fighters plead not guilty in alleged fixing case - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRExKNDhKLWVibzhjMFZGSWUybWNVMUJxVVpHX2c4cUNnbTFKYWRlRWNKcVFLbW5xWWZkRWhqUDZlemtucWhDLXlNaVR4cW1DSktkSTVzTHdhYzFtYTdZd0NDR21qV3AzUkgxUE1nelBkQVBucVVOMnljSkt4SzNST1hGMVdkZnZTdkNrMk16b0wyVFV2N2VBZ2hLSHJINVY3Q0paeU5uVDBFdXMt?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-15T22:03:48+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "UFC coach, fighters plead not guilty in alleged fixing case Reuters",
+      "title": "Beijing-owned agriculture giant fined $15m for market manipulation - AFR",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGgyNG1wT2RqcnlBWi1tUFB2VG5iZkdORHo0WXBXTHZKdDdkc0JyRXJUb2RHd3ByMUJiLVdJbFpXMmRaZGY5UlhJaDRka0ZWaWlhY3hjYllnUEY3eWxoM3d5SnlxUWtaN1lTMzNkelE2NjR0eUY5QldNMEQ5c2JBZ0RObGI4SEYyRW5QdjRnRUZPd3RxREJHRmtTaXQ3MUxlSDhObko5dWhnN3NnMVJWb3VldEg0ZUtibzduYkJB?oc=5",
+      "source": "AFR",
+      "date": "2026-12-16T02:59:00+00:00",
+      "display_date": "Dec 16, 2026",
+      "summary": "Beijing-owned agriculture giant fined $15m for market manipulation AFR",
       "topics": [
         "Enforcement Actions"
       ]
@@ -1076,17 +1196,6 @@
       "summary": "Medway Credit Union Limited was placed into administration on 15 December 2026 and has now stopped trading. James Sleight and Stratford Hamilton of PKF Littlejohn Advisory LLP have been appointed as joint administrators. Medway Credit Union is a financial co-operative owned by it...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOMjhtS25TVEtUR012N3ZWQWxDZFpyZlhJN2x0MnFTb2F0eXh2azdCU2d2WnVsTHo0d3lSLXVBOU5oM0FtMVpjNGs5dGFxX3liU1dneU95Ukx3azZZMDJBdUI1RFltZTIteTM0SHNRQk8tVTNjN0RGNk5TQW9xaUhBSmtGTDg5RThfRDcwaUIyZ2h3RlZtZnU0Y1FtWmdybmdjanpwa2lHNzhScGhSZ1g3UmRqTnM5NW8?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-15T13:03:05+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "Next Africa: Kagame Raises Stakes in Rwandan Sanctions Standoff Bloomberg.com",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -1289,6 +1398,17 @@
       ]
     },
     {
+      "title": "ACCC demands crackdown on port giants over ‘market failure’ - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxQNm5kVll1SHJFTk83NHB3N3I4OU9FWlZUUW9fUlhUaVBVT1g2dUVXUTBfc1RuWTNSNGlnRDVOaHpxNlJSdFh5TEh6NkNHS1BhLU9RclkydHBRVWdEdUJ3RkIyMEkxcTB5UERqU0thX3hoSXVlTVU4NEVvd1F5UTFzSlBkQzFUbGlDNWtDZTJ1MkUwNFBOM0EyVmZjbnBIN0VkRGNpaW43d3FUNnNwX0tCRHZ4NE9aclJTcTJkdmk3S1dBY2RSdFI1ZzBQYzJCM1gweDc2X29RNU1WTGRXUlFqS3FB?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-15T08:58:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "ACCC demands crackdown on port giants over ‘market failure’ The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "FCA will not defend motor finance scheme legal challenges and sets out no scheme plans",
       "link": "https://www.fca.org.uk/news/statements/fca-not-defend-motor-finance-scheme-legal-challenges-sets-out-no-scheme-plans",
       "source": "FCA UK Regulatory News",
@@ -1297,6 +1417,39 @@
       "summary": "We have decided it is no longer in the public interest to continue to defend the legal challenges to the motor finance compensation scheme. We previously disclosed errors in how data used to calculate compensation was categorised. As we continued to prepare our response to the le...",
       "topics": [
         "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Excite expands renewables cyber and IT contract - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxOM0NGa2VGODQzcTVsMFAwMUxUUEJQWWNKekVXX1J3aXgxZHl5R1pfclJsSlFFY2lSd0tFRXJXc3BUN29nX1dMZWZZTF9jX0l6Ykt5c0VwSmxycmtqN25INGlPQ1BPZU5jRURIV1VJazFBOTZMOVZ4Vmt4RHNmSlVhZzRjVlhhYWF3WVVfMnBtaE5SV1F1Y3NBdmM0QWFrWndNMGMwV2FIcVVJVnBPVUVvSk9yTHhrN0NkMmhndEk1dkRYODdXN2xmb0dES1J3cHBvd0JGMEpESDd3cjRWNlJCNU5ncW5iWkIyV3owbzBiRjBHcEN1VmNjbklkSzFkbnozVmdmYg?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-15T05:42:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "Excite expands renewables cyber and IT contract The Australian",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "French regulator fines CNews record 650,000 euros over broadcasts - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxOcXduZi1zVGx2b1lTbkhMclF3Q2owUFAxbGlxVEpEMUJ6ZngzZ3NXRnJYR2JYSXV6bk56YkdFcEZpakFNOEtJME5kNXdFSTBlN0JpTmwzVkN2a2RBTnRyRnh4VGl0NHFUZjh0RDhkNXRValBwVEw4RldwQ3p2UFZfSFVxd1pISl9kRkRJZnZMUnhhOVhTbkN1N09VYnVPQ2dsZlNvMXRMRzJpYnRrQzV0d1lwUXVhNFlNb0dzdU9EX3Z4UjU2MWl0X3lqWkdfcVNLbk9IVmxwMm1neUxGOEtoMF90eDFWUGtCLThZVFFfSQ?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-15T01:17:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "French regulator fines CNews record 650,000 euros over broadcasts The Australian",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "How new EU sanctions could move major sport abroad - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxPT01OUjFpZGZ4bV9LZUFNbG8tNW9pQUxQcXg3V3NMbGJFYnJQaUFHNERUSW5lSTdpcTAwY0NxQnJmNVFPeklYUVJ0clYyZWxVSW5FM2lCYkJqaVg1cW9KVnVNN2xvR21MTV96LVM1MG1uWUsyNklOdVM1WlR6OXFtR1lkWWN2WnJ1UzAwMjNRQk5rZ0NuNk5NTFh6dVU2UUVVbHU5RmkwLVNWXzNJX01UcXpHU1d1MXRqczFteFl5dklyVmFTaWZMV0RTSFZuTUNCWXY0cmJtYzlSWTFOZlJ0NjluMlFlMms2a1dJdVhxM1RXVFNRLUpkQUdZSHFBb2JqLXRkOXVR?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-14T21:08:00+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "How new EU sanctions could move major sport abroad The Australian",
+      "topics": [
+        "AML & Sanctions"
       ]
     },
     {
@@ -1411,6 +1564,17 @@
       ]
     },
     {
+      "title": "Labor’s cyber reviewer slams amateur-hour corporate defences - AFR",
+      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxQNVlwVjVmWERmSnVlTVh4a2sySE1MS1pvbnNWcHhlTW83UnhHREZoN1JucGpRMGFWdGt4YW1tQ1JEc0FvWWVEOVJpZkJIZ1EtdXF3TnRUX1AwRXRYcG1KU1pBRzRhWGRQbjdIUWZHZXZLVVBPYWhvUHpUQzRQcmphNHNkeU94VHEzbWJ5QVBRUk5jUllXcW05NFRKOVRWQ1JFSDZRVm1TVW5IRHR0alV6dC0yNGNZTWFaRnFMRXln?oc=5",
+      "source": "AFR",
+      "date": "2026-12-14T09:00:00+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "Labor’s cyber reviewer slams amateur-hour corporate defences AFR",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "EU countries politically agree on 22nd package of Russia sanctions, diplomats say - Reuters",
       "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQdlpSdHgtekZRTmhYS2Z3eWhpZnFCQXByTDZKcFlDckZzYzRTbnZNaG1CY1NKc3lKaHFkOXVOV3VTQ2FyRjdQbFphV1QyZzFWQXZFczMxcjJEbkpoRHl1RlRvME9QNGRkdGVQZmJDMWRWeDBpNVFlTFdzSEFkaWdzcGhKd2pldmhUUERscmZZOWxybXU0c1oxZ3pWQVhxRGlJRTJQNGYzOUsxSXVTdWFZR3lvYTNINVE?oc=5",
       "source": "Reuters",
@@ -1430,6 +1594,17 @@
       "summary": "EU to postpone lifting sanctions on Venezuela's Rodriguez at Spain's request, Kallas says Reuters",
       "topics": [
         "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "‘Time is up’: ASIC targets private credit - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOYnhmU1NRTXp5cmM2WWZySFZXQ0ltTllNTi1Cb2lYVy1xdDF3ZDlTdnFUc1Z2S0h0ZTBrQU9fc09lMFNzVmhaT2wyRVVwMzYxeEpKN05YLXFxRk1fX2FDeVVjNTcxaVBBSGdKTU5VOFl4WndLaDVHNGUzMHVLV3c1VWVhT2ppMFcxVlJRWWQtU2xNUmFjNEdPandoQjZQN1VHWHEwZjR3MWZjOVplNC00SXY1TzV5UU1qakR0eGVFeG5EcWZQdi1yNG9KSlRDZGE1Qk0td3dZSzljMVBfTlBDclpOX1J6TTZhVmlxUWJ2YkdDcDRxY1Z3ak9GVWJkbmxEbWNzanJuR3BBdw?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-14T05:43:00+00:00",
+      "display_date": "Dec 14, 2026",
+      "summary": "‘Time is up’: ASIC targets private credit The Australian",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
