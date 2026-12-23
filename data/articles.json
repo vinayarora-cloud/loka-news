@@ -1,7 +1,87 @@
 {
-  "last_updated": "December 22, 2026 21:13 UTC",
-  "total_count": 211,
+  "last_updated": "December 23, 2026 04:41 UTC",
+  "total_count": 213,
   "articles": [
+    {
+      "title": "ASIC goes offline over Christmas to avoid risk of cyber attack",
+      "link": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-23T04:01:44+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Australia's corporate regulator and other government agencies and portals will shutter systems to reduce the risk of a cybersecurity incident over the holiday period when staffing levels are low.",
+      "topics": [
+        "Enforcement Actions",
+        "Regulatory Change",
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "ASIC goes offline for 13 days amid rising cyber attacks - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRk53anZWQ2Z5TmZONGpuMElRTEhaNEFZbHVvU055dGVjS0ozYjF1RS1zUGJ6aTdfM3ZtLWsxbm5nczJDdkhfd0lYVG9IMXB5N2U0UUU4WFZZbHQwcWVIWk41d3ZwWFNteklZbWJaR1hoYlJ3TldmblR2UXJuVG0yWERuUWFYcTNEUEZPT0Q5emRibElHZEl6MzVOMDRUY0FwUHZvTUdKTDNlRDdqd0t2aGYwSGd3ODFtYjhnUWNmaElnOGVDdVN1dHZucExQZVNkQ0U3Y18zb29kMnA3dS1TOUxjNllpWXBHXzBPTGRjZk1ZSF9rWEhXemRSejdVNFFmMzloSi1DbnVOWlZp?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-23T02:23:35+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "ASIC goes offline for 13 days amid rising cyber attacks The Australian",
+      "topics": [
+        "Enforcement Actions",
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "23 December 2026 ASX Market Announcement Office Via: Online lodgement ASIC Form 484 - AFR",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXBjOWstZU1fYy1xNElMNnFGcktXa0UzcFRZbW82MUtUSXBzMFJOWldJMDlwaUtlaU1NVTAzcEl0T1hsVEcxTVRBRkFZQ2FuZ2NXZGxvRnhvMDlrS2wzTGVHeWNrZFlZUUQzYlJ3RFFVeGozSjVmc0pUVmNRaENCUk1pZ25obnJHWEJMcmxLdw?oc=5",
+      "source": "AFR",
+      "date": "2026-12-23T01:26:11+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "23 December 2026 ASX Market Announcement Office Via: Online lodgement ASIC Form 484 AFR",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Japan is exposed by its cyber-risk vulnerability - Financial Times",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVZrMFAtVnR4aEdvSk0yMTE1dmFVOEhWSEVWNERPSEEwM2RxbW5EbG9KcHZhRG5YOW5WV2g2dDh6RHctcW5PN3RmOFQxT1hBU1JHcjlQYzlXTkhPVTcyWkhUa3k1aWxlbXNxRGlrb1gxTVpVZXZLeE9GeXlWOGNEVXpMd24?oc=5",
+      "source": "Financial Times",
+      "date": "2026-12-23T00:01:01+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Japan is exposed by its cyber-risk vulnerability Financial Times",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Seabed sand mining plan still worrying locals despite minister's sign-off",
+      "link": "https://www.abc.net.au/news/2026-12-23/cambridge-gulf-sand-mining-kimberley-boskalis-australia/107528216",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-22T22:00:48+00:00",
+      "display_date": "Dec 22, 2026",
+      "summary": "Locals are weighing jobs and investment with potential environmental damage after WA's environment minister signed off on a plan to mine marine sand in the Cambridge Gulf.",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-22T21:15:11+00:00",
+      "display_date": "Dec 22, 2026",
+      "summary": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny Reuters",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Som Seif’s Purpose Violated Securities Law With ESG Statements, Tribunal Finds - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMEsxSUVLVjN1bEZpdEhQVnBJZy1tVVdSeWk0V1BzaDhTeTg5RnYzT0VjYjVHbW1waFp6eW5kUnVlSllJVVJ3U1BSd1AzdHdleVhQSFdiQ0FzVzFLVzVIeGxFNk1NdHhWTWwtTlJWc1J4N1JEeXFLbWFIZXU5NjU2SVU0ZklHM09KSlBFcVg0UnVKYmtPcVNEU054dzVjeWU1NENWOFBOZzhib1k2STRLTw?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-22T20:50:24+00:00",
+      "display_date": "Dec 22, 2026",
+      "summary": "Som Seif’s Purpose Violated Securities Law With ESG Statements, Tribunal Finds Bloomberg.com",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
     {
       "title": "EXCLUSIVE: States must act 'right now' to protect ICC from US sanctions, top court official says - Reuters",
       "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPOWZjTnMzZ1NwbTkteGFEc2RucFlBUE5EakJ1Rnc1X1ZBRFhib21qR3NIeGxJU3hGR3hfVjgxQ241eGxmOUJLRXpnNnlfS25ZUzJPTkF5SzJsczFKVlczYnRZLWlnTHNLNG5KMXBpN1IyM2NrOThSZURRSmpkYmVEU2pYaWs2ZUN5S0F3VWRrSUZ0NEd0VUNLS1NKOGJNWlpSZkxubmRBZ2ZZLTJPc3ozQ2loZUNaaUs2aUpCVkkwbzNmRUs1c1E?oc=5",
@@ -25,25 +105,14 @@
       ]
     },
     {
-      "title": "Independent grocers welcome Christmas rush amid Woolworths cyber attack",
-      "link": "https://www.abc.net.au/news/2026-12-23/nsw-christmas-rush-for-small-businesses-amid-woolworths-hack/107524100",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-22T19:23:59+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "With December 25 just days away, shoppers are turning to independent traders to save Christmas lunch.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTHY0MV9sMHRpdVFMSUtKWl92cnpqSjJmc1dLVHVGN1dhLUNNNEpqMEY1eWxKaHowb3IwOW1Ha3lhQXVuUUp2LWpseHRHRVdlNDY2NUotX29YU0UtVlRTaHI1Zm1TR01uNkR0b2RESEF6ZG1hNWJrX1JSc2JNd1JPLTFPdGs?oc=5",
+      "title": "China's securities regulator vows to step up efforts against AI risks, state media says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
       "source": "Reuters",
-      "date": "2026-12-22T18:47:40+00:00",
+      "date": "2026-12-22T15:49:07+00:00",
       "display_date": "Dec 22, 2026",
-      "summary": "S&P downgrades Nvidia by one notch amid governance concerns, export scrutiny Reuters",
+      "summary": "China's securities regulator vows to step up efforts against AI risks, state media says Reuters",
       "topics": [
-        "Operational & Enterprise Risk"
+        "Regulatory Change"
       ]
     },
     {
@@ -121,6 +190,17 @@
       "summary": "Plus, the U.S. is seen as years away from cutting the vulnerability of its critical-mineral supplies, and Amazon is rolling out smartglasses to help delivery drivers navigate.",
       "topics": [
         "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Coles wins ACCC court battle to open second Kalgoorlie supermarket - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUmVmRjloV1hDV3FtYUsxUTdNNFRFZjRNeTBJd2wydW9FMFRUM3dVM2NQbXU5UFJqelplMldtb0c3VVJfbUNVbjl3c1NTSkg5dTVkRENtSFVWV2RpbTBIcDBCR2lJeHAzdjVSQXVWYThCdHh4a3lxcjZkU05pOUNiR2pjNTFXdFVPYVlnb2wtSFNFdV9GcTNtaUo0WGg1Z0F0c0Z0aXNucWlyWFBMNGNkVWxHYXI3a1hIUGo5TUxRbFhDbE1hWUk0OXh2emo2RGFaemlna08xQ294NmRGYUlvS093MlNkcVJwRjIwMk80T29EYXJMbUVsOXM2R093VG9F?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-22T12:13:46+00:00",
+      "display_date": "Dec 22, 2026",
+      "summary": "Coles wins ACCC court battle to open second Kalgoorlie supermarket The Australian",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -256,28 +336,6 @@
       ]
     },
     {
-      "title": "FTC sues Roblox, CEO over child safety and privacy - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-22T00:57:39+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "FTC sues Roblox, CEO over child safety and privacy Reuters",
-      "topics": [
-        "Data Privacy"
-      ]
-    },
-    {
-      "title": "ASIC drops probe into Accent CEO’s $1.49m share sale - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPU3ducTVxaF9uRVJBMWh3Z3FwaWN3NDNrMXdkQm1qbEVucVQ3Z3VxZnBnTUZsc2pHbVd3UVBVNDJHVGwyTGFJbkVNRDV4RlM3X3JFN1EybU1XUnlJUS03Z2FvV2F0czJnRU4zMEo1Z1RWcFdiWWdCQjViUWpsdTdyLWx2STFDNXRTS0pmMWF5c0FQcnBrcXh0OWw5R3B5dlVlQU1CQmt3ZWZyaUl0cU1YNFBPUF9PMmJndkZpbm5CZTVoc08yNDF5ZEZNUnFDaldQZ0NQX01rWHdqN2pDTGtmajM5RnBfcDRNMUwtV01QbktsTjVEVFpTRmdaSXNkRFBJNjV1SUI2V3V6UQ?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-22T00:55:48+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "ASIC drops probe into Accent CEO’s $1.49m share sale The Australian",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "source": "Krebs on Security",
@@ -290,6 +348,17 @@
       ]
     },
     {
+      "title": "ASIC drops probe into Accent CEO’s $1.49m share sale - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPU3ducTVxaF9uRVJBMWh3Z3FwaWN3NDNrMXdkQm1qbEVucVQ3Z3VxZnBnTUZsc2pHbVd3UVBVNDJHVGwyTGFJbkVNRDV4RlM3X3JFN1EybU1XUnlJUS03Z2FvV2F0czJnRU4zMEo1Z1RWcFdiWWdCQjViUWpsdTdyLWx2STFDNXRTS0pmMWF5c0FQcnBrcXh0OWw5R3B5dlVlQU1CQmt3ZWZyaUl0cU1YNFBPUF9PMmJndkZpbm5CZTVoc08yNDF5ZEZNUnFDaldQZ0NQX01rWHdqN2pDTGtmajM5RnBfcDRNMUwtV01QbktsTjVEVFpTRmdaSXNkRFBJNjV1SUI2V3V6UQ?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-21T23:01:00+00:00",
+      "display_date": "Dec 21, 2026",
+      "summary": "ASIC drops probe into Accent CEO’s $1.49m share sale The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "Block, Part II: Remediation Questions",
       "link": "https://www.radicalcompliance.com/2026/12/21/block-part-ii-remediation-questions/",
       "source": "Radical Compliance",
@@ -299,6 +368,17 @@
       "topics": [
         "Enforcement Actions",
         "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "FTC sues Roblox, CEO over child safety and privacy - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-21T21:13:00+00:00",
+      "display_date": "Dec 21, 2026",
+      "summary": "FTC sues Roblox, CEO over child safety and privacy Reuters",
+      "topics": [
+        "Data Privacy"
       ]
     },
     {
@@ -487,40 +567,6 @@
       "summary": "Pemba-backed ctrl:cyber caps off year of M&A with new acquisition AFR",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Government takes $500 from man's bank account to pay someone else's fine",
-      "link": "https://www.abc.net.au/news/2026-12-21/wa-govt-takes-record-amount-from-bank-accounts-for-unpaid-fines/107513824",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-20T21:11:22+00:00",
-      "display_date": "Dec 20, 2026",
-      "summary": "The WA government seizes $2.3 million people's bank accounts without their permission for unpaid fines — more than double the amount taken in the previous year. But what happens when they get it wrong?",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Eurostar reports data security incident involving supplier app - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNdFRpWU9nSGdxaG9XOFZjZzNuQ0NjeF9CbUF0aFVVam84LTM4UnBiRTBnM2xqQnFRZ1JMTVpOQUEzY1FhQUZxY3JYY05lS0VLNWlmZ1BKT0E0Uk8xajlSVVVWck4xZmNIczI2VkRTMTJWb0lEYWw5eUw2Rkpybi1PaTNsTW1zLTVYVmVudmh3WDJKOUFIZlBITzJKQW5sdE5wSlhuSVBJV013MDNWcGc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-20T20:40:00+00:00",
-      "display_date": "Dec 20, 2026",
-      "summary": "Eurostar reports data security incident involving supplier app Reuters",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Extra emissions approved for NT gas hub despite concerns over carcinogens",
-      "link": "https://www.abc.net.au/news/2026-12-21/santos-darwin-lng-foi-shows-nt-epa-pollution-concerns/107506804",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-20T20:34:05+00:00",
-      "display_date": "Dec 20, 2026",
-      "summary": "FOI documents show the Northern Territory's environmental regulator repeatedly raised concerns about a carcinogenic chemical pumping out of Santos's gas export hub on Darwin Harbour — before ultimately approving dozens of extra polluting days.",
-      "topics": [
-        "Regulatory Change",
-        "ESG & Sustainability"
       ]
     },
     {
@@ -943,17 +989,6 @@
       ]
     },
     {
-      "title": "Companies Are Revising Price Forecasts More Often, Contributing to Inflation’s Stickiness",
-      "link": "https://www.wsj.com/cfo-journal/companies-are-revising-price-forecasts-more-often-contributing-to-inflations-stickiness-55d8d7b5?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-17T12:08:00+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "Plus, Google’s $1 billion FTC settlement, and global M&A value surges to $5.61 trillion in 2026.",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "Inductive Automation Ignition",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-03",
       "source": "CISA Cybersecurity Advisories",
@@ -1132,14 +1167,14 @@
       ]
     },
     {
-      "title": "Massachusetts man pleads guilty to threatening FBI Director Patel's girlfriend - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPM1AzSUVWQ1hCSVRWM0tFUFpGS3ZWVk83eXN6aW9FQXBrR25KUDZPVHVSWGQwamF2R0xCbW9vNEcydmQtWnoyM2MzaVhxWkwtZm1ndEZ0U0R0aEpOZ1M1eU11WXZtLV9qc1pnRzhZa0hwZFhYQ1VVUFFObExVWkF6WXhFMnJTaHFPZldtM1I4XzFEMmhMYW83VEhzNmtKajEzQldsdVNLbFd4b1FRSGF3VmduVGRicXAzSVlucHIwWHV1a2FkU2c?oc=5",
+      "title": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1U1OU5MejVLVjl3MHhEWHA3NXpITlg4cG1XdUx1VDEydXBaZVI0NzF2TjNJRXE1aHBiUmdKNmVzUzBpNFdSU1JJYmtmN293b19hQUNENlctbUVmeGZMbERSaDRSSEFCRWJINmRnOWcyeXV3ZlN1ZGRUVTBYdDlmZHY4aWtMWk11QkpIOHlTZHQ4Q0U2RnJTXzF3Z2ZSb095Tm1kNlNUY1RRcFFCTEE?oc=5",
       "source": "Reuters",
-      "date": "2026-12-16T23:53:06+00:00",
+      "date": "2026-12-16T23:03:36+00:00",
       "display_date": "Dec 16, 2026",
-      "summary": "Massachusetts man pleads guilty to threatening FBI Director Patel's girlfriend Reuters",
+      "summary": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring Reuters",
       "topics": [
-        "Enforcement Actions"
+        "AML & Sanctions"
       ]
     },
     {
@@ -1251,17 +1286,6 @@
       "summary": "The recent proliferation of easy to use AI-based cyberattack platforms has unleashed a torrent of data breaches and tech outages across corporate America and the U.S. government in recent weeks. Security experts warn these attack platforms help to streamline and speed up intrusio...",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Beijing-owned agriculture giant fined $15m for market manipulation - AFR",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNMGgyNG1wT2RqcnlBWi1tUFB2VG5iZkdORHo0WXBXTHZKdDdkc0JyRXJUb2RHd3ByMUJiLVdJbFpXMmRaZGY5UlhJaDRka0ZWaWlhY3hjYllnUEY3eWxoM3d5SnlxUWtaN1lTMzNkelE2NjR0eUY5QldNMEQ5c2JBZ0RObGI4SEYyRW5QdjRnRUZPd3RxREJHRmtTaXQ3MUxlSDhObko5dWhnN3NnMVJWb3VldEg0ZUtibzduYkJB?oc=5",
-      "source": "AFR",
-      "date": "2026-12-16T02:59:00+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "Beijing-owned agriculture giant fined $15m for market manipulation AFR",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
