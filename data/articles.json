@@ -1,7 +1,73 @@
 {
-  "last_updated": "December 23, 2026 15:28 UTC",
-  "total_count": 215,
+  "last_updated": "December 23, 2026 21:02 UTC",
+  "total_count": 218,
   "articles": [
+    {
+      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-23T20:40:32+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg.com",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Renters' personal information at risk of being hackers' paradise",
+      "link": "https://www.abc.net.au/news/2026-12-24/renters-data-potential-goldmine-for-hackers-cybersecurity-breach/107483630",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-23T18:34:58+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Applying for a rental property means providing a host of personal information, which is risky in the current climate of frequent data breaches.",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Sales of long-life food and water surge amid cyber outage fears",
+      "link": "https://www.smh.com.au/business/small-business/sales-of-long-life-food-and-water-surge-amid-cyber-outage-fears-20261224-p61oh0.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "source": "The Sydney Morning Herald",
+      "date": "2026-12-23T18:00:00+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Meals pressurised in laminate pouches, emergency radios, solar powered equipment and long-life water are in high demand, retailers say.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "That Justice Department AI Guidance",
+      "link": "https://www.radicalcompliance.com/2026/12/23/that-justice-department-ai-guidance/",
+      "source": "Radical Compliance",
+      "date": "2026-12-23T17:31:42+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "For some time now I’ve been mulling over the Justice Department’s recent guidance on artificial intelligence risks in corporate compliance programs, and at the risk of sounding like a grinch just before Christmas — is anyone else underwhelmed by this guidance like I am? Don’t get...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-23T17:00:23+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Tesla sued over fatal 2025 crash tied to driver-assistance technology Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Compliance Jobs Report: Dec. 23",
+      "link": "https://www.radicalcompliance.com/2026/12/23/compliance-jobs-report-dec-23-3/",
+      "source": "Radical Compliance",
+      "date": "2026-12-23T16:55:25+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "We have an early and abbreviated Compliance Jobs Report this week, our last of 2026! Anthropic is beefing up its corporate compliance team, NOV has promoted its chief compliance officer; and we have other news at TD Bank, DocuSign, Amazon, and even the Securities and Exchange Com...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
     {
       "title": "Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents",
       "link": "https://www.wsj.com/cmo-today/luxury-toy-cars-turn-toddlers-into-rolling-billboards-for-parents-3b028515?mod=pls_whats_news_us_business_f",
@@ -11,6 +77,28 @@
       "summary": "Plus, missing Pixel 11 deliveries are forcing Google and retailers to walk a tightrope between curbing refund fraud and keeping loyal shoppers happy.",
       "topics": [
         "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Meta smart glasses could face Dutch ban over privacy backlash - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-23T14:01:35+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Meta smart glasses could face Dutch ban over privacy backlash Reuters",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
+    {
+      "title": "Nigeria's Dangote refinery reviews steps to meet new 10% free float rule - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbWF0NUQzMjVURm1ucEFIeUk4anhmMmRFc2dVZXJBSlN0Mkg3bG11RWYtNUcybnZ4QWExZjJyaGEzcE1uQWpwUmtNSkI1T0FWSFpyX2poZkNPU1VxY2tjNnhMVGNyUWFZUEwySEkxVlg0aExtQUtWZE5ybjFzcUItWGU0cWJFb2RXVjF4WEtILXRPMWVhVVZEMnl5WVJ3NlR0WVhiOUF6TTQxSmxrU092SGRVRG84RHl2R1hR?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-23T12:56:09+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Nigeria's Dangote refinery reviews steps to meet new 10% free float rule Reuters",
+      "topics": [
+        "Regulatory Change"
       ]
     },
     {
@@ -34,6 +122,17 @@
       "summary": "Plus: the Commerce Department balked on blacklisting dozens of firms; and America’s 20-year sanctions strategy is no longer stopping its adversaries.",
       "topics": [
         "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-23T12:00:00+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "CISA has added four new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-125615 Six Apart Movable Type OS Command Injection Vulnerability CVE-2026-144980 Six Apart Movable Type Observable Discrepancy Vulnera...",
+      "topics": [
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -67,6 +166,18 @@
       "summary": "The FCA is investigating Own Gold Global Limited, which has been offering loan note investments. A loan note or mini-bond usually involves lending money to a company for a set period in return for interest.The investigation covers 3 areas:Carrying out regulated activities without...",
       "topics": [
         "Regulatory Change"
+      ]
+    },
+    {
+      "title": "ASIC goes offline for 13 days amid rising cyber attacks - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRk53anZWQ2Z5TmZONGpuMElRTEhaNEFZbHVvU055dGVjS0ozYjF1RS1zUGJ6aTdfM3ZtLWsxbm5nczJDdkhfd0lYVG9IMXB5N2U0UUU4WFZZbHQwcWVIWk41d3ZwWFNteklZbWJaR1hoYlJ3TldmblR2UXJuVG0yWERuUWFYcTNEUEZPT0Q5emRibElHZEl6MzVOMDRUY0FwUHZvTUdKTDNlRDdqd0t2aGYwSGd3ODFtYjhnUWNmaElnOGVDdVN1dHZucExQZVNkQ0U3Y18zb29kMnA3dS1TOUxjNllpWXBHXzBPTGRjZk1ZSF9rWEhXemRSejdVNFFmMzloSi1DbnVOWlZp?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-23T09:49:55+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "ASIC goes offline for 13 days amid rising cyber attacks The Australian",
+      "topics": [
+        "Enforcement Actions",
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -113,18 +224,6 @@
       "topics": [
         "Enforcement Actions",
         "Regulatory Change",
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "ASIC goes offline for 13 days amid rising cyber attacks - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRk53anZWQ2Z5TmZONGpuMElRTEhaNEFZbHVvU055dGVjS0ozYjF1RS1zUGJ6aTdfM3ZtLWsxbm5nczJDdkhfd0lYVG9IMXB5N2U0UUU4WFZZbHQwcWVIWk41d3ZwWFNteklZbWJaR1hoYlJ3TldmblR2UXJuVG0yWERuUWFYcTNEUEZPT0Q5emRibElHZEl6MzVOMDRUY0FwUHZvTUdKTDNlRDdqd0t2aGYwSGd3ODFtYjhnUWNmaElnOGVDdVN1dHZucExQZVNkQ0U3Y18zb29kMnA3dS1TOUxjNllpWXBHXzBPTGRjZk1ZSF9rWEhXemRSejdVNFFmMzloSi1DbnVOWlZp?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-23T02:53:42+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "ASIC goes offline for 13 days amid rising cyber attacks The Australian",
-      "topics": [
-        "Enforcement Actions",
         "Cybersecurity Risk"
       ]
     },
@@ -184,6 +283,18 @@
       ]
     },
     {
+      "title": "SharkNinja LED Masks Face FDA Evaluation Over Safety Concerns",
+      "link": "https://www.wsj.com/health/healthcare/sharkninja-led-masks-face-fda-evaluation-over-safety-concerns-49f11778?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-22T21:13:00+00:00",
+      "display_date": "Dec 22, 2026",
+      "summary": "The Shark CryoGlow and Shark CryoGlow Plus LED face masks, which emit specific wavelengths of light to treat fine lines, wrinkles and acne, have reportedly also caused vision changes and scarring, the regulator said.",
+      "topics": [
+        "Enforcement Actions",
+        "Regulatory Change"
+      ]
+    },
+    {
       "title": "Som Seif’s Purpose Violated Securities Law With ESG Statements, Tribunal Finds - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMEsxSUVLVjN1bEZpdEhQVnBJZy1tVVdSeWk0V1BzaDhTeTg5RnYzT0VjYjVHbW1waFp6eW5kUnVlSllJVVJ3U1BSd1AzdHdleVhQSFdiQ0FzVzFLVzVIeGxFNk1NdHhWTWwtTlJWc1J4N1JEeXFLbWFIZXU5NjU2SVU0ZklHM09KSlBFcVg0UnVKYmtPcVNEU054dzVjeWU1NENWOFBOZzhib1k2STRLTw?oc=5",
       "source": "Bloomberg.com",
@@ -212,17 +323,6 @@
       "date": "2026-12-22T19:27:26+00:00",
       "display_date": "Dec 22, 2026",
       "summary": "The UK’s Financial Conduct Authority has abandoned its embattled motor finance compensation scheme, saying it won’t keep defending it against legal challenges after calculation errors came to light. The post UK financial regulator under fire after calculation errors force it to a...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "China's securities regulator vows to step up efforts against AI risks, state media says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxPYThtRzVFWEl0UFNIOTRkdHFONmIxQWlYaG9YTk1wUTRYMWN3NHA3bWhWSGU2UjdkSmhpQm1acXgtQ1M2aWczbUVocGJSTGlKSVpIRTNnUkl3OE5tNlhLSlNGSFVIQkdSZ1FTQXVTWVF2LXVXTy03VktlclhfNlFxaUFmdkhKN19kbHZrREgzem9qa0VIX3VXSWhScFdtYmZteEhyc29TX3dIZFA0aElmV2dNdjhGWE9xMjFQM2JBaVBuaVpmZ3VnSEdR?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-22T15:49:07+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "China's securities regulator vows to step up efforts against AI risks, state media says Reuters",
       "topics": [
         "Regulatory Change"
       ]
@@ -737,12 +837,12 @@
       ]
     },
     {
-      "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg",
+      "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjJ3T2FXdTJGcTJBTGE1NlFIaFRDUXVVbWVNdWtKVWRBU18tWGFBWDVPT2t0OHVDcWVoY2d2YnVibllhYXRJeGJSOU1UZ0hhNEh5T0dUWTBEV05ENEN4LU9iYjRpT2R3YTF2MGtWWjRQTnkxWTNJY3RwQ1NQZ3dzU0hMTGZwSU01SGdvTmRRcmhScFlNTDNGRzBRa2VUQU1hSzRkMlUxM1k4bU9PQjBLaTFwX2I?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-18T18:59:40+00:00",
       "display_date": "Dec 18, 2026",
-      "summary": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels Bloomberg",
+      "summary": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels Bloomberg.com",
       "topics": [
         "AML & Sanctions"
       ]
@@ -991,17 +1091,6 @@
       ]
     },
     {
-      "title": "Congo regulator orders cancellation of Kamoa-Kakula open-pit mining tender - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNWTl5Zzl6THRQZFVWWHB2a1dLTWV3Wl9YNWhFX2Y4UWhqWW9HWGFtUkNONkZyck54eG5GcW05T0JnaXVMc2pGdGFGU2Jja2lnMHZfR3J5QS1GRk5ZRXJsY25jaTB5Q21pUFBkV1BQcTlmVHZ3NVRBdXUzNFBSbE16Y2lhVXFoN0RxZ1M5TkwtQ1N2eUhrbVUwMm4zLUhyY1ZXYUk3VVU2MDU3LUtPVk1LOUdGUEU2STZEdVl3UQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-17T19:12:04+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "Congo regulator orders cancellation of Kamoa-Kakula open-pit mining tender Reuters",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "EU adopts new Russia sanctions package targeting athletes and crypto - Reuters",
       "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQQ0JrbDVzdkFma3N3Q3JrbE1aZlpYOEk1b3JMal9PVU5lTU9zYlRTMzZzR0pkV1lrNl9uVG82LTh3QTh0Q3VoV0Y1UXo4T19UOGJNYy12bS1pM09fUmdfTS1rM3R3WlU0dzBFV3Z6WWpfX1JpWlBJTERLZVB3TzZTdWFmUkUyNzVGM29oVWdTaFdXcHc?oc=5",
       "source": "Reuters",
@@ -1010,17 +1099,6 @@
       "summary": "EU adopts new Russia sanctions package targeting athletes and crypto Reuters",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "Robinhood seeks US regulatory approval for national trust bank - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOX2ZxRDNocjlwZW9qVjdMb0k5RGxtNlgzYnRER0NCbTRwR3BfdGdscjZ3WGdHV1dTbDlGeXpEdzRoYTJRemtDZVhScmk2c3l3Y0lZZ1pPNnhQTkdlYW5kOEhaNnJ6UGh5OHpnMEdkSUtKcTAyX2U2d3R1YldyRENoN1ZSRjZrYkFSa1N4WjRrRjBWSm9OSU41ZVlYV016Um9temNKa21MOGJWREVOSFF4bA?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-17T17:21:18+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "Robinhood seeks US regulatory approval for national trust bank Reuters",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -1180,23 +1258,23 @@
       ]
     },
     {
-      "title": "Oxford Instruments Imaris Viewer",
-      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-17T12:00:00+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS ...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Netis Systems MW5360",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-17T12:00:00+00:00",
       "display_date": "Dec 17, 2026",
       "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an attacker to take full control of the device, execute arbitrary commands, or disrupt network connectivity for connected systems. The following versions of Netis Systems MW5360 are affected: MW5360 Route...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Oxford Instruments Imaris Viewer",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS ...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1221,17 +1299,6 @@
       "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA. The regulator is making 6 changes to widen access to mortgages. It will:Make it easier for interest-on...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPU1U1OU5MejVLVjl3MHhEWHA3NXpITlg4cG1XdUx1VDEydXBaZVI0NzF2TjNJRXE1aHBiUmdKNmVzUzBpNFdSU1JJYmtmN293b19hQUNENlctbUVmeGZMbERSaDRSSEFCRWJINmRnOWcyeXV3ZlN1ZGRUVTBYdDlmZHY4aWtMWk11QkpIOHlTZHQ4Q0U2RnJTXzF3Z2ZSb095Tm1kNlNUY1RRcFFCTEE?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-16T23:03:36+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "US sanctions 17 people, six firms, alleging ties to Bahamas drug ring Reuters",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -1423,17 +1490,6 @@
       ]
     },
     {
-      "title": "Siemens Private Mendix Platform",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-09",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary On November 17, 2026, the OpenJDK project released security updates addressing a critical vulnerability in the hardware-accelerated Base64 decoder in the OpenJDK HotSpot JVM, commonly referred to as \"Java4Shell\" (tracked as CVE-2026-114938). The vulnerability is...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Siemens SIMATIC S7 PLCs Web Server",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
       "source": "CISA Cybersecurity Advisories",
@@ -1473,6 +1529,17 @@
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
       "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected ...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Polarion",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1518,17 +1585,6 @@
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
       "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens Polarion",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1864,17 +1920,6 @@
       ]
     },
     {
-      "title": "SEC Fines Printer $17.6 Million on FCPA Issues",
-      "link": "https://www.radicalcompliance.com/2026/12/07/sec-fines-printer-17-6-million-on-fcpa-issues/",
-      "source": "Radical Compliance",
-      "date": "2026-12-07T16:28:48+00:00",
-      "display_date": "Dec 07, 2026",
-      "summary": "Miracles never cease! The Securities and Exchange Commission filed its first FCPA enforcement action in two years last week, a $17.6 million settlement with speciality printer RR Donnelley for books-and-records violations that happened at its Brazilian subsidiary in the 2010s. De...",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "FCA and Bank of England set out path to transform UK wholesale markets through tokenisation",
       "link": "https://www.fca.org.uk/news/press-releases/fca-bank-england-transform-uk-wholesale-markets-tokenisation",
       "source": "FCA UK Regulatory News",
@@ -1894,17 +1939,6 @@
       "summary": "Comptroller of the Currency Jonathan V. Gould issued the following statement today about the Federal Financial Institutions Examination Council's (FFIEC) recommendation to make changes to the Uniform Financial Institutions Rating System, commonly known as the CAMELS rating system...",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Feds Give Double Shot of AI Guidance",
-      "link": "https://www.radicalcompliance.com/2026/12/04/feds-give-double-shot-of-ai-guidance/",
-      "source": "Radical Compliance",
-      "date": "2026-12-04T17:28:39+00:00",
-      "display_date": "Dec 04, 2026",
-      "summary": "Holy poop, compliance professionals! The Justice Department and the Securities and Exchange Commission both dropped important new pieces of guidance Thursday on how companies should manage artificial intelligence risks in your corporate operations. Anyone involved in corporate co...",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
