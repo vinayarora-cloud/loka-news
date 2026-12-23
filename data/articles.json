@@ -1,7 +1,108 @@
 {
-  "last_updated": "December 23, 2026 04:41 UTC",
-  "total_count": 213,
+  "last_updated": "December 23, 2026 15:28 UTC",
+  "total_count": 215,
   "articles": [
+    {
+      "title": "Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents",
+      "link": "https://www.wsj.com/cmo-today/luxury-toy-cars-turn-toddlers-into-rolling-billboards-for-parents-3b028515?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-23T15:00:00+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Plus, missing Pixel 11 deliveries are forcing Google and retailers to walk a tightrope between curbing refund fraud and keeping loyal shoppers happy.",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "India Releases “Adaptation First” Climate Finance Taxonomy Framework",
+      "link": "https://www.esgtoday.com/india-releases-adaptation-first-climate-finance-taxonomy-framework/?utm_source=rss&utm_medium=rss&utm_campaign=india-releases-adaptation-first-climate-finance-taxonomy-framework",
+      "source": "ESG Today",
+      "date": "2026-12-23T12:55:25+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "India’s Ministry of Finance announced the release of its finalized framework for its upcoming Climate […]",
+      "topics": [
+        "Regulatory Change",
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "The Morning Risk Report: Executives Are Prime Targets for Foreign Spies, but Many Aren’t Prepared",
+      "link": "https://www.wsj.com/risk-compliance-journal/the-morning-risk-report-executives-are-prime-targets-for-foreign-spies-but-many-arent-prepared-93c35e43?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-23T12:44:00+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Plus: the Commerce Department balked on blacklisting dozens of firms; and America’s 20-year sanctions strategy is no longer stopping its adversaries.",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "DHL to Purchase Over 600 Million Liters of Sustainable Aviation Fuel in Expanded Deal with SAF One",
+      "link": "https://www.esgtoday.com/dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one/?utm_source=rss&utm_medium=rss&utm_campaign=dhl-to-purchase-over-600-million-liters-of-sustainable-aviation-fuel-in-expanded-deal-with-saf-one",
+      "source": "ESG Today",
+      "date": "2026-12-23T10:50:27+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "International express service provider DHL Express announced an expanded agreement with Dubai-based sustainable aviation fuel […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "California proposes $2.5 million penalty on Waymo over transporting minors - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXQwVVVHbUg5S1I5NzEwSDhUYkxiSWg3UWVLZWJLVU9sekxxVldXRTN0d3dqN0NCR1ZDY2FLSldlNlZsaE1jODJMbjVQQXo0eFI2V2VGSHBnQzFIaWdEM3dPTWtXZ0ZhaVJzbzR2ekxuZHFuN002STZGSFlQTHJRYmk0ZG1QM0VsMDFJRlhsMzNTR2liRkVrNUNNdnpYMGxndV9USk14U2ZuTHlaM1d1ZjlialdTazM1ZDg4U3N5UQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-23T10:43:26+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "California proposes $2.5 million penalty on Waymo over transporting minors Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "FCA opens investigation into Own Gold Global Limited",
+      "link": "https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited",
+      "source": "FCA UK Regulatory News",
+      "date": "2026-12-23T10:11:00+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "The FCA is investigating Own Gold Global Limited, which has been offering loan note investments. A loan note or mini-bond usually involves lending money to a company for a set period in return for interest.The investigation covers 3 areas:Carrying out regulated activities without...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Compliance lessons from Nvidia as we close out 2026",
+      "link": "https://www.complianceweek.com/opinion/compliance-lessons-from-nvidia-as-we-close-out-2026/",
+      "source": "Compliance Week",
+      "date": "2026-12-23T08:10:43+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Those of us who write about compliance for a living know that the phrases “corporate compliance” and “corporate governance” pass the lips of ordinary people only on the rarest of occasions. This is one of them, thanks to Nvidia and its many challenges. The post Compliance lessons...",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "While everyone else fights the cyber war, ASIC’s on a break - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPQldKMy1UVFN5aGRKa0g1aGtQdUxoQVpfUXZBZmExUzNhTDdzd0xFdWF5XzRJTzhPcEd4RVhrdENQYnprR0lxNmc3TFVOWXhCMFc2SlYxRXBscHU4ZC1DSGhQejNaQm1hTnFFWnN4NXY0X2VXMkNMaHdqUk9BYmZjZTNxZXk5N3lyU3ZmR3JGSEZTTGREemxmUWdiMGtYal9leWdjTGM0NW9DM1JuelBwVEdiUC0wdzc5VDlyTTNDVUFmaU40d0g2R185ZUwwT3UyMDhXLWljNnN2SHlCd1cwWjU5aVFLQ09oQ3BCdllwV3J0OWxkVlh1TnR5SE54LWpjVWc?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-23T08:09:58+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "While everyone else fights the cyber war, ASIC’s on a break The Australian",
+      "topics": [
+        "Enforcement Actions",
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Coles trumpets sales boost as losses mount for Woolworths",
+      "link": "https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-23T04:43:13+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
     {
       "title": "ASIC goes offline over Christmas to avoid risk of cyber attack",
       "link": "https://www.abc.net.au/news/2026-12-23/asic-government-agencies-offline-cyber-attack-holiday/107531722",
@@ -19,7 +120,7 @@
       "title": "ASIC goes offline for 13 days amid rising cyber attacks - The Australian",
       "link": "https://news.google.com/rss/articles/CBMijAJBVV95cUxNRk53anZWQ2Z5TmZONGpuMElRTEhaNEFZbHVvU055dGVjS0ozYjF1RS1zUGJ6aTdfM3ZtLWsxbm5nczJDdkhfd0lYVG9IMXB5N2U0UUU4WFZZbHQwcWVIWk41d3ZwWFNteklZbWJaR1hoYlJ3TldmblR2UXJuVG0yWERuUWFYcTNEUEZPT0Q5emRibElHZEl6MzVOMDRUY0FwUHZvTUdKTDNlRDdqd0t2aGYwSGd3ODFtYjhnUWNmaElnOGVDdVN1dHZucExQZVNkQ0U3Y18zb29kMnA3dS1TOUxjNllpWXBHXzBPTGRjZk1ZSF9rWEhXemRSejdVNFFmMzloSi1DbnVOWlZp?oc=5",
       "source": "The Australian",
-      "date": "2026-12-23T02:23:35+00:00",
+      "date": "2026-12-23T02:53:42+00:00",
       "display_date": "Dec 23, 2026",
       "summary": "ASIC goes offline for 13 days amid rising cyber attacks The Australian",
       "topics": [
@@ -39,12 +140,23 @@
       ]
     },
     {
-      "title": "Japan is exposed by its cyber-risk vulnerability - Financial Times",
+      "title": "Australia's securities regulator to suspend online services until January 4 - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxORE42M3J4NmpHRVJRdzdvWHJWdDFVRUZyeUw3NlB5dEp0YUlha3lac2Q0NnVzUXZoZHdMd2EwbUlaM09LUkJvUEVaQmR1NEpMb3R3bk9pbTlOS0ZDRk04aVpHekVMRWd0Nm5xeENGUEtndTFDaVRFU001N2IwbktGZGFLdHM4dFNSUlB4RHpSaHpKZDNqT3YwSDVMaHFwUWtyMXpxNGgzMXBJTkxWUjRDTl9neWNNT2VFd3RvNUhJdERjT3gw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-23T01:25:43+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Australia's securities regulator to suspend online services until January 4 Reuters",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Japan is testing investors’ tolerance for cyber risk - Financial Times",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVZrMFAtVnR4aEdvSk0yMTE1dmFVOEhWSEVWNERPSEEwM2RxbW5EbG9KcHZhRG5YOW5WV2g2dDh6RHctcW5PN3RmOFQxT1hBU1JHcjlQYzlXTkhPVTcyWkhUa3k1aWxlbXNxRGlrb1gxTVpVZXZLeE9GeXlWOGNEVXpMd24?oc=5",
       "source": "Financial Times",
       "date": "2026-12-23T00:01:01+00:00",
       "display_date": "Dec 23, 2026",
-      "summary": "Japan is exposed by its cyber-risk vulnerability Financial Times",
+      "summary": "Japan is testing investors’ tolerance for cyber risk Financial Times",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -193,17 +305,6 @@
       ]
     },
     {
-      "title": "Coles wins ACCC court battle to open second Kalgoorlie supermarket - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUmVmRjloV1hDV3FtYUsxUTdNNFRFZjRNeTBJd2wydW9FMFRUM3dVM2NQbXU5UFJqelplMldtb0c3VVJfbUNVbjl3c1NTSkg5dTVkRENtSFVWV2RpbTBIcDBCR2lJeHAzdjVSQXVWYThCdHh4a3lxcjZkU05pOUNiR2pjNTFXdFVPYVlnb2wtSFNFdV9GcTNtaUo0WGg1Z0F0c0Z0aXNucWlyWFBMNGNkVWxHYXI3a1hIUGo5TUxRbFhDbE1hWUk0OXh2emo2RGFaemlna08xQ294NmRGYUlvS093MlNkcVJwRjIwMk80T29EYXJMbUVsOXM2R093VG9F?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-22T12:13:46+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "Coles wins ACCC court battle to open second Kalgoorlie supermarket The Australian",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
       "link": "https://www.cisa.gov/news-events/alerts/2026/12/22/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "source": "CISA Cybersecurity Advisories",
@@ -281,6 +382,17 @@
       ]
     },
     {
+      "title": "Coles wins ACCC court battle to open second Kalgoorlie supermarket - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUmVmRjloV1hDV3FtYUsxUTdNNFRFZjRNeTBJd2wydW9FMFRUM3dVM2NQbXU5UFJqelplMldtb0c3VVJfbUNVbjl3c1NTSkg5dTVkRENtSFVWV2RpbTBIcDBCR2lJeHAzdjVSQXVWYThCdHh4a3lxcjZkU05pOUNiR2pjNTFXdFVPYVlnb2wtSFNFdV9GcTNtaUo0WGg1Z0F0c0Z0aXNucWlyWFBMNGNkVWxHYXI3a1hIUGo5TUxRbFhDbE1hWUk0OXh2emo2RGFaemlna08xQ294NmRGYUlvS093MlNkcVJwRjIwMk80T29EYXJMbUVsOXM2R093VG9F?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-22T04:42:00+00:00",
+      "display_date": "Dec 22, 2026",
+      "summary": "Coles wins ACCC court battle to open second Kalgoorlie supermarket The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "Enron at 25: Three corporate governance failures that still haunt compliance today",
       "link": "https://www.complianceweek.com/opinion/enron-at-25-three-corporate-governance-failures-that-still-haunt-compliance-today/",
       "source": "Compliance Week",
@@ -289,6 +401,17 @@
       "summary": "Twenty-five years after Enron’s spectacular implosion, its lessons are even more relevant amid the Nvidia scandal. Corporate America has not necessarily learned what it should have. The post Enron at 25: Three corporate governance failures that still haunt compliance today appear...",
       "topics": [
         "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxOMHhybTZnWTZ2RFNMTlBHWVQtYTQtTXpSUU5HZnVvbktmLWpRWFdvRkZid3J4NTF1WjRYcUlIUHlUb0oxMkJERk9jZkJUUVcwa3dCa1dpZlliYzkyOFdReTdYVElsNXRUZFgwY2kyMHVmTjJKeVBpc0F0N0t1bzhzWUFIck1Jb3paZjVhTThqRV92V3M3SUNkWE5RYkFlbUFlQWFpYzNCdmJUWlcxU1Fwd1NFRUJMRGhmT2RKUlBwTzZnS21mNmJfOTNMYmMtdktzRk1pVnJjNHJ0RkZCa241YU8tY3g1dVU?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-22T02:05:00+00:00",
+      "display_date": "Dec 22, 2026",
+      "summary": "Chinese regulator to penalise fintech company over how it disclosed Nvidia chip purchase Reuters",
+      "topics": [
+        "Regulatory Change"
       ]
     },
     {
@@ -368,17 +491,6 @@
       "topics": [
         "Enforcement Actions",
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "FTC sues Roblox, CEO over child safety and privacy - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQd2JkU0JDNDJOWk5pcTg5NjZ0N1RYcnAzYkJMb1NQcmFBdGMxZjdfWjY3dzVkMmtOcTdjM3NtemF1eUY4RHM0U3F0QmxGYk4zeG1rZHM1d2NMX0FyY0ZEYlN4cjhkTzNMTkF6QkpVclZiQWJtVlY3R2Q5NzJ4dzFDOVd6czZHZXZacVVzSHpMUDlEdG1iajdwSWJONDBjZXFDU0lv?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-21T21:13:00+00:00",
-      "display_date": "Dec 21, 2026",
-      "summary": "FTC sues Roblox, CEO over child safety and privacy Reuters",
-      "topics": [
-        "Data Privacy"
       ]
     },
     {
@@ -471,23 +583,12 @@
       ]
     },
     {
-      "title": "Greenly Acquires Food Sector Carbon Accounting Platform Foodsteps",
-      "link": "https://www.esgtoday.com/greenly-acquires-food-sector-carbon-accounting-platform-foodsteps/?utm_source=rss&utm_medium=rss&utm_campaign=greenly-acquires-food-sector-carbon-accounting-platform-foodsteps",
-      "source": "ESG Today",
-      "date": "2026-12-21T14:22:22+00:00",
-      "display_date": "Dec 21, 2026",
-      "summary": "Carbon accounting and management solutions provider Greenly announced the acquisition of food industry-focused sustainability data […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "Raiffeisen Gets Regulatory Approval to Access Rasperia Assets - Bloomberg.com",
+      "title": "Raiffeisen Gets Regulatory Approval to Access Rasperia Assets - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQQ0NtaEtxbkJVQUM0WC1XZEVSSFVzRnI1ZXJVb0syWHJWdEhiOVc1b3U4bDkxS0w4UUtRc2k0elp0RVdJQWhiWWVtRjdSWmFaX0ZvaTFkSnNNQmxGanBZYXcwOTk2RldlbTFjcXNxNU83ZHVCaUNnSHZkWWRJLTlvVDJzTTdnUVlXaktkT2xCdkNRWG9XY1U0MGpuUEdYaFc2M3FLN3VreFE4dDJ5SFl0Mnl3?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-21T13:22:56+00:00",
       "display_date": "Dec 21, 2026",
-      "summary": "Raiffeisen Gets Regulatory Approval to Access Rasperia Assets Bloomberg.com",
+      "summary": "Raiffeisen Gets Regulatory Approval to Access Rasperia Assets Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -504,17 +605,6 @@
       ]
     },
     {
-      "title": "EBA Expands ESG Reporting Simplification Measures for Banks",
-      "link": "https://www.esgtoday.com/eba-expands-esg-reporting-simplification-measures-for-banks/?utm_source=rss&utm_medium=rss&utm_campaign=eba-expands-esg-reporting-simplification-measures-for-banks",
-      "source": "ESG Today",
-      "date": "2026-12-21T10:45:36+00:00",
-      "display_date": "Dec 21, 2026",
-      "summary": "EU banking supervisor the European Banking Authority (EBA) announced the publication of its final proposed […]",
-      "topics": [
-        "ESG & Sustainability"
-      ]
-    },
-    {
       "title": "Abramovich helped Kremlin build sanctions-busting network, say insiders - Financial Times",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQNkREWmJYLW44aVYtYlMwLVJ1YmZ0dWI0ZTgxUXRfMGZmZjYyOFpjcUdCWTJ4TEp5V2RwWG9Pc2wtdTd1OWtJRWtfUFA0VE9jUE5JRHlfU0NMcEFFeUVqaFNlTFQtWTlSSUNyZzBsNG1hUC03cTVKMTYtYjQyTWZHVnFVcjU?oc=5",
       "source": "Financial Times",
@@ -526,12 +616,12 @@
       ]
     },
     {
-      "title": "Shanghai Ride-Hailing Crackdown Sparks Long Waits, Extra Charges - Bloomberg.com",
+      "title": "Shanghai Ride-Hailing Crackdown Sparks Long Waits, Extra Charges - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOeFFhLWFVSXB6VzhkN0ZVa2gzeG42eVUzSTZ3emRta3RkcHdhWV8xaWs5VkZyQ2dmdHVMVUVfUDVfM3puQm1YUTRTVWYtanpnQU5KTUl3OTRxZG13QnZlQV9HWXdLR0dUcnpNRUJQTzM4d1hnWmFNNk05X2cwR2toN2tuXzRIc0ZKQVFzR2NjNmhxZzhhcGk5T0steGRNdmU2WC1tc2xLeVltWXByOHk1RlBRRUc?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-21T08:31:45+00:00",
       "display_date": "Dec 21, 2026",
-      "summary": "Shanghai Ride-Hailing Crackdown Sparks Long Waits, Extra Charges Bloomberg.com",
+      "summary": "Shanghai Ride-Hailing Crackdown Sparks Long Waits, Extra Charges Bloomberg",
       "topics": [
         "Enforcement Actions"
       ]
@@ -614,17 +704,6 @@
       ]
     },
     {
-      "title": "Wall Street Regulator Scraps Equities Trade-Through Rule - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRVNfNk81NVhtWkx2SHZtYVVacVZGcng4ZGJfaXVLRkkyS281bWVNN3FXcFBBMmN4VktEbjNFYm5FUlNrUUF0dF90cklJZkwzWHc5ejZud1JFczIwWU5LRmZNZ0VKa2Z4YmFVUk0yaFZCYmlFTkxOUEtXazZOczNMdHFMa1RJeVg4WlpBWDh1aVFGMXFCQWI0YUVXTU1jSXRoeDdSbUVIeHZzcGs?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-19T00:37:00+00:00",
-      "display_date": "Dec 19, 2026",
-      "summary": "Wall Street Regulator Scraps Equities Trade-Through Rule Bloomberg.com",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "Kalshi to pay Michigan $150,000 to settle contempt motion",
       "link": "https://www.complianceweek.com/regulatory-enforcement/kalshi-to-pay-michigan-150000-to-settle-contempt-motion/",
       "source": "Compliance Week",
@@ -658,12 +737,12 @@
       ]
     },
     {
-      "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg.com",
+      "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjJ3T2FXdTJGcTJBTGE1NlFIaFRDUXVVbWVNdWtKVWRBU18tWGFBWDVPT2t0OHVDcWVoY2d2YnVibllhYXRJeGJSOU1UZ0hhNEh5T0dUWTBEV05ENEN4LU9iYjRpT2R3YTF2MGtWWjRQTnkxWTNJY3RwQ1NQZ3dzU0hMTGZwSU01SGdvTmRRcmhScFlNTDNGRzBRa2VUQU1hSzRkMlUxM1k4bU9PQjBLaTFwX2I?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-18T18:59:40+00:00",
       "display_date": "Dec 18, 2026",
-      "summary": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels Bloomberg.com",
+      "summary": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels Bloomberg",
       "topics": [
         "AML & Sanctions"
       ]
@@ -722,6 +801,17 @@
       "summary": "The Securities and Exchange Commission’s Division of Economic and Risk Analysis (DERA) published updated statistics and data visualizations covering key segments of the U.S. capital markets, including a notable increase in the proceeds raised through…",
       "topics": [
         "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNZW8wb3g4VElEWjJzc1JrcGM0MXREU19nbnJxVHVrSEtXLUd1MkNCdXhUX1d4ajdDTVhnZGxiaE55djNHUDY5NW42cTRvaW01NUhDQzhfM3p6UW1uSTNWc1dMbTlTb3ZwdHVBVHpzbnFqeEdXR2RLR1dVcER5c01ZZW45WjhhZnpZbTdyZVVqT2VvbVhvSEIzVFdUOWNxZFJUelI4U2t3NWRtakFwSkp4Y1cyN1JQZw?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-18T13:26:16+00:00",
+      "display_date": "Dec 18, 2026",
+      "summary": "Klarna Faces Jump in Regulatory Burden on Swedish Deposit Growth Bloomberg.com",
+      "topics": [
+        "Regulatory Change"
       ]
     },
     {
@@ -863,17 +953,6 @@
       "date": "2026-12-17T23:40:00+00:00",
       "display_date": "Dec 17, 2026",
       "summary": "Eight banks reached a $408 million proposed settlement to resolve a nearly eight-year class action alleging they conspired to inflate interest rates on municipal bonds. The post Eight banks reach $408M settlement over antitrust collusion claims appeared first on Compliance Week .",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "SFO investigates Evri over ‘failure to prevent’ fraud",
-      "link": "https://www.complianceweek.com/regulatory-enforcement/sfo-investigates-evri-over-failure-to-prevent-fraud/",
-      "source": "Compliance Week",
-      "date": "2026-12-17T23:28:32+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "The UK’s Serious Fraud Office is investigating a “significant” alleged fraud at parcel delivery company Evri over claims that staff defrauded couriers by manipulating how parcels were categorized. The post SFO investigates Evri over ‘failure to prevent’ fraud appeared first on Co...",
       "topics": [
         "Enforcement Actions"
       ]
@@ -1123,17 +1202,6 @@
       ]
     },
     {
-      "title": "McPherson’s agrees settlement in ASIC Proceeding - AFR",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTFJlbDI0dzRZLVZpN1Q0eDRkS3o4aHZ4WnhTc0xZRXotbUJFcVFOWnVYQmVqNjVQQ1FLUTM4aGxhS1ZQTHFFZkdMUGI0Tjl4WUdEQ2VaMVAwS19CV2YzdGt4Mzc1RVBtYlJiOTRzRXc3eG1lanZuQ2RFWXI0bG03eHhYZDZvQ1R6akJLX3FJcw?oc=5",
-      "source": "AFR",
-      "date": "2026-12-17T09:58:01+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "McPherson’s agrees settlement in ASIC Proceeding AFR",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "Making mortgages fit real lives, for all of life",
       "link": "https://www.fca.org.uk/news/blogs/making-mortgages-fit-real-lives-all-life",
       "source": "FCA UK Regulatory News",
@@ -1153,17 +1221,6 @@
       "summary": "Lenders will have more flexibility to help first time buyers, older borrowers and the self-employed get on the housing ladder, as part of a raft of changes confirmed by the FCA. The regulator is making 6 changes to widen access to mortgages. It will:Make it easier for interest-on...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Mexico must beef up money laundering fight, says global finance crime watchdog - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQYlpFWWx2ckNMLXU5THFCTUtfeXgwTUNoeV9IbVdYNUxPc3RnY3NDeHR4NThra0hfMVptZFoxdkZGLW8wQTZISGZaNUxRVkVuVmhYSmE4TDJPZFpmaDlhRFRiOGk0TUlUMkgxbTVIVU1QTHRtSzJITktYajh0NjlQN0NDSzN4ZU5yYXVVdzg2M05mNWtrWmVDV2NuYWs4bnU3OXJtbUM2Ni1tNGhacEFCVUJyNnl1cHllaGtLbHF5N1FKOWFoNG9SYmpn?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-17T06:04:00+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "Mexico must beef up money laundering fight, says global finance crime watchdog Reuters",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -1223,17 +1280,6 @@
       ]
     },
     {
-      "title": "EU ambassadors agree to temporarily extend Venezuela sanctions - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxNRF9sc3p2TUxCVTRIZ21LU0VxVmtHYWFfMkYybGYxOVp1OENBX1k0STFJNzZqN2c5UkRaRC16djlQZnlDeFBzaFBPTWxfV1RjWVB6ZUQ1YkZnblNqR3FPbUcyTUEzUlM0Tl85aTFiWmZGa0tORWhwbC1JUzMtbkRxQjQ1TnZDZnAxYzNLS2QwZnYtano2VnpWOTJWZDZDQWxxTTBMM1RnRjgtck9mREpz?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-16T14:15:43+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "EU ambassadors agree to temporarily extend Venezuela sanctions Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "Executive Alignment Is an Advantage Every Organization Should Seek",
       "link": "https://www.corporatecomplianceinsights.com/executive-alignment-advantage-every-organization-should-seek/",
       "source": "Corporate Compliance Insights",
@@ -1264,17 +1310,6 @@
       "summary": "CISA has added 22 new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2022-0342 Zyxel Multiple Firewalls Improper Authentication Vulnerability CVE-2022-26771 Apple Multiple Products Out-of-Bounds Write Vulnerabi...",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Calls grow for more law enforcement as safety concerns sweep NYC - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxNOVRxQVhLckVySWEyLW9vS0NhSm5lclIyY2gwVlc2WDNwZTN1d1ZBVnpkMXBZM1duZGtIamMwd290RTY1SzR2SmhwZ3BndXM1RW9OUGxkOC0wTGZjRjMtWXBUNlJCc3RIRG5uWklVcFdiWkk3QlpyUTJoSUZsc3RCYWxVckd1Wm1NeE9GT25oMTJUS0NYOGdNTU5NNDlDTEZFajBXSERxSm1rczdHX3E1N2NIOHhLamt3NEt0MDNNdWdRMDE3Y3FpOWNtYVlSUnpqaDF2TlRacWFDRnYxVC1kcEdpYzZ6bU0?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-16T07:51:19+00:00",
-      "display_date": "Dec 16, 2026",
-      "summary": "Calls grow for more law enforcement as safety concerns sweep NYC The Australian",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -1958,17 +1993,6 @@
       "date": "2026-12-02T10:01:00+00:00",
       "display_date": "Dec 02, 2026",
       "summary": "A rapid expansion of claims management activity since 2024, fuelled by significantly increased sums of funding and online marketing, has exposed weaknesses in the market. These weaknesses have been exploited through widespread poor practice, undermining effective competition and ...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Simpler rules set to give firms freedom to help people make decisions about their financial lives",
-      "link": "https://www.fca.org.uk/news/press-releases/simpler-rules-set-give-firms-freedom-help-people-make-decisions-about-their-financial-lives",
-      "source": "FCA UK Regulatory News",
-      "date": "2026-12-02T09:36:00+00:00",
-      "display_date": "Dec 02, 2026",
-      "summary": "Updated rules and guidance set out today by the FCA will give firms confidence to offer more help to hundreds of thousands of people. The changes are designed to make it easier for firms to offer limited scope advice on the specific decisions consumers need help with, such as inv...",
       "topics": [
         "Regulatory Change"
       ]
