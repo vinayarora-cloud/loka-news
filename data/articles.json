@@ -1,7 +1,40 @@
 {
-  "last_updated": "December 24, 2026 15:23 UTC",
+  "last_updated": "December 24, 2026 21:00 UTC",
   "total_count": 215,
   "articles": [
+    {
+      "title": "Charter Communications Sues L.A. Lakers Over TV Rights",
+      "link": "https://www.wsj.com/business/media/charter-communications-sues-l-a-lakers-over-tv-rights-6ac73f18?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-24T20:12:00+00:00",
+      "display_date": "Dec 24, 2026",
+      "summary": "The Spectrum SportsNet owner asked a federal judge to rule that it can’t be forced to keep carrying games.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Ford Advises Drivers of Recalled SUVs to Seek Medical Help if Feeling Faint",
+      "link": "https://www.wsj.com/business/autos/ford-advises-drivers-of-recalled-suvs-to-seek-medical-help-if-feeling-faint-57800561?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-24T17:32:00+00:00",
+      "display_date": "Dec 24, 2026",
+      "summary": "The car manufacturer earlier this month recalled at least 704,000 U.S. vehicles over the risk of toxic fumes such as carbon monoxide entering the cabin.",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "When AI Scales, Privacy Has to Evolve: A Leader’s Playbook for Governing Adoption",
+      "link": "https://www.complianceweek.com/scheduled-webcast/when-ai-scales-privacy-has-to-evolve-a-leaders-playbook-for-governing-adoption/",
+      "source": "Compliance Week",
+      "date": "2026-12-24T17:26:30+00:00",
+      "display_date": "Dec 24, 2026",
+      "summary": "AI is reshaping privacy faster than traditional processes can keep up. More tools, data connections, business requests, and AI-enabled threats are putting pressure on teams expected to do more without adding headcount. The post When AI Scales, Privacy Has to Evolve: A Leader’s Pl...",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
     {
       "title": "Cuba’s Private Sector Fears It’s Now a Target of Trump’s Sanctions - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQb3M0cWtDSlg3ZkVjX05BMllEOVRxZl93aV8yTlFjTHNQUHBOMkNsdGtWMkp3c0ttZ05ReldNdFJrWXRKOHlza3hRRWRCRDhXc0w1cTdrMEp0R1JxYU05bGRiYW8yQ25JNF91b2lKSGRZS0NLN2Y5NW5xMmFHYTcwVkgxbXFjbmFLaVg2YnRBMnNjek9WYklaN0o3dFlmVTV5MFg2dmlORHBrT2xjdHJ0MDRKWlJWYWFxTVc2eHduWEU?oc=5",
@@ -257,6 +290,17 @@
       ]
     },
     {
+      "title": "California proposes $2.5 million penalty on Waymo over transporting minors - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXQwVVVHbUg5S1I5NzEwSDhUYkxiSWg3UWVLZWJLVU9sekxxVldXRTN0d3dqN0NCR1ZDY2FLSldlNlZsaE1jODJMbjVQQXo0eFI2V2VGSHBnQzFIaWdEM3dPTWtXZ0ZhaVJzbzR2ekxuZHFuN002STZGSFlQTHJRYmk0ZG1QM0VsMDFJRlhsMzNTR2liRkVrNUNNdnpYMGxndV9USk14U2ZuTHlaM1d1ZjlialdTazM1ZDg4U3N5UQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-23T10:43:26+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "California proposes $2.5 million penalty on Waymo over transporting minors Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "FCA opens investigation into Own Gold Global Limited",
       "link": "https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited",
       "source": "FCA UK Regulatory News",
@@ -276,17 +320,6 @@
       "summary": "Those of us who write about compliance for a living know that the phrases “corporate compliance” and “corporate governance” pass the lips of ordinary people only on the rarest of occasions. This is one of them, thanks to Nvidia and its many challenges. The post Compliance lessons...",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "California proposes $2.5 million penalty on Waymo over transporting minors - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXQwVVVHbUg5S1I5NzEwSDhUYkxiSWg3UWVLZWJLVU9sekxxVldXRTN0d3dqN0NCR1ZDY2FLSldlNlZsaE1jODJMbjVQQXo0eFI2V2VGSHBnQzFIaWdEM3dPTWtXZ0ZhaVJzbzR2ekxuZHFuN002STZGSFlQTHJRYmk0ZG1QM0VsMDFJRlhsMzNTR2liRkVrNUNNdnpYMGxndV9USk14U2ZuTHlaM1d1ZjlialdTazM1ZDg4U3N5UQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-23T05:14:50+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "California proposes $2.5 million penalty on Waymo over transporting minors Reuters",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -362,7 +395,7 @@
       "title": "Japan is testing investors’ tolerance for cyber risk - Financial Times",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVZrMFAtVnR4aEdvSk0yMTE1dmFVOEhWSEVWNERPSEEwM2RxbW5EbG9KcHZhRG5YOW5WV2g2dDh6RHctcW5PN3RmOFQxT1hBU1JHcjlQYzlXTkhPVTcyWkhUa3k1aWxlbXNxRGlrb1gxTVpVZXZLeE9GeXlWOGNEVXpMd24?oc=5",
       "source": "Financial Times",
-      "date": "2026-12-23T00:01:27+00:00",
+      "date": "2026-12-23T00:01:01+00:00",
       "display_date": "Dec 23, 2026",
       "summary": "Japan is testing investors’ tolerance for cyber risk Financial Times",
       "topics": [
@@ -411,17 +444,6 @@
       "summary": "Flávio Bolsonaro Faces Money Laundering Probe Tied to Betting Bloomberg.com",
       "topics": [
         "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "US finalizes policy easing curbs on compounding of unapproved peptides - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPdXFjNWNWNVRLOEhubVZ2blMyVEpXSFhUNGlNU1RqcDYyMmR1djlUVTJfVzdFeGxpRWVaU0x3aGdwRnItTm5CQkJ0V0ZydkVmOG11ZGFld1ZzT3BsR0pVVDlWeFJuS1BYNUphbUNMVzM1M0MyRzh0YWZXcVk3eG94aWJZcm4taWZ0ZVJ5QTZrNG9KQlFudHREbzVxS09IZnlkaW1PYzB4OVJ4eHBxaExLSVkxLXlibHJS?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-22T15:31:51+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "US finalizes policy easing curbs on compounding of unapproved peptides Reuters",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -802,6 +824,17 @@
       ]
     },
     {
+      "title": "Nursing home giant Regis facing $6m Federal Court fine over three resident deaths - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObmxVRVFVeW5sS3J6NlFZZzRtNEhSdmZORzNzMFdUc1FKMkZ6bmdUR2pZUEtBNEttNWtPUDRhWkcyUTlSZi1rX0dwTlBCNkZjNGtjRXFILWtsYjlBWDBXYlR5QXRSY0xTbXRILUlwUWx1Z3l1aGdROGdXRWJGdDVnQUdxX3Q2VkhXMy1ZSzFKXy1zMlNLNjlkb0xFTUlQdXppNUVBaVBHVGRXM0JjZDFrdVAyQ25sNWhHZDlrVVE5bnZLRFU2RGgtbHc5WDA0Q2lpRG9HVFhiWlFsejQtajVwU3h4Y1YwT2NZZXBqaGxvcVFJUjBQQm1v?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-20T05:55:00+00:00",
+      "display_date": "Dec 20, 2026",
+      "summary": "Nursing home giant Regis facing $6m Federal Court fine over three resident deaths The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
       "source": "Reuters",
@@ -819,17 +852,6 @@
       "date": "2026-12-19T07:01:23+00:00",
       "display_date": "Dec 19, 2026",
       "summary": "Learning platform hit with $12m penalty The Australian",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Attacking law enforcement seen as ‘entertainment’ as sickening arrest scene emerges - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYWxld0xQbHdZZVJxMkRSNkJ2R2RYUDdVSUJRM3pNSkR0Y2pNMTNaYmZrTkh2bk9yRlFzaXgzQlN2dXpsRjBSaEt5eTR3RGFFanRVVlpZZm56eHkwV2tKZFZDSVI5RldadndabGl6MkR3OFZBWm1maHRROVJEZEVsUWw5a0VzOVp5WEMyTXFqdE5rWkx3bmlDMEN1a1JVVmFPVlZoYV9aUTdiN2Fsa1VXbEJkdXZ4ZkdkTUxDVU5kenh3aWtGb1piRWs1aHE0Y2lVWkttenZkOUhkd1B0U1NuMldjdWlBSmNWR2ZoZFFsemNya1hkUlhzSEVpSFpudw?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-19T03:53:30+00:00",
-      "display_date": "Dec 19, 2026",
-      "summary": "Attacking law enforcement seen as ‘entertainment’ as sickening arrest scene emerges The Australian",
       "topics": [
         "Enforcement Actions"
       ]
@@ -1067,17 +1089,6 @@
       ]
     },
     {
-      "title": "UK financial regulator investigates eight years of Man City FC’s audits after claims club misled auditors",
-      "link": "https://www.complianceweek.com/accounting-auditing/uk-financial-regulator-investigates-eight-years-of-man-city-fcs-audits-after-claims-club-misled-auditors/",
-      "source": "Compliance Week",
-      "date": "2026-12-17T23:46:12+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "The UK Financial Reporting Council is investigating the audits of Manchester City Football Club, following allegations that the club misled its auditors about sponsorship deals. The post UK financial regulator investigates eight years of Man City FC’s audits after claims club mis...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "Payments firm Block agrees to $964 million US settlement over Cash App - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1oyMkk4TWNFblVRRFRMMFJKTEFFeFZWaHJqRGF6RTV4SFE3aTYwZXVUNzRfUDk0M1k2dUJhVjV6elBVSmUwYkFvZ2NHcEs0NnE1aE9xaHl2NE96cGVncEZGajM4UXBQakJvM0FtampZOXFEbXp4ak40X2sxQVB6WVhsamRvZXVhMFpQeGdOb1ZReVNTdWtCeTBaNm83VDZHY25zdTJVWTg5WTI3YnNwVkZoZlRfS1ZYelo4?oc=5",
       "source": "Reuters",
@@ -1086,17 +1097,6 @@
       "summary": "Payments firm Block agrees to $964 million US settlement over Cash App Reuters",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Cash App owner Block pays nearly $1bn to settle US money laundering probe - Financial Times",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNTlpaZ0k0cXpMYnZKYVB4aUVNSjBwMG9fNnBtek42RGR2VHpJMFpFVTBYaTFzc3NncFdFc0g1WlNlaWQ1WWxzYXgyV0l6eDhLX205MGlvZGhFYmxSbFZQdzA1dVdXYU5VTk9LUmd4a2tET21HcFdwamhIOVpWdnRpc2lNR00?oc=5",
-      "source": "Financial Times",
-      "date": "2026-12-17T20:47:51+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "Cash App owner Block pays nearly $1bn to settle US money laundering probe Financial Times",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
