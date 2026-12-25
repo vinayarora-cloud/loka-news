@@ -1,7 +1,51 @@
 {
-  "last_updated": "December 24, 2026 21:00 UTC",
-  "total_count": 215,
+  "last_updated": "December 25, 2026 04:32 UTC",
+  "total_count": 211,
   "articles": [
+    {
+      "title": "OpenAI reveals why bots went rogue and staged a virtual wedding",
+      "link": "https://www.smh.com.au/business/companies/openai-reveals-why-bots-went-rogue-and-staged-a-virtual-wedding-20261225-p61ora.html?ref=rss&utm_medium=rss&utm_source=rss_business",
+      "source": "The Sydney Morning Herald",
+      "date": "2026-12-25T02:45:00+00:00",
+      "display_date": "Dec 25, 2026",
+      "summary": "The tech giant says an employee modified a powerful experimental tool before an incident in which bots also wrote love letters and poetry to one another.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "TikTok fined $2 billion by EU for failing to mitigate harms caused by addictive features",
+      "link": "https://www.complianceweek.com/regulatory-enforcement/tiktok-fined-2-billion-by-eu-for-failing-to-mitigate-harms-caused-by-addictive-features/",
+      "source": "Compliance Week",
+      "date": "2026-12-25T01:55:48+00:00",
+      "display_date": "Dec 25, 2026",
+      "summary": "The EU has fined TikTok €1.91 billionfor failing to comply with the Digital Services Act. The post TikTok fined $2 billion by EU for failing to mitigate harms caused by addictive features appeared first on Compliance Week .",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "How compliance teams can avoid using unverified AI outputs",
+      "link": "https://www.complianceweek.com/risk-management/how-compliance-teams-can-avoid-using-unverified-ai-outputs/",
+      "source": "Compliance Week",
+      "date": "2026-12-25T01:52:53+00:00",
+      "display_date": "Dec 25, 2026",
+      "summary": "Unchecked AI output has become far more common than most organizations would like to admit, but the problem can be even worse when compliance and other assurance functions fail to verify the AI outputs they use. The post How compliance teams can avoid using unverified AI outputs ...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "US judge blocks Trump policy that removed migrant detainees' location data - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOZUZXaGoxYlprWklyMTNqUWRKWnJSVVVoSVVNQVJrQTNnTFZZVEFfczVGWGxMemIxcEUxZGgzNTNnNWZ0MFhQNkEwYm1sa1V3djV0bkVSYzlvNEtzRTFrWHc5cnh2WVVFZFRDOWhIeVVQdVR6ZTdiV2FkT0hWZU5tY1NFU3Rnb1FEemZxTmFRcGRjNUxvNE9wUW02VjNlSDRzT1VacE8yQ0xmQS1VMFB3M3RnalhfYlVFb1V5Y1dqVmxVOGxl?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-24T20:44:47+00:00",
+      "display_date": "Dec 24, 2026",
+      "summary": "US judge blocks Trump policy that removed migrant detainees' location data Reuters",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
     {
       "title": "Charter Communications Sues L.A. Lakers Over TV Rights",
       "link": "https://www.wsj.com/business/media/charter-communications-sues-l-a-lakers-over-tv-rights-6ac73f18?mod=pls_whats_news_us_business_f",
@@ -77,28 +121,6 @@
       "summary": "A taxi driver in a Riverland crash that killed him and a passenger fell asleep with passengers in the vehicle three months before the deadly incident, an inquest has heard.",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-24T04:27:51+00:00",
-      "display_date": "Dec 24, 2026",
-      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg.com",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "China launches maritime enforcement east of Taiwan - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOUF93cjFqNkFXN1JKODRTYkg2QUgyWkNqR0dFMFY4NjYtNGp1S212SkVHYVBsSFlOS0tsLWxsazYzbzVnazF1VVdoWFV0WE5iSkdPeFRBTlZianYtdk51UHZWUkZxdkZzR0puQ29RSWVmYnEtTHV4SEEzSHZfSWtVblhhcGpXRVlDVjdHZ1o5Mlk5SkwxUWEycFJFbw?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-24T02:13:57+00:00",
-      "display_date": "Dec 24, 2026",
-      "summary": "China launches maritime enforcement east of Taiwan Reuters",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -201,6 +223,17 @@
       ]
     },
     {
+      "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-23T17:00:23+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Tesla sued over fatal 2025 crash tied to driver-assistance technology Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "Compliance Jobs Report: Dec. 23",
       "link": "https://www.radicalcompliance.com/2026/12/23/compliance-jobs-report-dec-23-3/",
       "source": "Radical Compliance",
@@ -223,17 +256,6 @@
       ]
     },
     {
-      "title": "Meta smart glasses could face Dutch ban over privacy backlash - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-23T14:01:35+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "Meta smart glasses could face Dutch ban over privacy backlash Reuters",
-      "topics": [
-        "Data Privacy"
-      ]
-    },
-    {
       "title": "Smart glasses face growing global privacy pushback - Reuters",
       "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaG9GaDU1NjBVbUg1TXM4STZnbE9LRkJZb05SWUpFelNUZUFMcS1TdkxEbWE4OU1CQUh6V1FsTlJyZnRzSUE3cWZHMzQwMFJKaC1wTHpmRDhPV3BwSDhwZWd0enVRZXFxNWRpTEVGVDY0OXZOaG91ME9RSEZOSUxfdVJwMDluVDYyOGxPQ3NPQ2RiNUFocmFR?oc=5",
       "source": "Reuters",
@@ -242,6 +264,17 @@
       "summary": "Smart glasses face growing global privacy pushback Reuters",
       "topics": [
         "Data Privacy"
+      ]
+    },
+    {
+      "title": "Nigeria's Dangote refinery reviews steps to meet new 10% free float rule - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbWF0NUQzMjVURm1ucEFIeUk4anhmMmRFc2dVZXJBSlN0Mkg3bG11RWYtNUcybnZ4QWExZjJyaGEzcE1uQWpwUmtNSkI1T0FWSFpyX2poZkNPU1VxY2tjNnhMVGNyUWFZUEwySEkxVlg0aExtQUtWZE5ybjFzcUItWGU0cWJFb2RXVjF4WEtILXRPMWVhVVZEMnl5WVJ3NlR0WVhiOUF6TTQxSmxrU092SGRVRG84RHl2R1hR?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-23T12:56:09+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Nigeria's Dangote refinery reviews steps to meet new 10% free float rule Reuters",
+      "topics": [
+        "Regulatory Change"
       ]
     },
     {
@@ -290,17 +323,6 @@
       ]
     },
     {
-      "title": "California proposes $2.5 million penalty on Waymo over transporting minors - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXQwVVVHbUg5S1I5NzEwSDhUYkxiSWg3UWVLZWJLVU9sekxxVldXRTN0d3dqN0NCR1ZDY2FLSldlNlZsaE1jODJMbjVQQXo0eFI2V2VGSHBnQzFIaWdEM3dPTWtXZ0ZhaVJzbzR2ekxuZHFuN002STZGSFlQTHJRYmk0ZG1QM0VsMDFJRlhsMzNTR2liRkVrNUNNdnpYMGxndV9USk14U2ZuTHlaM1d1ZjlialdTazM1ZDg4U3N5UQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-23T10:43:26+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "California proposes $2.5 million penalty on Waymo over transporting minors Reuters",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "FCA opens investigation into Own Gold Global Limited",
       "link": "https://www.fca.org.uk/news/press-releases/fca-opens-investigation-own-gold-global-limited",
       "source": "FCA UK Regulatory News",
@@ -320,6 +342,28 @@
       "summary": "Those of us who write about compliance for a living know that the phrases “corporate compliance” and “corporate governance” pass the lips of ordinary people only on the rarest of occasions. This is one of them, thanks to Nvidia and its many challenges. The post Compliance lessons...",
       "topics": [
         "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-23T08:00:00+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg.com",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "California proposes $2.5 million penalty on Waymo over transporting minors - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQLXQwVVVHbUg5S1I5NzEwSDhUYkxiSWg3UWVLZWJLVU9sekxxVldXRTN0d3dqN0NCR1ZDY2FLSldlNlZsaE1jODJMbjVQQXo0eFI2V2VGSHBnQzFIaWdEM3dPTWtXZ0ZhaVJzbzR2ekxuZHFuN002STZGSFlQTHJRYmk0ZG1QM0VsMDFJRlhsMzNTR2liRkVrNUNNdnpYMGxndV9USk14U2ZuTHlaM1d1ZjlialdTazM1ZDg4U3N5UQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-23T05:14:50+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "California proposes $2.5 million penalty on Waymo over transporting minors Reuters",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -395,7 +439,7 @@
       "title": "Japan is testing investors’ tolerance for cyber risk - Financial Times",
       "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPQVZrMFAtVnR4aEdvSk0yMTE1dmFVOEhWSEVWNERPSEEwM2RxbW5EbG9KcHZhRG5YOW5WV2g2dDh6RHctcW5PN3RmOFQxT1hBU1JHcjlQYzlXTkhPVTcyWkhUa3k1aWxlbXNxRGlrb1gxTVpVZXZLeE9GeXlWOGNEVXpMd24?oc=5",
       "source": "Financial Times",
-      "date": "2026-12-23T00:01:01+00:00",
+      "date": "2026-12-23T00:01:27+00:00",
       "display_date": "Dec 23, 2026",
       "summary": "Japan is testing investors’ tolerance for cyber risk Financial Times",
       "topics": [
@@ -824,17 +868,6 @@
       ]
     },
     {
-      "title": "Nursing home giant Regis facing $6m Federal Court fine over three resident deaths - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObmxVRVFVeW5sS3J6NlFZZzRtNEhSdmZORzNzMFdUc1FKMkZ6bmdUR2pZUEtBNEttNWtPUDRhWkcyUTlSZi1rX0dwTlBCNkZjNGtjRXFILWtsYjlBWDBXYlR5QXRSY0xTbXRILUlwUWx1Z3l1aGdROGdXRWJGdDVnQUdxX3Q2VkhXMy1ZSzFKXy1zMlNLNjlkb0xFTUlQdXppNUVBaVBHVGRXM0JjZDFrdVAyQ25sNWhHZDlrVVE5bnZLRFU2RGgtbHc5WDA0Q2lpRG9HVFhiWlFsejQtajVwU3h4Y1YwT2NZZXBqaGxvcVFJUjBQQm1v?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-20T05:55:00+00:00",
-      "display_date": "Dec 20, 2026",
-      "summary": "Nursing home giant Regis facing $6m Federal Court fine over three resident deaths The Australian",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
       "source": "Reuters",
@@ -846,12 +879,12 @@
       ]
     },
     {
-      "title": "Learning platform hit with $12m penalty - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQnVKVGR4SVRoMG9MYVJyV2E1aHRpUXdZTHJnbDRBUGlYaE9TTjNTbXg3VHcwTVU4bHh4NVpXRElwMnIwQy1sNjMtNFNKaDE3QjVDdzN6Z1lGekxCYVFGcVNBNDZNR05udUtjUkRwMjhGbGRsM3RoRXJUN0d3bEZkaG9TQ2hIc016WklXSS1zT0JFUnZIbHcyZXpsclRUWlJGY256UnhwdW1EamJNZndtVjROY1pfX0NncktGWFNpa2NDajM2LXBpNDJ4ZDJ3dm9EanA4YWdNTlVMUGNTeTVVdURBVWdPTXlpakc1bnNwcXJGTl9Ua0Fr?oc=5",
+      "title": "Attacking law enforcement seen as ‘entertainment’ as sickening arrest scene emerges - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYWxld0xQbHdZZVJxMkRSNkJ2R2RYUDdVSUJRM3pNSkR0Y2pNMTNaYmZrTkh2bk9yRlFzaXgzQlN2dXpsRjBSaEt5eTR3RGFFanRVVlpZZm56eHkwV2tKZFZDSVI5RldadndabGl6MkR3OFZBWm1maHRROVJEZEVsUWw5a0VzOVp5WEMyTXFqdE5rWkx3bmlDMEN1a1JVVmFPVlZoYV9aUTdiN2Fsa1VXbEJkdXZ4ZkdkTUxDVU5kenh3aWtGb1piRWs1aHE0Y2lVWkttenZkOUhkd1B0U1NuMldjdWlBSmNWR2ZoZFFsemNya1hkUlhzSEVpSFpudw?oc=5",
       "source": "The Australian",
-      "date": "2026-12-19T07:01:23+00:00",
+      "date": "2026-12-19T03:53:30+00:00",
       "display_date": "Dec 19, 2026",
-      "summary": "Learning platform hit with $12m penalty The Australian",
+      "summary": "Attacking law enforcement seen as ‘entertainment’ as sickening arrest scene emerges The Australian",
       "topics": [
         "Enforcement Actions"
       ]
@@ -876,17 +909,6 @@
       "summary": "Kalshi will pay the state of Michigan $150,000 to compensate it for investigation costs and for bringing its contempt motion. The state’s lawsuit against Kalshi continues, however. The post Kalshi to pay Michigan $150,000 to settle contempt motion appeared first on Compliance Wee...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Effective AML and CFT require risk-based processes, not box-ticking compliance, says FATF",
-      "link": "https://www.complianceweek.com/aml/effective-aml-and-cft-require-risk-based-processes-not-box-ticking-compliance-says-fatf/",
-      "source": "Compliance Week",
-      "date": "2026-12-18T21:40:35+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "The Financial Action Task Force has called on all jurisdictions to move beyond “process-driven compliance” to combat global financial crime risks. It is urging companies, governments and regulators to prioritize measures that deliver meaningful risk mitigation and stronger outcom...",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -968,17 +990,6 @@
       ]
     },
     {
-      "title": "Water polo-Russia thrown out of women's World Cup event after EU sanctions - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPWGRZNGR6V3dDSFlGWndIdGZHUnBzRFhTSEtCY0s2dDBLcFR3VGtRRVJHem11WGxXZFFsQ3ZUVFktUjIwT2loY3llMHAzVWlGUld5V3BwRUc0OFZDekNNSlBBRkJ3UXEzQkFxM05DbjVDNms5RTVLMXFDS0pobXd1RDlPX1NQWlNtX2NtSmExNnVxY3M4a0tMZlVPSEJLNDBhRUtrZnZpLXhnSlhpb3JyMGNHRQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-18T13:22:47+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "Water polo-Russia thrown out of women's World Cup event after EU sanctions Reuters",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "SEC Executive Compensation Disclosure Reform: Key Changes for Public Companies",
       "link": "https://www.corporatecomplianceinsights.com/sec-executive-compensation-disclosure-reform-key-changes-public-companies/",
       "source": "Corporate Compliance Insights",
@@ -1023,17 +1034,6 @@
       ]
     },
     {
-      "title": "Saudi E-Commerce Firm Eyes IPO Despite War and Regulatory Shifts - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdS1qaDB3QkVKUHUzMjhTUzJsbEF1TFJTVEdKSWFOdTVLWGRmNDBWWkpVeVlHbjk2X2IwNlNEdy02aVNkWVk3QzNnN0Q1SEExd1A5RnRET0dwT1hkNzhIODR3d245MWZkZDAyTlNqLV9laHZyZ1oxSzdhVFgxU0g1ZF8xdTF2WnpfOTk5QkhOV1FteXFZTUs0YU4tSFZaX05HWHkzUW5yZ3hUd0pJcE8zTHgycG5KZw?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-18T10:31:35+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "Saudi E-Commerce Firm Eyes IPO Despite War and Regulatory Shifts Bloomberg.com",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "FCA acts to support consumers affected by invalid latent defects insurance",
       "link": "https://www.fca.org.uk/news/statements/fca-acts-support-consumers-affected-invalid-latent-defects-insurance",
       "source": "FCA UK Regulatory News",
@@ -1045,17 +1045,6 @@
       ]
     },
     {
-      "title": "Racura clears ethics hurdle for AML trial - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMiogJBVV95cUxObG82ZkZ1bDNTMmhjQkgtcnl5Y2I4ZHUweUM4d3d4QnZ2UkZDZWVpLTk3Qm03M3lBZUlQUkRQeVB0alNzdEVkMC1JOGZVOFkxZ0p0RVFQQ2YwWjBPM3hvWHUzdWZKekxLRy1IRVFfYzZLU1RBOVB4UWtKV0dPRm9YWXAtdF9aeGwyRGRoS2R6Yl9aX2EtRHRJd3VjUzdSOTJPejJSWGtaSTVYQW9jZ2RCRUJxSXFCVUhSN2M4U2xRQkxORFNrUTdMTHBSbmFTTEZUMHlXeWF4X0o4dG9ON3p5WmhJV2hMOTIxNHk4Vm4yQ1NkMTN5VF94Q1M1eFlqZkI1d0RaRW1CbjRjTGNLU2c3QzdHWHF5Q2pYMjBRVzVMNVpSUQ?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-18T04:23:00+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "Racura clears ethics hurdle for AML trial The Australian",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
       "title": "Live Webinar: How Do You Know What You Don’t Know About AI?",
       "link": "https://www.corporatecomplianceinsights.com/how-do-you-know-what-you-dont-know-about-ai/",
       "source": "Corporate Compliance Insights",
@@ -1064,39 +1053,6 @@
       "summary": "The post Live Webinar: How Do You Know What You Don’t Know About AI? appeared first on Corporate Compliance Insights .",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Federal Court blasts AusSuper over ‘corporate governance by inertia’ - AFR",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUk9ZdzRQWlk5ZmViWi1ZdHFQZW9xTm1jSVpqQjJ0RWY0ZjB2aEQwSmpoVXY4VTFGYXJVU3VvUTRZai0xY3NFRDRFbjIxbXg2YzM2MnNMRTVkZzRJR2llZkx4VlIzZE9TS0RqUmYxQmlBaWtwTkZLdXNMQVlHTFVyNXdYMHlqVTRhSTU2TTFoUVg4YUdvTlNJYVN5QzZ5ekh0amZUbFZvelpmaGhTX1lMS0M4M1BFV1J2M0hCZmVWWEY?oc=5",
-      "source": "AFR",
-      "date": "2026-12-18T02:46:00+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "Federal Court blasts AusSuper over ‘corporate governance by inertia’ AFR",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "The rising fraud threat behind timeshares",
-      "link": "https://www.complianceweek.com/best-practices/the-rising-fraud-threat-behind-timeshares/",
-      "source": "Compliance Week",
-      "date": "2026-12-18T00:13:01+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "How organized crime groups are using fraud schemes to gain revenue and create new risks for financial institutions. The post The rising fraud threat behind timeshares appeared first on Compliance Week .",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Payments firm Block agrees to $964 million US settlement over Cash App - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPb1oyMkk4TWNFblVRRFRMMFJKTEFFeFZWaHJqRGF6RTV4SFE3aTYwZXVUNzRfUDk0M1k2dUJhVjV6elBVSmUwYkFvZ2NHcEs0NnE1aE9xaHl2NE96cGVncEZGajM4UXBQakJvM0FtampZOXFEbXp4ak40X2sxQVB6WVhsamRvZXVhMFpQeGdOb1ZReVNTdWtCeTBaNm83VDZHY25zdTJVWTg5WTI3YnNwVkZoZlRfS1ZYelo4?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-17T22:32:47+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "Payments firm Block agrees to $964 million US settlement over Cash App Reuters",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
