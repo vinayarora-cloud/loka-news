@@ -1,7 +1,18 @@
 {
-  "last_updated": "December 25, 2026 15:27 UTC",
-  "total_count": 213,
+  "last_updated": "December 25, 2026 21:05 UTC",
+  "total_count": 212,
   "articles": [
+    {
+      "title": "Retailers look to Boxing Day sales for billion dollar boom after tough year",
+      "link": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-25T19:44:17+00:00",
+      "display_date": "Dec 25, 2026",
+      "summary": "Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
     {
       "title": "OpenAI reveals why bots went rogue and staged a virtual wedding",
       "link": "https://www.smh.com.au/business/companies/openai-reveals-why-bots-went-rogue-and-staged-a-virtual-wedding-20261225-p61ora.html?ref=rss&utm_medium=rss&utm_source=rss_business",
@@ -33,6 +44,17 @@
       "summary": "Unchecked AI output has become far more common than most organizations would like to admit, but the problem can be even worse when compliance and other assurance functions fail to verify the AI outputs they use. The post How compliance teams can avoid using unverified AI outputs ...",
       "topics": [
         "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Albanese’s made a mockery of the cyber crisis with a password farce - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPakpGRklreEZHWnFOR1YxLVZ5Qy1hRXNHUV9QYTJLTWhfTXhuSERmVEg4RW5rZ0xJMlRjazd2b3RIa2NQdk1NWlZHZzl1YVdneFRMN2NjM25nMjZHSGRJancwbHVPNXVxN2VqQW4tRC02U0poQWV4NENxVzBaMGhNajA1dkI1LXZmOUNkQzgyY24xZDBqU2JCekNUSmtTbWJDclVOdm14cU9xc1M0TzdOS241MEZGUEFMLUhUNVBkS3NNaGp3VFBMM1VndWY3ejVhZTM5NjM1Y2t0ZXFQQnlEM0lVR3BoT0ZCWjA3eS1rbi1iWWFDYUR0b2hnOGktTFIwUmc?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-24T21:35:13+00:00",
+      "display_date": "Dec 24, 2026",
+      "summary": "Albanese’s made a mockery of the cyber crisis with a password farce The Australian",
+      "topics": [
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -384,17 +406,6 @@
       "date": "2026-12-23T04:47:00+00:00",
       "display_date": "Dec 23, 2026",
       "summary": "While everyone else fights the cyber war, Canberra takes a break The Australian",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Coles trumpets sales boost as losses mount for Woolworths",
-      "link": "https://www.abc.net.au/news/2026-12-23/coles-sales-boost-as-woolworths-struggles-to-recover/107527820",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-23T04:43:13+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "Supermarket giant Coles says its sales have risen since the debilitating cyber-attack on its major rival Woolworths halted online ordering and crippled distribution and supply chains.",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -951,28 +962,6 @@
       "summary": "The Securities and Exchange Commission today adopted amendments to rescind Rules 611 and 610(e) of Regulation NMS.Rule 611 of Regulation NMS restricted trade-throughs for all national market system stocks. Rule 610(e) contains restrictions on locking and…",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQNjJ3T2FXdTJGcTJBTGE1NlFIaFRDUXVVbWVNdWtKVWRBU18tWGFBWDVPT2t0OHVDcWVoY2d2YnVibllhYXRJeGJSOU1UZ0hhNEh5T0dUWTBEV05ENEN4LU9iYjRpT2R3YTF2MGtWWjRQTnkxWTNJY3RwQ1NQZ3dzU0hMTGZwSU01SGdvTmRRcmhScFlNTDNGRzBRa2VUQU1hSzRkMlUxM1k4bU9PQjBLaTFwX2I?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-18T18:59:40+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "New US Sanctions Target Cuba’s Reliance on Chinese Solar Panels Bloomberg.com",
-      "topics": [
-        "AML & Sanctions"
-      ]
-    },
-    {
-      "title": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNbmJPTjIxWmU2dDI3VzJOV2JURGM1TzZmdWJJVnZPZ1NMWWwxaGYzZm9sb3dDbHNHdTZHTWhhbXpYZmpFVHRMN0lsMXZxTWNRYUQ5NTYwNjdnSlNlOVo0cHBFMjNrNkt5bnQxZDZIbl9JUzFwSjE5NU1lWkJaSWJ1VE9sdmZ1aGZYVUtJNUFHaElrenFITDE1Y0VaeWE3UlBWb0F4Uncta2FXSkQ3RlNDYjdSRTl2MV9ScEQ1WVg2eVJSQ1R3ZjMwUA?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-18T18:11:49+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "US issues Iran-related sanctions targeting petroleum and petrochemical products trade Reuters",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
