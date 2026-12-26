@@ -1,7 +1,18 @@
 {
-  "last_updated": "December 26, 2026 19:54 UTC",
-  "total_count": 205,
+  "last_updated": "December 26, 2026 23:22 UTC",
+  "total_count": 206,
   "articles": [
+    {
+      "title": "Bunnings facial recognition rollout on track despite data breaches",
+      "link": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-26T21:02:18+00:00",
+      "display_date": "Dec 26, 2026",
+      "summary": "Despite recently losing the personal data of 70,000 customers, the hardware giant will continue to push the boundaries of privacy by introducing the technology in its stores from February.",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
     {
       "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
       "link": "https://www.complianceweek.com/regulatory-enforcement/fca-fines-equifax-for-wrongly-sharing-personal-data-with-unauthorized-firm/",
