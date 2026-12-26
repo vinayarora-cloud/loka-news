@@ -1,9 +1,21 @@
 {
-  "last_updated": "December 25, 2026 21:05 UTC",
-  "total_count": 212,
+  "last_updated": "December 26, 2026 04:29 UTC",
+  "total_count": 208,
   "articles": [
     {
-      "title": "Retailers look to Boxing Day sales for billion dollar boom after tough year",
+      "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
+      "link": "https://www.complianceweek.com/regulatory-enforcement/fca-fines-equifax-for-wrongly-sharing-personal-data-with-unauthorized-firm/",
+      "source": "Compliance Week",
+      "date": "2026-12-26T01:06:59+00:00",
+      "display_date": "Dec 26, 2026",
+      "summary": "The UK’s financial watchdog has fined Equifax after the credit reference agency allowed an unregulated overseas firm access to customers’ personal data it had no right to look at. The post FCA fines Equifax for wrongly sharing personal data with unauthorized firm appeared first o...",
+      "topics": [
+        "Enforcement Actions",
+        "Data Privacy"
+      ]
+    },
+    {
+      "title": "Retailers look to Boxing Day sales for a boost after a tough year",
       "link": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
       "source": "ABC News Business (AU)",
       "date": "2026-12-25T19:44:17+00:00",
@@ -47,14 +59,14 @@
       ]
     },
     {
-      "title": "Albanese’s made a mockery of the cyber crisis with a password farce - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPakpGRklreEZHWnFOR1YxLVZ5Qy1hRXNHUV9QYTJLTWhfTXhuSERmVEg4RW5rZ0xJMlRjazd2b3RIa2NQdk1NWlZHZzl1YVdneFRMN2NjM25nMjZHSGRJancwbHVPNXVxN2VqQW4tRC02U0poQWV4NENxVzBaMGhNajA1dkI1LXZmOUNkQzgyY24xZDBqU2JCekNUSmtTbWJDclVOdm14cU9xc1M0TzdOS241MEZGUEFMLUhUNVBkS3NNaGp3VFBMM1VndWY3ejVhZTM5NjM1Y2t0ZXFQQnlEM0lVR3BoT0ZCWjA3eS1rbi1iWWFDYUR0b2hnOGktTFIwUmc?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-24T21:35:13+00:00",
+      "title": "Smart glasses face growing global privacy pushback - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaG9GaDU1NjBVbUg1TXM4STZnbE9LRkJZb05SWUpFelNUZUFMcS1TdkxEbWE4OU1CQUh6V1FsTlJyZnRzSUE3cWZHMzQwMFJKaC1wTHpmRDhPV3BwSDhwZWd0enVRZXFxNWRpTEVGVDY0OXZOaG91ME9RSEZOSUxfdVJwMDluVDYyOGxPQ3NPQ2RiNUFocmFR?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-24T21:07:39+00:00",
       "display_date": "Dec 24, 2026",
-      "summary": "Albanese’s made a mockery of the cyber crisis with a password farce The Australian",
+      "summary": "Smart glasses face growing global privacy pushback Reuters",
       "topics": [
-        "Cybersecurity Risk"
+        "Data Privacy"
       ]
     },
     {
@@ -157,17 +169,6 @@
       ]
     },
     {
-      "title": "Cyber hack response more secret than ‘Santa’s workshop’: Canavan - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNYWo1enZTQUVCVm5UdnF1T3BrZ1ZaSkd3QWpJbk12dUQwdGVtdTlWdGJxRXlwUGI4alhLQ3k5R1ZXVk1Vb29FdGE2bTd1ZWNmaDdUNlRaS3ZlQlVucEgxYmhMNDBBYXZpOHpVNUctcnNMUVRCU1VCVUlRanJqLU5vTkxqMFhMaVZvUEV0WmNTUldUaktDbENZbUdhQkNBZTZWZndzUFRrY0Jpc2U4OXdGYlJ2bllOTFNtMXd3QWNuQVBpT0wxOU4tclBEZnFBZFlOdF9QMzBsZVBEWktaN08zMlJ0bDduOHc5Y0l5LUVUX1BNVUZzS0pOYmxhN2VVZHBMaWFoN3ltQkJydmdlb0VpTHRsVW9VZ09ocUliX3I5MUpNUmZMVnNZNlp3emtpUkw4VTlB?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-24T00:07:38+00:00",
-      "display_date": "Dec 24, 2026",
-      "summary": "Cyber hack response more secret than ‘Santa’s workshop’: Canavan The Australian",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Full AI audits could undermine trust in audit firms and their reports, warns Grant Thornton",
       "link": "https://www.complianceweek.com/accounting-auditing/full-ai-audits-could-undermine-trust-in-audit-firms-and-their-reports-warns-grant-thornton/",
       "source": "Compliance Week",
@@ -187,6 +188,17 @@
       "summary": "US Proposes Rule to Bar Some Imports of Power-Grid Components Bloomberg.com",
       "topics": [
         "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Cyber hack response more secret than ‘Santa’s workshop’: Canavan - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNYWo1enZTQUVCVm5UdnF1T3BrZ1ZaSkd3QWpJbk12dUQwdGVtdTlWdGJxRXlwUGI4alhLQ3k5R1ZXVk1Vb29FdGE2bTd1ZWNmaDdUNlRaS3ZlQlVucEgxYmhMNDBBYXZpOHpVNUctcnNMUVRCU1VCVUlRanJqLU5vTkxqMFhMaVZvUEV0WmNTUldUaktDbENZbUdhQkNBZTZWZndzUFRrY0Jpc2U4OXdGYlJ2bllOTFNtMXd3QWNuQVBpT0wxOU4tclBEZnFBZFlOdF9QMzBsZVBEWktaN08zMlJ0bDduOHc5Y0l5LUVUX1BNVUZzS0pOYmxhN2VVZHBMaWFoN3ltQkJydmdlb0VpTHRsVW9VZ09ocUliX3I5MUpNUmZMVnNZNlp3emtpUkw4VTlB?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-23T21:07:00+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Cyber hack response more secret than ‘Santa’s workshop’: Canavan The Australian",
+      "topics": [
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -256,17 +268,6 @@
       ]
     },
     {
-      "title": "Luxury Toy Cars Turn Toddlers Into Rolling Billboards for Parents",
-      "link": "https://www.wsj.com/cmo-today/luxury-toy-cars-turn-toddlers-into-rolling-billboards-for-parents-3b028515?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-23T15:00:00+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "Plus, missing Pixel 11 deliveries are forcing Google and retailers to walk a tightrope between curbing refund fraud and keeping loyal shoppers happy.",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "Tesla sued over fatal 2025 crash tied to driver-assistance technology - Reuters",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPRlVRZkR0RnAwU0FheHZZRVM5ZVJtdE1OQkthbW14LXNnOG9RVXhuYlBFdkFHa1JIblBvSkFySjJjMGotUDZDVVR1TEJfbDZ4WjBhTGp6WDBrSFZnZkU4ZFhTS3Y3b1loWmNVRXVvLUFrdzUzc2EzTXpDZ2FWaVdFWWViTnBQa0RPQThGSEN2eEdUdXI1RWllU0Q5Q1NOZmY3WkZ6cmNRUERTd2wwUmZQMlVKX1F0NXhETkRV?oc=5",
       "source": "Reuters",
@@ -289,14 +290,14 @@
       ]
     },
     {
-      "title": "Smart glasses face growing global privacy pushback - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQaG9GaDU1NjBVbUg1TXM4STZnbE9LRkJZb05SWUpFelNUZUFMcS1TdkxEbWE4OU1CQUh6V1FsTlJyZnRzSUE3cWZHMzQwMFJKaC1wTHpmRDhPV3BwSDhwZWd0enVRZXFxNWRpTEVGVDY0OXZOaG91ME9RSEZOSUxfdVJwMDluVDYyOGxPQ3NPQ2RiNUFocmFR?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-23T13:59:00+00:00",
+      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg.com",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
+      "source": "Bloomberg.com",
+      "date": "2026-12-23T13:10:05+00:00",
       "display_date": "Dec 23, 2026",
-      "summary": "Smart glasses face growing global privacy pushback Reuters",
+      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg.com",
       "topics": [
-        "Data Privacy"
+        "Regulatory Change"
       ]
     },
     {
@@ -364,17 +365,6 @@
       "summary": "Those of us who write about compliance for a living know that the phrases “corporate compliance” and “corporate governance” pass the lips of ordinary people only on the rarest of occasions. This is one of them, thanks to Nvidia and its many challenges. The post Compliance lessons...",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-23T08:00:00+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg.com",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -467,17 +457,6 @@
       ]
     },
     {
-      "title": "SEC says it charges Broad Street Capital Markets in $68 million fraud scheme - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONUxWWUVTTGo5aXhGbExENDFkOFA1MkVmQzhJLXNqSjNjQS1tR1ZuZkJILUN4empvRWc3dW1nd3VMeDZwUnJQazhjNDdhUWdzbkRLcjBPbUJPQ2xycEluNkZmaWlLR2R5a19BcjZmQzN6Sjk4Ylk1SXg3VmpjejN3X2VNVGVDOWUxQkUzc3ZmelNhWUVHeTZ0c1puZ0NuZmRiMzhLQ0ZfbW5Yby1xV0czVWFDVjI1azFnX3ExdHVLY0I4OGM?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-22T20:53:53+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "SEC says it charges Broad Street Capital Markets in $68 million fraud scheme Reuters",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "Som Seif’s Purpose Violated Securities Law With ESG Statements, Tribunal Finds - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMEsxSUVLVjN1bEZpdEhQVnBJZy1tVVdSeWk0V1BzaDhTeTg5RnYzT0VjYjVHbW1waFp6eW5kUnVlSllJVVJ3U1BSd1AzdHdleVhQSFdiQ0FzVzFLVzVIeGxFNk1NdHhWTWwtTlJWc1J4N1JEeXFLbWFIZXU5NjU2SVU0ZklHM09KSlBFcVg0UnVKYmtPcVNEU054dzVjeWU1NENWOFBOZzhib1k2STRLTw?oc=5",
       "source": "Bloomberg.com",
@@ -508,17 +487,6 @@
       "summary": "The UK’s Financial Conduct Authority has abandoned its embattled motor finance compensation scheme, saying it won’t keep defending it against legal challenges after calculation errors came to light. The post UK financial regulator under fire after calculation errors force it to a...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Flávio Bolsonaro Faces Money Laundering Probe Tied to Betting - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNVHNZMWpoWUxvWndlcVRpbEVDb3Rqc2NGdDBQQk1vYkVxejNkVUFqTEFJMEtvZXRWa05YcExzeFMwWGVNc3NhcmdlVmR4SncwM1luZzlUaFFIdE5vVGoxNXJwTEtTMjN6elZ5Z2dMSHJJZXZFaFl1QTBWbUI3WU8xcGR6WW1Lc2dPNDB2VURRRzlkMkcyZF9XTUkyY0Y1YkdhT0hSRm96T3lBOHpteWVlRlBn?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-22T17:52:55+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "Flávio Bolsonaro Faces Money Laundering Probe Tied to Betting Bloomberg.com",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -910,6 +878,17 @@
       ]
     },
     {
+      "title": "Nursing home giant Regis facing $6m Federal Court fine over three resident deaths - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxObmxVRVFVeW5sS3J6NlFZZzRtNEhSdmZORzNzMFdUc1FKMkZ6bmdUR2pZUEtBNEttNWtPUDRhWkcyUTlSZi1rX0dwTlBCNkZjNGtjRXFILWtsYjlBWDBXYlR5QXRSY0xTbXRILUlwUWx1Z3l1aGdROGdXRWJGdDVnQUdxX3Q2VkhXMy1ZSzFKXy1zMlNLNjlkb0xFTUlQdXppNUVBaVBHVGRXM0JjZDFrdVAyQ25sNWhHZDlrVVE5bnZLRFU2RGgtbHc5WDA0Q2lpRG9HVFhiWlFsejQtajVwU3h4Y1YwT2NZZXBqaGxvcVFJUjBQQm1v?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-20T05:55:00+00:00",
+      "display_date": "Dec 20, 2026",
+      "summary": "Nursing home giant Regis facing $6m Federal Court fine over three resident deaths The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "US Treasury lifts sanctions on six companies and nine tankers - Reuters",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E?oc=5",
       "source": "Reuters",
@@ -921,36 +900,14 @@
       ]
     },
     {
-      "title": "Attacking law enforcement seen as ‘entertainment’ as sickening arrest scene emerges - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxQYWxld0xQbHdZZVJxMkRSNkJ2R2RYUDdVSUJRM3pNSkR0Y2pNMTNaYmZrTkh2bk9yRlFzaXgzQlN2dXpsRjBSaEt5eTR3RGFFanRVVlpZZm56eHkwV2tKZFZDSVI5RldadndabGl6MkR3OFZBWm1maHRROVJEZEVsUWw5a0VzOVp5WEMyTXFqdE5rWkx3bmlDMEN1a1JVVmFPVlZoYV9aUTdiN2Fsa1VXbEJkdXZ4ZkdkTUxDVU5kenh3aWtGb1piRWs1aHE0Y2lVWkttenZkOUhkd1B0U1NuMldjdWlBSmNWR2ZoZFFsemNya1hkUlhzSEVpSFpudw?oc=5",
+      "title": "Learning platform hit with $12m penalty - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi9wFBVV95cUxNQnVKVGR4SVRoMG9MYVJyV2E1aHRpUXdZTHJnbDRBUGlYaE9TTjNTbXg3VHcwTVU4bHh4NVpXRElwMnIwQy1sNjMtNFNKaDE3QjVDdzN6Z1lGekxCYVFGcVNBNDZNR05udUtjUkRwMjhGbGRsM3RoRXJUN0d3bEZkaG9TQ2hIc016WklXSS1zT0JFUnZIbHcyZXpsclRUWlJGY256UnhwdW1EamJNZndtVjROY1pfX0NncktGWFNpa2NDajM2LXBpNDJ4ZDJ3dm9EanA4YWdNTlVMUGNTeTVVdURBVWdPTXlpakc1bnNwcXJGTl9Ua0Fr?oc=5",
       "source": "The Australian",
-      "date": "2026-12-19T03:53:30+00:00",
+      "date": "2026-12-19T06:44:00+00:00",
       "display_date": "Dec 19, 2026",
-      "summary": "Attacking law enforcement seen as ‘entertainment’ as sickening arrest scene emerges The Australian",
+      "summary": "Learning platform hit with $12m penalty The Australian",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Trump administration sued over use of airline passenger data for immigration arrests - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQZGpvQVF1TmlGbzFFbnVDM0hwemJULXl6UUtmWENXZF9sbEQzdjFyNjcwRUNIR1FQdHQ4YzJfX2ZYMFVYMkI1bEdjVVlnR1NHSzFzS3hyX3ZzMTZCdDJTQVZoRm1OZktaQzU5eDhldjlVZFUyRlZrVnc2U2NNdVdkUHcwUDc0WTVkb2RYZldZcnoyR1QxRk5ZNmhVTkJNemNHeFcwZzA2X3hXeEstazdoUVNuY0VNS2xfOEN1UHpKbjlnUjV0d3BneEtn?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-19T01:05:00+00:00",
-      "display_date": "Dec 19, 2026",
-      "summary": "Trump administration sued over use of airline passenger data for immigration arrests Reuters",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Kalshi to pay Michigan $150,000 to settle contempt motion",
-      "link": "https://www.complianceweek.com/regulatory-enforcement/kalshi-to-pay-michigan-150000-to-settle-contempt-motion/",
-      "source": "Compliance Week",
-      "date": "2026-12-18T21:46:38+00:00",
-      "display_date": "Dec 18, 2026",
-      "summary": "Kalshi will pay the state of Michigan $150,000 to compensate it for investigation costs and for bringing its contempt motion. The state’s lawsuit against Kalshi continues, however. The post Kalshi to pay Michigan $150,000 to settle contempt motion appeared first on Compliance Wee...",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
