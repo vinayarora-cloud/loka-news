@@ -1,7 +1,18 @@
 {
-  "last_updated": "December 27, 2026 15:02 UTC",
-  "total_count": 204,
+  "last_updated": "December 27, 2026 20:20 UTC",
+  "total_count": 203,
   "articles": [
+    {
+      "title": "Australia unplugged: Hacking crisis exposes governance collapse - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdzJWRmNBQ2tqTEp3Y1RmdzMzcVNySXByRklhZktNR19Va2dpZDlqMUZ2QjhHbXJuMjdBNXp4RlNMLVkyMUZtTHpQWE1CVnZkOU80UGM5VkxwQnBlSzhPTFE2Z083cUcyS3pVV2V5bmJtM3ludUtOVFdOVURjaEpZeTV0anRXVmJiNEFFUlFoWW11a1BNNXJHd2hXZzhBcE1YWW9LaXQxQk50dFhuaWxURmhvdV9jUUhzZl9RUk1iT1U1aEVCZVJGYU5GdXVwSXZDMk1VNkRwbDlyQmxIbTFtRFo3SUFnUXRLOVFzQ0xhUDY2d0ZrSlNncWUxM0RsaVUxMVE?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-27T18:35:50+00:00",
+      "display_date": "Dec 27, 2026",
+      "summary": "Australia unplugged: Hacking crisis exposes governance collapse The Australian",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
     {
       "title": "Contractor error triggers court data breach in India and New Zealand - The Australian",
       "link": "https://news.google.com/rss/articles/CBMitwJBVV95cUxONlZjcWlNeGVmMmROR1JpVkNIbXFvX2FhQ3E2dTVKRlZwOEtZOWxVNkhCcUpaRndzcDUybzQzN2xSeldjb2tzdm5KM3JIT3IwdlptQ1FSY0ZqZ2NtVlcxMUVyWFlZa3k1UDUzODlsbDJ5NVBOWi03ZE1SdW9kVVJoWXBPMUJRVEtBRUZDc2JYdl9Fd2kxRXU3ZDFFQlczRHBlamotUEpEREFtTVdGelFTQzFlYTJnbGJKVjE1eHltdGw0MXlMUlFkMWV5Y3RMUnVfekw4SEJJOWRTR0x1U21GYkFvM0xidWJodjF5R212NHcxTkdhRzJESWxOdjZKN0FLam0yNmJyQkJTZXdpOHpIQ3lwbktEUjhyREwzbFctdF9zNkJnN2N0ck5oNjY2X3ZfX0tHU2h4aw?oc=5",
@@ -17,7 +28,7 @@
       "title": "‘Record year’: Nine of 10 NDIS fraud convicts jailed as $5.4m in gold, cash and valuables seized - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxPS0NLNmRnX0xNb1VwUktHUklFQWZaZ20tNkh6N3JXVkhlX09IUlJ2VHRKTGRGbzVTWjhudWdtN2w0NEM3M2tWandzVUxicFpzdWFaLTlhS24xbTd1ZzN3YUU3b3Z3UzNfenl2aGFpeVk1V1R3RWVyNE5qWTVENktQVlcxa3QtQ1M1ZTI3TjkzbzRsV0oyZEtRQWFtVmw0Mmpuci1TRnZjenlNNmhzVlpJVTRSRjdPa1pneHZibEVaVG14R281TFl1VEtsenlDOFBUN3BGb0dCWjlpRTljUVJfSFlJRm1VYkJ4NVZ4QXNITHBwMUxKWmRuRDBn?oc=5",
       "source": "The Australian",
-      "date": "2026-12-27T04:06:19+00:00",
+      "date": "2026-12-27T04:06:26+00:00",
       "display_date": "Dec 27, 2026",
       "summary": "‘Record year’: Nine of 10 NDIS fraud convicts jailed as $5.4m in gold, cash and valuables seized The Australian",
       "topics": [
@@ -345,17 +356,6 @@
       ]
     },
     {
-      "title": "Nigeria's Dangote refinery reviews steps to meet new 10% free float rule - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQbWF0NUQzMjVURm1ucEFIeUk4anhmMmRFc2dVZXJBSlN0Mkg3bG11RWYtNUcybnZ4QWExZjJyaGEzcE1uQWpwUmtNSkI1T0FWSFpyX2poZkNPU1VxY2tjNnhMVGNyUWFZUEwySEkxVlg0aExtQUtWZE5ybjFzcUItWGU0cWJFb2RXVjF4WEtILXRPMWVhVVZEMnl5WVJ3NlR0WVhiOUF6TTQxSmxrU092SGRVRG84RHl2R1hR?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-23T12:56:09+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "Nigeria's Dangote refinery reviews steps to meet new 10% free float rule Reuters",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "India Releases “Adaptation First” Climate Finance Taxonomy Framework",
       "link": "https://www.esgtoday.com/india-releases-adaptation-first-climate-finance-taxonomy-framework/?utm_source=rss&utm_medium=rss&utm_campaign=india-releases-adaptation-first-climate-finance-taxonomy-framework",
       "source": "ESG Today",
@@ -454,17 +454,6 @@
       "summary": "Australia's securities regulator to suspend online services until January 4 Reuters",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "23 December 2026 ASX Market Announcement Office Via: Online lodgement ASIC Form 484 - AFR",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxQUXBjOWstZU1fYy1xNElMNnFGcktXa0UzcFRZbW82MUtUSXBzMFJOWldJMDlwaUtlaU1NVTAzcEl0T1hsVEcxTVRBRkFZQ2FuZ2NXZGxvRnhvMDlrS2wzTGVHeWNrZFlZUUQzYlJ3RFFVeGozSjVmc0pUVmNRaENCUk1pZ25obnJHWEJMcmxLdw?oc=5",
-      "source": "AFR",
-      "date": "2026-12-23T01:26:11+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "23 December 2026 ASX Market Announcement Office Via: Online lodgement ASIC Form 484 AFR",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
