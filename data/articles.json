@@ -1,7 +1,62 @@
 {
-  "last_updated": "December 28, 2026 18:30 UTC",
-  "total_count": 198,
+  "last_updated": "December 29, 2026 02:44 UTC",
+  "total_count": 196,
   "articles": [
+    {
+      "title": "Enron’s legacy 25 years later",
+      "link": "https://www.complianceweek.com/accounting-auditing/enrons-legacy-25-years-later/",
+      "source": "Compliance Week",
+      "date": "2026-12-29T00:39:05+00:00",
+      "display_date": "Dec 29, 2026",
+      "summary": "Enron’s 2001 collapse exposed the dangers of unchecked boardroom power. The reforms that followed have mostly improved corporate governance, though not everything has gone to plan. The post Enron’s legacy 25 years later appeared first on Compliance Week .",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-28T23:42:23+00:00",
+      "display_date": "Dec 28, 2026",
+      "summary": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "US judge closes Musk, Tesla fund created through SEC settlement - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWxnWXVwQTJMRUtvV2VleU9vaGtPSTRPMGNDNFdWRXROcHI5NHhUenQ4V0NLTWs0Ql8wX3dlUVpTNmd0TEphSkRYRW82TmFsZjloTnJyeEdQU1RBT2kzYXk1WE9ncnRZOVl3Z2ZuNFBKLVk0aXA3amtNbkhrRDZ4RzF5YVlhX25FWkJXS1lBSmppdWZ6UkMxWlJ0YWlkdWJHcE42UnV2X2FxTmItckNpQjhacTdjUQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-28T23:34:34+00:00",
+      "display_date": "Dec 28, 2026",
+      "summary": "US judge closes Musk, Tesla fund created through SEC settlement Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "New York DFS Sounds Off on MFA Controls",
+      "link": "https://www.radicalcompliance.com/2026/12/28/new-york-dfs-sounds-off-on-mfa-controls/",
+      "source": "Radical Compliance",
+      "date": "2026-12-28T19:38:29+00:00",
+      "display_date": "Dec 28, 2026",
+      "summary": "Data security will be a huge compliance and risk management mess in 2027, and one crucial control to combat that threat will be multi-factor authentication. So perhaps it’s fitting that here at the end of 2026 regulators in New York just gave the GRC community a reminder of what ...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQmFqMHNscUpBTUpFNUc3alRucnRfeDc5R3FNUVEzWElEdzlETEh1U0c4elo4Uk1nN1hWUHB3SnhlRFhuRUpFbm1Idk1uUkNUbl9EX3hMd3p2elRUX0pJRlZGMFdjNktBdldFR3NSRWI3MjhfbVF0OXhRUG5tWF9wOENKdXRtc0ZxNGhEc1VtYU1vay03WnBhX21Cc0RScHNyOGk2N0dSd1VWQ0tDZENuS2JrWmJqQQ?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-12-28T17:42:15+00:00",
+      "display_date": "Dec 28, 2026",
+      "summary": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities Bloomberg",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
     {
       "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says - Reuters",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
@@ -25,25 +80,25 @@
       ]
     },
     {
-      "title": "Standard Chartered Online Banking Hit by Outages Across Asia - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMXM3bXdUVWw2N0xISUZ2RG13dFVna3B0TmN0RUFvX1VnZDFzU2Fmck5MOE1WV0pOd1RQdTRyT2taZDkyTVZ6MXVTS3JoQjFoSUdEbTl3V3czX2lMcUJmdWlXcG9GMEpLSXlEQUlUMnQ3RHU3MGItX1dqOVlWTGNNeHQ4b19LSExoOVVWYkNlc3Y2dlA5VU9LZHRZdFFhS2ctcEdDcC1aZ3RRZjRDbmJ5Yg?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-28T13:08:25+00:00",
+      "title": "Israel to reassess natural gas export policy as local AI energy needs grow - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGQ0VlFUZFRENWFrQmRkUHlkWF9CVk91cjdpb0g0Wi1PNUxNRkxFbEJCLWtOMnlTMWZnN0ZNRE1qQkMxVC0xS29ZcXRhdzdURkY1RzFkMFpvYWp2TVJaY2haR0FkbzF4UndDLUtialowbVpIQ0pKcVRpYlNyVWktUWRycnVEU19vVGcyOG9BZmVrT2J0UVpXbzRXOG1ySGNOVnZPYWs4cnNmWkVwbGRac0Q1ejVSWWh4UHJjZQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-28T12:33:07+00:00",
       "display_date": "Dec 28, 2026",
-      "summary": "Standard Chartered Online Banking Hit by Outages Across Asia Bloomberg.com",
+      "summary": "Israel to reassess natural gas export policy as local AI energy needs grow Reuters",
       "topics": [
         "Regulatory Change"
       ]
     },
     {
-      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-28T11:22:35+00:00",
+      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/28/cisa-adds-three-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-28T12:00:00+00:00",
       "display_date": "Dec 28, 2026",
-      "summary": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
+      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-139968 Six Apart Movable Type Code Injection Vulnerability CVE-2026-152654 SonicWall SMA1000 Appliances Authentication Bypass Using a...",
       "topics": [
-        "AML & Sanctions"
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -58,17 +113,6 @@
       ]
     },
     {
-      "title": "Australia unplugged: Hacking crisis exposes governance collapse - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdzJWRmNBQ2tqTEp3Y1RmdzMzcVNySXByRklhZktNR19Va2dpZDlqMUZ2QjhHbXJuMjdBNXp4RlNMLVkyMUZtTHpQWE1CVnZkOU80UGM5VkxwQnBlSzhPTFE2Z083cUcyS3pVV2V5bmJtM3ludUtOVFdOVURjaEpZeTV0anRXVmJiNEFFUlFoWW11a1BNNXJHd2hXZzhBcE1YWW9LaXQxQk50dFhuaWxURmhvdV9jUUhzZl9RUk1iT1U1aEVCZVJGYU5GdXVwSXZDMk1VNkRwbDlyQmxIbTFtRFo3SUFnUXRLOVFzQ0xhUDY2d0ZrSlNncWUxM0RsaVUxMVE?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-28T08:40:10+00:00",
-      "display_date": "Dec 28, 2026",
-      "summary": "Australia unplugged: Hacking crisis exposes governance collapse The Australian",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
       "link": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=pls_whats_news_us_business_f",
       "source": "Wall Street Journal",
@@ -80,12 +124,12 @@
       ]
     },
     {
-      "title": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush - Bloomberg.com",
+      "title": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSWVHVGhNRHZnS0s2b0N4Unk4SVNKVlBPaHY4OHRRSHhqMm15TDhmbGt6aHZDMUdMaVo4ODdRTFVDbTZrWUhaaHhFS1Bla1BLdUVDVWZOM0I5ckhwNzV2aTlJMi1WUjZETkx2VURqTkd1X3B5SFVzYnJ5ZGVFcDRiX1pNZEdpRkpIMlRNdUVtdVgzTWZJV0JxaHczeFJGd0pvWW1hX3BwN0FXcXZR?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-28T04:01:00+00:00",
       "display_date": "Dec 28, 2026",
-      "summary": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush Bloomberg.com",
+      "summary": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush Bloomberg",
       "topics": [
         "Operational & Enterprise Risk"
       ]
@@ -99,6 +143,17 @@
       "summary": "While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.",
       "topics": [
         "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Australia unplugged: Hacking crisis exposes governance collapse - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOdzJWRmNBQ2tqTEp3Y1RmdzMzcVNySXByRklhZktNR19Va2dpZDlqMUZ2QjhHbXJuMjdBNXp4RlNMLVkyMUZtTHpQWE1CVnZkOU80UGM5VkxwQnBlSzhPTFE2Z083cUcyS3pVV2V5bmJtM3ludUtOVFdOVURjaEpZeTV0anRXVmJiNEFFUlFoWW11a1BNNXJHd2hXZzhBcE1YWW9LaXQxQk50dFhuaWxURmhvdV9jUUhzZl9RUk1iT1U1aEVCZVJGYU5GdXVwSXZDMk1VNkRwbDlyQmxIbTFtRFo3SUFnUXRLOVFzQ0xhUDY2d0ZrSlNncWUxM0RsaVUxMVE?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-27T21:29:00+00:00",
+      "display_date": "Dec 27, 2026",
+      "summary": "Australia unplugged: Hacking crisis exposes governance collapse The Australian",
+      "topics": [
+        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -378,12 +433,23 @@
       ]
     },
     {
-      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg.com",
+      "title": "Meta smart glasses could face Dutch ban over privacy backlash - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-23T14:01:35+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Meta smart glasses could face Dutch ban over privacy backlash Reuters",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
+    {
+      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-23T13:10:05+00:00",
       "display_date": "Dec 23, 2026",
-      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg.com",
+      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -496,17 +562,6 @@
       "date": "2026-12-22T23:11:00+00:00",
       "display_date": "Dec 22, 2026",
       "summary": "Coles wins ACCC court battle to open second Kalgoorlie supermarket The Australian",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "SEC says it charges Broad Street Capital Markets in $68 million fraud scheme - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxONUxWWUVTTGo5aXhGbExENDFkOFA1MkVmQzhJLXNqSjNjQS1tR1ZuZkJILUN4empvRWc3dW1nd3VMeDZwUnJQazhjNDdhUWdzbkRLcjBPbUJPQ2xycEluNkZmaWlLR2R5a19BcjZmQzN6Sjk4Ylk1SXg3VmpjejN3X2VNVGVDOWUxQkUzc3ZmelNhWUVHeTZ0c1puZ0NuZmRiMzhLQ0ZfbW5Yby1xV0czVWFDVjI1azFnX3ExdHVLY0I4OGM?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-22T20:53:53+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "SEC says it charges Broad Street Capital Markets in $68 million fraud scheme Reuters",
       "topics": [
         "Enforcement Actions"
       ]
@@ -633,12 +688,12 @@
       ]
     },
     {
-      "title": "TD Faces Regulatory Block on Capital Relief for Data-Center SRT - Bloomberg.com",
+      "title": "TD Faces Regulatory Block on Capital Relief for Data-Center SRT - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcFNyODZyOWNMdTVJX2ZERDdieHFnRGJGakpCMjJqeVNRV090Q2RHcWM3TVYzbUFrckU4YVlwWE1WU2EyWDh2MW0taDFKZkVGd1dfb3hPSDZPNHlRNzBWLVNuUXk2OVlxMV83LVlmU2tBZ2R2ekdPRG5ZUzhjZ0M1dVpETTZzQnlQNVFPZHlJTUVjaG56djRvaUtTLUo4UFBsRjA5U2dQb0NrX1I1OGtVWUlsdTI?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-22T11:05:28+00:00",
       "display_date": "Dec 22, 2026",
-      "summary": "TD Faces Regulatory Block on Capital Relief for Data-Center SRT Bloomberg.com",
+      "summary": "TD Faces Regulatory Block on Capital Relief for Data-Center SRT Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -677,17 +732,6 @@
       ]
     },
     {
-      "title": "Surge in AI-driven hacks puts cyber insurers on the defensive - AFR",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxPakdQbUlYVlZ4MXBJNUhON1hBelZxbWV4a292d3dhUWFBWHUxdnF2NHA5SnZIeVREdXd1cTJHR25oU3E5UTZwd2RYYWRCNXN0ejdqS1Y2bHVkVi1PZktqSktwQ3BXX0h6cjRVVTN2Z3N1OHpfT2JfeG5YU1RpTjB1NE9zYm1uS3lJVzV4X0JrSzhndDlPLWZkNkpRSjNuQlpCSlJSS01MTF9BWGlj?oc=5",
-      "source": "AFR",
-      "date": "2026-12-22T01:55:00+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "Surge in AI-driven hacks puts cyber insurers on the defensive AFR",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "North American internal audit priorities will shift in 2027 as AI takes on more compliance testing",
       "link": "https://www.complianceweek.com/accounting-auditing/north-american-internal-audit-priorities-will-shift-in-2027-as-ai-takes-on-more-compliance-testing/",
       "source": "Compliance Week",
@@ -696,17 +740,6 @@
       "summary": "Cybersecurity and AI-driven digital disruption will dominate the key risks for North American organizations in 2027. The post North American internal audit priorities will shift in 2027 as AI takes on more compliance testing appeared first on Compliance Week .",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Cyber agency making progress on identifying AI hackers; Lendlease investment boss gone six months after promotion; Why execs often feel sick when they switch off - AFR",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxOc280N3dieXZCVVo3SmgyczM2VkQ1LUNHZHdhdlhDWTdVMTFaWkpyaTRaU0ZSbW9OSS1zT2dHWk52b1hMeS1palJtVjBOUlprV3gwSm1HT2F3UlFvUFpnM2JPdTcwY1ZVRmgyOFJDMHJQR3U1Y0hXZUIxd1hOTHBuY2g5ckIxSzQxWTFwMHNMRzVWNjJuSjkyTWw1cEh4SHFxSXhZZzZfbk1NdkZRd1hOeTNIR0NueXFwSENVbE1tV0U2cnJxbGJBV3hhLTVGZXVoeVRhQjh0UjZNMjVaNmdkUTlaTlJlQlJUUkFBbkxsLU45MWw0dkd2RUt4cWRHUFk3Ty03WjdNNS0zMzJRMmx5OGNqcVlJVnNfWUZVOXRyODZJQURnMWVSUVlJVlV1Wm5BS0RrM1oyZnR6Y0k3dkFR?oc=5",
-      "source": "AFR",
-      "date": "2026-12-22T01:02:00+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "Cyber agency making progress on identifying AI hackers; Lendlease investment boss gone six months after promotion; Why execs often feel sick when they switch off AFR",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -719,17 +752,6 @@
       "topics": [
         "Enforcement Actions",
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "ASIC drops probe into Accent CEO’s $1.49m share sale - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMiigJBVV95cUxPU3ducTVxaF9uRVJBMWh3Z3FwaWN3NDNrMXdkQm1qbEVucVQ3Z3VxZnBnTUZsc2pHbVd3UVBVNDJHVGwyTGFJbkVNRDV4RlM3X3JFN1EybU1XUnlJUS03Z2FvV2F0czJnRU4zMEo1Z1RWcFdiWWdCQjViUWpsdTdyLWx2STFDNXRTS0pmMWF5c0FQcnBrcXh0OWw5R3B5dlVlQU1CQmt3ZWZyaUl0cU1YNFBPUF9PMmJndkZpbm5CZTVoc08yNDF5ZEZNUnFDaldQZ0NQX01rWHdqN2pDTGtmajM5RnBfcDRNMUwtV01QbktsTjVEVFpTRmdaSXNkRFBJNjV1SUI2V3V6UQ?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-21T23:01:00+00:00",
-      "display_date": "Dec 21, 2026",
-      "summary": "ASIC drops probe into Accent CEO’s $1.49m share sale The Australian",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -775,17 +797,6 @@
       "summary": "The Securities and Exchange Commission today charged Holmdel, New Jersey-based Broad Street Capital Markets LLC, its founder and CEO Andrew Adderly, as well as registered Huntingdon Valley, Pennsylvania-based investment adviser SRN Advisors LLC and its…",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Looking Ahead: Compliance Risks on the Horizon for 2027",
-      "link": "https://www.complianceweek.com/webcast/looking-ahead-compliance-risks-on-the-horizon-for-2027/",
-      "source": "Compliance Week",
-      "date": "2026-12-21T16:48:32+00:00",
-      "display_date": "Dec 21, 2026",
-      "summary": "As regulations multiply and technology moves faster than the rules governing it, compliance teams are being asked to anticipate risks that didn’t exist a year ago. This panel brings together experienced practitioners to look at the issues likely to shape 2027. The post Looking Ah...",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -973,17 +984,6 @@
       "date": "2026-12-17T12:00:00+00:00",
       "display_date": "Dec 17, 2026",
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to gain full administrative access to the device, alter firewall rules, and expose a root-owned telnet service. The following versions of Tenda Technology Co. HG15 are affected: Tenda HG15 ...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "CISA Adds Three Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/17/cisa-adds-three-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-17T12:00:00+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "CISA has added three new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-133146 Ping Identity PingAM Incomplete List of Disallowed Inputs Vulnerability CVE-2026-151754 Barracuda Email Security Gateway OS Co...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1233,12 +1233,12 @@
       ]
     },
     {
-      "title": "Schneider Electric PowerLogic Engineering Suite",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment fo...",
+      "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected ...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1299,23 +1299,23 @@
       ]
     },
     {
-      "title": "Siemens WIBU CodeMeter Runtime",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+      "title": "Siemens debsbom",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected ...",
+      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages...",
       "topics": [
         "Cybersecurity Risk"
       ]
     },
     {
-      "title": "Siemens Polarion",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Polarion before V2512 is affected by multiple vulnerabilities that could allow attackers to extract data, cause denial of service or execute arbitrary code. Siemens has released a new version for Polarion V2506 and recommends to update to the latest version. The...",
+      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment fo...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1352,17 +1352,6 @@
       "topics": [
         "Cybersecurity Risk",
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Siemens debsbom",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages...",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -1638,17 +1627,6 @@
       "summary": "Microsoft today released updates to plug more than 1,300 security holes in Windows and related software, the second-largest Patch Tuesday ever for Redmond. The software giant also warned that attackers are exploiting a critical, as-yet unpatched bug in Outlook Web Access to read ...",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Failing to Grasp What Audit Teams Are For",
-      "link": "https://www.radicalcompliance.com/2026/12/08/when-you-dont-get-what-audit-is-for/",
-      "source": "Radical Compliance",
-      "date": "2026-12-08T20:02:13+00:00",
-      "display_date": "Dec 08, 2026",
-      "summary": "Today we have another example of why strong audit and compliance functions matter, courtesy of a federal agency gutting its audit team to save money while letting billions in fraud losses pile up. If you’re a compliance or audit leader still waiting on final approval of your 2027...",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
