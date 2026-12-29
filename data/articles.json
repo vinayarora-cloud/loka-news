@@ -1,7 +1,51 @@
 {
-  "last_updated": "December 29, 2026 02:44 UTC",
-  "total_count": 196,
+  "last_updated": "December 29, 2026 11:59 UTC",
+  "total_count": 192,
   "articles": [
+    {
+      "title": "FCA urges consumers to stay in control, as 1 in 8 comfortable letting AI agents invest on their behalf",
+      "link": "https://www.fca.org.uk/news/press-releases/fca-urges-consumers-stay-control-ai-agents-invest-their-behalf",
+      "source": "FCA UK Regulatory News",
+      "date": "2026-12-29T10:00:00+00:00",
+      "display_date": "Dec 29, 2026",
+      "summary": "One in 8 UK adults (12%) said they would be comfortable allowing a personal AI agent to invest on their behalf without approving every trade, when asked to imagine they had £100 to invest, according to new research from the FCA. The findings accompany a warning from the FCA that ...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Facial recognition paused in ACT Woolworths stores after cyber attacks",
+      "link": "https://www.abc.net.au/news/2026-12-29/woolworths-pauses-facial-recognition-technology-in-canberra/107543470",
+      "source": "ABC News Business (AU)",
+      "date": "2026-12-29T08:46:24+00:00",
+      "display_date": "Dec 29, 2026",
+      "summary": "Woolworths has paused its trial of facial recognition technology in two of its supermarkets in the national capital following the recent cyber attacks.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "‘Heavy lesson’: Bunnings, Woolworths and Kmart hacks to push Aussie cyber bill past $9bn - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQkRVWWpBUGV0MmRMWW1fUHE0X190WEZ6YnlBWkd6cGp3MUVob1M1WnFxTU1xWXEwNnM5aGVMeWZ1M2QtWTlTY1ZaS1lOejNKVUdZZG0ya3F6ZG1CVDduNlZtQVI5X21NYk9OX2hqOEhHanBTSFY1Qmp2cDMzU251VDJLV2FLYTRsUExkb19qem9KOEJsaUMwcDhIejJoZ0otdGxDYzFfVFVTMUlfMFFrbEYxdndPVVNscld1M2Q5Tnd2dDg1cGQ2YmFQZG5VRjVmS2VUSTVHNFlRZzBfOGZyWUdlcGM3TDh4ZE4zQURUaUJ5Vjg?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-29T05:56:00+00:00",
+      "display_date": "Dec 29, 2026",
+      "summary": "‘Heavy lesson’: Bunnings, Woolworths and Kmart hacks to push Aussie cyber bill past $9bn The Australian",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-29T04:28:28+00:00",
+      "display_date": "Dec 29, 2026",
+      "summary": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
     {
       "title": "Enron’s legacy 25 years later",
       "link": "https://www.complianceweek.com/accounting-auditing/enrons-legacy-25-years-later/",
@@ -11,17 +55,6 @@
       "summary": "Enron’s 2001 collapse exposed the dangers of unchecked boardroom power. The reforms that followed have mostly improved corporate governance, though not everything has gone to plan. The post Enron’s legacy 25 years later appeared first on Compliance Week .",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Iran says no talks with US unless sanctions lifted, naval blockade ended - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQV2NoR0FWcDU3VlM0RDZZTllLRmNYWHJpTnhzWTdOMXF0VlVhWS1IU2JXYXlFUm1kNU0zSnd5aTZ6VlFfTk9WUHBBZkdIeU05OE9GNFdncnY0ME1XTFVaVlRsWlFrYnlQYnZsbkVjMGZmdXFnUnhnWnlybmcwZmFKNjBJUmlXQWRoWE5uSVQ2WTIwOWpZV0h5T0tBTnd4QnBPUFQ5LVhKUmdRN1FXRmUzLTNobUJrc3FmcUROY1VDVkpjODQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-28T23:42:23+00:00",
-      "display_date": "Dec 28, 2026",
-      "summary": "Iran says no talks with US unless sanctions lifted, naval blockade ended Reuters",
-      "topics": [
-        "AML & Sanctions"
       ]
     },
     {
@@ -58,17 +91,6 @@
       ]
     },
     {
-      "title": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNZC10RXJ3TWtUNjg3MG5SSnh4NFBidVM0QWNhSHJGWDFhRm04QmtpQmVoVXZzcTF3MUZMQjc5WU5VcHZkdEJocUc2a2VveGF4eEdMcWNmS1ZWVzBpeW1yY0FOU3pQVUxFVmQwcDNFel9NRmE2bU85a0lSNXYtWk1hLW1ZS3NuX3lJcVczM3pXaHRKU2duc2lvcncwVWxyTTVUcWhkQnEwaDU4NlBPZjItSEFmRWpaVGNOMjVUOEptR3JINVV5NVlF?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-28T16:47:57+00:00",
-      "display_date": "Dec 28, 2026",
-      "summary": "Hackers breached Samsung Electronics' systems by infiltrating vendor, MP says Reuters",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "Iberdrola Secures €310 Million Green Financing from EIB to Drive Electrification in Europe",
       "link": "https://www.esgtoday.com/iberdrola-secures-e310-million-green-financing-from-eib-to-drive-electrification-in-europe/?utm_source=rss&utm_medium=rss&utm_campaign=iberdrola-secures-e310-million-green-financing-from-eib-to-drive-electrification-in-europe",
       "source": "ESG Today",
@@ -77,17 +99,6 @@
       "summary": "Spanish multinational energy company Iberdrola announced that it has secured up to €310 million (USD$331 […]",
       "topics": [
         "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "Israel to reassess natural gas export policy as local AI energy needs grow - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNGQ0VlFUZFRENWFrQmRkUHlkWF9CVk91cjdpb0g0Wi1PNUxNRkxFbEJCLWtOMnlTMWZnN0ZNRE1qQkMxVC0xS29ZcXRhdzdURkY1RzFkMFpvYWp2TVJaY2haR0FkbzF4UndDLUtialowbVpIQ0pKcVRpYlNyVWktUWRycnVEU19vVGcyOG9BZmVrT2J0UVpXbzRXOG1ySGNOVnZPYWs4cnNmWkVwbGRac0Q1ejVSWWh4UHJjZQ?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-28T12:33:07+00:00",
-      "display_date": "Dec 28, 2026",
-      "summary": "Israel to reassess natural gas export policy as local AI energy needs grow Reuters",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -105,7 +116,7 @@
       "title": "Olympic Games make us a cyber target, businesses warn - The Australian",
       "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxNdHBWbGhSc1hBUHUyN2lzUVpsUENpUERoZHZHZUIyUHZkMWZwRmg0UzhjTkdyeWoxeEdpLU5wN25JaDduTFlOc1JTU1RBVzA3UDBibURldUREcUdvVjJONHI5emhEa2VnRktRTFVFUm0xajR6NTByQzJqYlJmaUl0VlFzb3lFWEpjV19xTVd0OGpFSTBUSXFFYnY5NmQ3NldQOTg4UEhLLWZmMVk2VG5TZlE5R2hHSmdUVmo0Y3UxaGR0TU1JTGZyNVhDZkhSbmgzYm9NQ2x5ZW9LUEg2UzE3bm1VVGNVcTlWb3JfN09ubkJ1dFdLU3lZcjRPX05FTTVKTmNfd3dKMA?oc=5",
       "source": "The Australian",
-      "date": "2026-12-28T09:44:17+00:00",
+      "date": "2026-12-28T09:09:00+00:00",
       "display_date": "Dec 28, 2026",
       "summary": "Olympic Games make us a cyber target, businesses warn The Australian",
       "topics": [
@@ -334,17 +345,6 @@
       ]
     },
     {
-      "title": "Dental clinic rocked by internal data breach - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZXlDT1N1Q1oxQ2JncTB1Q29JbUVBY1NzMlhmMGxXbnBoSkc1dTY5MTJzUGl3bnc1Slg2dzdocFNTYzVTdXNOVkIxaG11Qm9WYzQyLUtIZEo0aW5RTl83RndsaXl1X0xKUHV3MU1oaW8yMnh5Mk5XWjZGRnZOQmxBQ3U0dEFuNVpuQkR3QjF1Z3pxR19tX2p0ak4yeDgteWVLVkhpU2Rfb0dpSTQtQlBMeW5ULVFuSUhRUlFwZmRxbFdkWElxNFZRVUlQemZIandaMl9KazhHVUtFeGtsLVhSYUhoblBOYjlVREhIMEVDOElqOGVsWDZUSEF3ck9BNzR5NEE?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-24T03:13:00+00:00",
-      "display_date": "Dec 24, 2026",
-      "summary": "Dental clinic rocked by internal data breach The Australian",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "ASIC’s online shutdown puts squeeze on borrowers this Christmas break - AFR",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMEJLeWhPcjNKQVdodThVVzJXM25mcGhiY3NxWWpPU1dyWV9hOXFia3JqLWQ1dGtMOWphWGNSazFDZHNtUHpsNWdfRTVLdlloMXZRWnp6Rk41RVg0eXBTaDAyaTVDb2Noel9leVE0dEZjU05NWVMxYWQxZGpzTW5KeUhNbWVhaWF0cGkwTTZ4ckVRVDZ6cWJLQ05jUzU1dkJRY09MUE5oTWkzNlZWa2lLek9tTV9lMWJoSmJZZ19aN3ZWbTBKWC02RFMxcEQyUTQ?oc=5",
       "source": "AFR",
@@ -444,12 +444,12 @@
       ]
     },
     {
-      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg",
+      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-23T13:10:05+00:00",
       "display_date": "Dec 23, 2026",
-      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg",
+      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg.com",
       "topics": [
         "Regulatory Change"
       ]
@@ -553,17 +553,6 @@
       "summary": "Australia's securities regulator to suspend online services until January 4 Reuters",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Coles wins ACCC court battle to open second Kalgoorlie supermarket - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxNUmVmRjloV1hDV3FtYUsxUTdNNFRFZjRNeTBJd2wydW9FMFRUM3dVM2NQbXU5UFJqelplMldtb0c3VVJfbUNVbjl3c1NTSkg5dTVkRENtSFVWV2RpbTBIcDBCR2lJeHAzdjVSQXVWYThCdHh4a3lxcjZkU05pOUNiR2pjNTFXdFVPYVlnb2wtSFNFdV9GcTNtaUo0WGg1Z0F0c0Z0aXNucWlyWFBMNGNkVWxHYXI3a1hIUGo5TUxRbFhDbE1hWUk0OXh2emo2RGFaemlna08xQ294NmRGYUlvS093MlNkcVJwRjIwMk80T29EYXJMbUVsOXM2R093VG9F?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-22T23:11:00+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "Coles wins ACCC court battle to open second Kalgoorlie supermarket The Australian",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -688,17 +677,6 @@
       ]
     },
     {
-      "title": "TD Faces Regulatory Block on Capital Relief for Data-Center SRT - Bloomberg",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcFNyODZyOWNMdTVJX2ZERDdieHFnRGJGakpCMjJqeVNRV090Q2RHcWM3TVYzbUFrckU4YVlwWE1WU2EyWDh2MW0taDFKZkVGd1dfb3hPSDZPNHlRNzBWLVNuUXk2OVlxMV83LVlmU2tBZ2R2ekdPRG5ZUzhjZ0M1dVpETTZzQnlQNVFPZHlJTUVjaG56djRvaUtTLUo4UFBsRjA5U2dQb0NrX1I1OGtVWUlsdTI?oc=5",
-      "source": "Bloomberg",
-      "date": "2026-12-22T11:05:28+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "TD Faces Regulatory Block on Capital Relief for Data-Center SRT Bloomberg",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "Reckitt Benckiser Shares Fall After China Ad Crackdown Prompts Fresh Guidance Cut",
       "link": "https://www.wsj.com/business/retail/reckitt-benckiser-trims-revenue-guidance-again-6e19561b?mod=pls_whats_news_us_business_f",
       "source": "Wall Street Journal",
@@ -707,17 +685,6 @@
       "summary": "The stock fell almost 8% after the Lysol maker trimmed its revenue-growth guidance for the second time this year, as tighter Chinese social-media marketing regulation hurt its performance.",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Cyber crooks still have power to wreak havoc on economy - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQcVV6akhEOFRIZUgxbzUxRVU3dXBVNGYzbndfT1pOeXFQaGx0U0Zvd0RmZ015cFFmOHNQX2xfVnVMYm5ERWNUZ0NzZkE2Y0trVmcyUklWX0o4V2U1OXYxTzdtUTFoVWpVakh2RlJWLUE0XzR6eGxLZFByZkFIalUzMXExZHJQZ3hyTzZYX1hBT2pUc1RPQWZBTFNRUzdSTW9zY0U5SkZ5NFhsZDFteTFHWFB3ZFE5RVJzbDJQalFXd0dwa2RKbzV0TEVrS0FZZnRabHFHN0tPZ3hITGhXSTVuS1FMQnNqeUZEVG9RdQ?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-22T03:50:00+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "Cyber crooks still have power to wreak havoc on economy The Australian",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -1772,17 +1739,6 @@
       "topics": [
         "Cybersecurity Risk",
         "Data Privacy"
-      ]
-    },
-    {
-      "title": "Rapid growth exposes weaknesses and significant poor practices in the claims management market",
-      "link": "https://www.fca.org.uk/news/press-releases/rapid-growth-exposes-weaknesses-and-significant-poor-practices-claims-management-market",
-      "source": "FCA UK Regulatory News",
-      "date": "2026-12-02T10:01:00+00:00",
-      "display_date": "Dec 02, 2026",
-      "summary": "A rapid expansion of claims management activity since 2024, fuelled by significantly increased sums of funding and online marketing, has exposed weaknesses in the market. These weaknesses have been exploited through widespread poor practice, undermining effective competition and ...",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
