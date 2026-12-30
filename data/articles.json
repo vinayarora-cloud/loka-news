@@ -1,7 +1,87 @@
 {
-  "last_updated": "December 29, 2026 19:48 UTC",
-  "total_count": 198,
+  "last_updated": "December 30, 2026 01:10 UTC",
+  "total_count": 196,
   "articles": [
+    {
+      "title": "How compliance supports sustainable innovation at Mercedes-AMG Petronas Formula One Team",
+      "link": "https://www.complianceweek.com/esg-social-responsibility/how-compliance-supports-sustainable-innovation-at-mercedes-amg-petronas-formula-one-team/",
+      "source": "Compliance Week",
+      "date": "2026-12-30T00:47:43+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "In Formula One, speed is everything – in decision-making as well as on the track. Sarah Carr, governance and regulatory lead at Mercedes-AMG Petronas Formula One Team, told us why her team is focusing on governance and sustainability. The post How compliance supports sustainable ...",
+      "topics": [
+        "Regulatory Change",
+        "ESG & Sustainability",
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQM0syYWZpV2VyNFJiQ0p6bWRDbzhrQ0tsb2ZxbGJMZXdRWmEzQ0lDTFVqenJoXzhqZnVZck1oaERUVFByLXdCeEJMOUMzTU15dVdORUtoSUlkcDhWT0dzaDAyaEJQbGZyd2poT3NIM2kzeEM1SGpSTTJiaHRLZFlSUTdJc3hoOWVSWDNyY2hlX3YtY243cTV5ckdmcXl5Y1BRdzB3d3k4VGk4UG9TNDZILTNvNkd6MG13LURUYWNGWTlxVjFhSFMtUkR1dw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-29T23:30:25+00:00",
+      "display_date": "Dec 29, 2026",
+      "summary": "Sherritt chief hopes US will lift sanctions on Cuba mine soon, shares soar Reuters",
+      "topics": [
+        "AML & Sanctions"
+      ]
+    },
+    {
+      "title": "Happy 17th Birthday to KrebsOnSecurity.com",
+      "link": "https://krebsonsecurity.com/2026/12/happy-17th-birthday-to-krebsonsecurity-com/",
+      "source": "Krebs on Security",
+      "date": "2026-12-29T23:17:21+00:00",
+      "display_date": "Dec 29, 2026",
+      "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a r...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code - Bloomberg",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
+      "source": "Bloomberg",
+      "date": "2026-12-29T22:53:09+00:00",
+      "display_date": "Dec 29, 2026",
+      "summary": "Google System Breached by Hacker Who Stole Gemini AI Model Code Bloomberg",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-29T22:13:28+00:00",
+      "display_date": "Dec 29, 2026",
+      "summary": "Google says hacker stole code of two Gemini AI models in data breach Reuters",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "OCC Issues Final Rule on the Bank Appeals Process",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-119.html",
+      "source": "Office of the Comptroller of the Currency",
+      "date": "2026-12-29T21:00:00+00:00",
+      "display_date": "Dec 29, 2026",
+      "summary": "The Office of the Comptroller of the Currency (OCC) today announced a final rule to revise the procedures and policies for appeals by OCC-supervised entities of material supervisory determinations.",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGJEal94ZVRRdWlMd3p2aHlzTmJ0aHZCTWFhLVN4RjUtZzdMbFNKOHFUU2pNRklDWjI1TUlIRzJjdXA4ajBReDBzYk5fQnNqVDB2N1d4N3puOVJ0eWNfSWFfbkMtNUJ3RWswQ3BDLXFuUHV2YU5VRVdBdmFONDRpSUdudkxES18xb1FpQWx4T0VGeGJQbFI3RlBlbVJhaTE4eVk1NFFFa19iU3U3eHYwTnF2QTMwSGYy?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-29T19:26:15+00:00",
+      "display_date": "Dec 29, 2026",
+      "summary": "US arrests Venezuelan businessman with Maduro ties on money laundering charges Reuters",
+      "topics": [
+        "Enforcement Actions",
+        "AML & Sanctions"
+      ]
+    },
     {
       "title": "Google says hacker stole code for two of its newest AI models",
       "link": "https://www.smh.com.au/business/companies/google-says-hacker-stole-code-of-two-gemini-ai-models-in-data-breach-20261230-p61pah.html?ref=rss&utm_medium=rss&utm_source=rss_business",
@@ -25,48 +105,14 @@
       ]
     },
     {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-29T18:53:10+00:00",
-      "display_date": "Dec 29, 2026",
-      "summary": "Google says hacker stole code of two Gemini AI models in data breach Reuters",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Are cyber protection software and apps worth your money? - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNzlYVVNVUHpZYU9wbjgyTDFfeEYzd3dCTHFVWE5jT2NxbVpGVGdPY2pvbjBiVUpkNnNXRzRKdDVDVG9ILVhOTDR0VktPMFFVWkJlMTIwNEFXT3dOQ3p4TGFUMmF1T1Q1ei1ieGhwSFgzb0ppUXJWRVVjajhNNkE5a1Btellaa1VCYXNPVnZ2ZF9nNGRIa09rX3dUWmdKemVtdk9JUnZkVTZCQzlFekNpclBIY3AxSXBJMFZqRDA3RXMwM0diS1ZINmRaVUVWQnFaak9qRzhodGZBVHBoN0VRRlhPVkJELWFPM1B3Z2NqZW4yd3dpMFN0VUZn?oc=5",
       "source": "The Australian",
-      "date": "2026-12-29T18:37:51+00:00",
+      "date": "2026-12-29T18:07:57+00:00",
       "display_date": "Dec 29, 2026",
       "summary": "Are cyber protection software and apps worth your money? The Australian",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Google System Breached by Hacker Who Stole Gemini AI Model Code - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-29T17:42:18+00:00",
-      "display_date": "Dec 29, 2026",
-      "summary": "Google System Breached by Hacker Who Stole Gemini AI Model Code Bloomberg.com",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "US arrests Venezuelan businessman with Maduro ties on money laundering charges, Justice Department says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxOSGJEal94ZVRRdWlMd3p2aHlzTmJ0aHZCTWFhLVN4RjUtZzdMbFNKOHFUU2pNRklDWjI1TUlIRzJjdXA4ajBReDBzYk5fQnNqVDB2N1d4N3puOVJ0eWNfSWFfbkMtNUJ3RWswQ3BDLXFuUHV2YU5VRVdBdmFONDRpSUdudkxES18xb1FpQWx4T0VGeGJQbFI3RlBlbVJhaTE4eVk1NFFFa19iU3U3eHYwTnF2QTMwSGYy?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-29T17:20:48+00:00",
-      "display_date": "Dec 29, 2026",
-      "summary": "US arrests Venezuelan businessman with Maduro ties on money laundering charges, Justice Department says Reuters",
-      "topics": [
-        "Enforcement Actions",
-        "AML & Sanctions"
       ]
     },
     {
@@ -103,12 +149,12 @@
       ]
     },
     {
-      "title": "Ex-HKMA Chief’s Startup Fined Over Money Laundering Failures - Bloomberg.com",
+      "title": "Ex-HKMA Chief’s Startup Fined Over Money Laundering Failures - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNlBMRDA5WF9FSmdkamF0OHFlYm9FT09aVE9Ja2JXRzJISHE2cGhZbnUzUnp2U25aZ1gwV1hERG42cm01dlV1WjRUY0tDVzYyR2NTTm1oWUM2S2NNZng3d1hrTUVyMWtKXzRObnQ3eFhyV1pkZWlTTnl6ZmVMeTY5YWFfb2N1cWdBMWdwcGtmS0Q5dF9zSkRzOUNyYXJFbDNzNG5aT2I3VmZyNnZYc2NOYkF3?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-29T10:02:49+00:00",
       "display_date": "Dec 29, 2026",
-      "summary": "Ex-HKMA Chief’s Startup Fined Over Money Laundering Failures Bloomberg.com",
+      "summary": "Ex-HKMA Chief’s Startup Fined Over Money Laundering Failures Bloomberg",
       "topics": [
         "Enforcement Actions",
         "AML & Sanctions"
@@ -181,23 +227,12 @@
       ]
     },
     {
-      "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities - Bloomberg.com",
+      "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQmFqMHNscUpBTUpFNUc3alRucnRfeDc5R3FNUVEzWElEdzlETEh1U0c4elo4Uk1nN1hWUHB3SnhlRFhuRUpFbm1Idk1uUkNUbl9EX3hMd3p2elRUX0pJRlZGMFdjNktBdldFR3NSRWI3MjhfbVF0OXhRUG5tWF9wOENKdXRtc0ZxNGhEc1VtYU1vay03WnBhX21Cc0RScHNyOGk2N0dSd1VWQ0tDZENuS2JrWmJqQQ?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-28T17:42:15+00:00",
       "display_date": "Dec 28, 2026",
-      "summary": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities Bloomberg.com",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Standard Chartered restores online, mobile banking after month's second outage - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPVmtwc0RYeXh2dk8tU2NjMExhNUZzaTI2UXo0OTJFTllyVmpGNE5hczYtVEpZQ3dUSlNwMFNDcm4yMEZlTWpvdUFYaHZIS1NuVEVsMklOdkxDbGFINUtmMFpoa1VhU2VkOUtEVmpxU3pieHg2UmREaVcxeVZmU0tkellEVTFEYXhub3VmekE5Y1hzVEUxdUstc1daYUMzbkw0aTExMnJ4a3prUFJHZjdFOVRQV2pqSWtnb19sSXNRb2phSUhaZG5jM0g4Unk?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-28T13:37:00+00:00",
-      "display_date": "Dec 28, 2026",
-      "summary": "Standard Chartered restores online, mobile banking after month's second outage Reuters",
+      "summary": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -369,28 +404,6 @@
       ]
     },
     {
-      "title": "Retailers look to Boxing Day sales for a boost after a tough year",
-      "link": "https://www.abc.net.au/news/2026-12-26/australia-boxing-day-sales-2026-david-jones/107536548",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-25T19:44:17+00:00",
-      "display_date": "Dec 25, 2026",
-      "summary": "Bargain hunters are expected to cash in on the annual post-Christmas sales after a year of retail collapses and cyber hacks.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "OpenAI reveals why bots went rogue and staged a virtual wedding",
-      "link": "https://www.smh.com.au/business/companies/openai-reveals-why-bots-went-rogue-and-staged-a-virtual-wedding-20261225-p61ora.html?ref=rss&utm_medium=rss&utm_source=rss_business",
-      "source": "The Sydney Morning Herald",
-      "date": "2026-12-25T02:45:00+00:00",
-      "display_date": "Dec 25, 2026",
-      "summary": "The tech giant says an employee modified a powerful experimental tool before an incident in which bots also wrote love letters and poetry to one another.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "TikTok fined $2 billion by EU for failing to mitigate harms caused by addictive features",
       "link": "https://www.complianceweek.com/regulatory-enforcement/tiktok-fined-2-billion-by-eu-for-failing-to-mitigate-harms-caused-by-addictive-features/",
       "source": "Compliance Week",
@@ -523,17 +536,6 @@
       ]
     },
     {
-      "title": "Cyber hack response more secret than ‘Santa’s workshop’: Canavan - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMiswJBVV95cUxNYWo1enZTQUVCVm5UdnF1T3BrZ1ZaSkd3QWpJbk12dUQwdGVtdTlWdGJxRXlwUGI4alhLQ3k5R1ZXVk1Vb29FdGE2bTd1ZWNmaDdUNlRaS3ZlQlVucEgxYmhMNDBBYXZpOHpVNUctcnNMUVRCU1VCVUlRanJqLU5vTkxqMFhMaVZvUEV0WmNTUldUaktDbENZbUdhQkNBZTZWZndzUFRrY0Jpc2U4OXdGYlJ2bllOTFNtMXd3QWNuQVBpT0wxOU4tclBEZnFBZFlOdF9QMzBsZVBEWktaN08zMlJ0bDduOHc5Y0l5LUVUX1BNVUZzS0pOYmxhN2VVZHBMaWFoN3ltQkJydmdlb0VpTHRsVW9VZ09ocUliX3I5MUpNUmZMVnNZNlp3emtpUkw4VTlB?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-23T21:07:00+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "Cyber hack response more secret than ‘Santa’s workshop’: Canavan The Australian",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "KKR’s $250 Million DOJ Antitrust Settlement Draws Judge Scrutiny - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXFfNUE2ZlFxQUREQVR6bVJfTzlHSEhLMWhDQWJDUHRCWWo0M0pCNmV4ZEFBZlZYWF9PUjdPUzRuWUpqRUZuTm9CZGt1VXBHa3N0bnR1UGxkOTBlbnIzUE1WRjVlVFJRbnI1ZVVZX3d3QjdiUGdjS3Z2ZUk5Y0VWX1loTXpqR3dkbEwzc0M1cUVfQmV3UEJGZFBtcVBiUWpGZWZCbjQwUkhteUlXcXJhXzFzVXI?oc=5",
       "source": "Bloomberg.com",
@@ -567,12 +569,23 @@
       ]
     },
     {
-      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg.com",
+      "title": "Meta smart glasses could face Dutch ban over privacy backlash - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQUkJaYlpmTW5uLWhReF9pdmNMVVdJRGNiOTBMXzlxNjlDd1BiTjFvX2NLd3F0YkQ2TFNPQ0U4YVpKLWVlZ2xDdFN0dHhmcEwxLVd1ZUdtUmZPa1VvOTBUMEZpVG5CUmNvd2lpdE9WaktoSjR4Z01FZndlbm9sMnVXcERJb1FLSlNqd3g0RE5xbnMxQ3FaR1BCU2NfLVE5ZmMxNkN3cENIR0NLdmdYdE9sQjhmakpEWEk?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-23T14:01:35+00:00",
+      "display_date": "Dec 23, 2026",
+      "summary": "Meta smart glasses could face Dutch ban over privacy backlash Reuters",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
+    {
+      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-23T13:10:05+00:00",
       "display_date": "Dec 23, 2026",
-      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg.com",
+      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -786,17 +799,6 @@
       "summary": "Twenty-five years after Enron’s spectacular implosion, its lessons are even more relevant amid the Nvidia scandal. Corporate America has not necessarily learned what it should have. The post Enron at 25: Three corporate governance failures that still haunt compliance today appear...",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "North American internal audit priorities will shift in 2027 as AI takes on more compliance testing",
-      "link": "https://www.complianceweek.com/accounting-auditing/north-american-internal-audit-priorities-will-shift-in-2027-as-ai-takes-on-more-compliance-testing/",
-      "source": "Compliance Week",
-      "date": "2026-12-22T01:31:18+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "Cybersecurity and AI-driven digital disruption will dominate the key risks for North American organizations in 2027. The post North American internal audit priorities will shift in 2027 as AI takes on more compliance testing appeared first on Compliance Week .",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -1832,17 +1834,6 @@
       ]
     },
     {
-      "title": "OCC Reduces Assessment Rates for National Banks and Federal Savings Associations",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-109.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-01T20:00:00+00:00",
-      "display_date": "Dec 01, 2026",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today announced that it is reducing rates in its general assessment, independent trust, and independent credit card fee schedules by 25 percent for Calendar Year 2027.",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "SEC Investor Advisory Committee to Host Dec. 3 Virtual Meeting",
       "link": "https://www.sec.gov/newsroom/press-releases/2026-118-sec-investor-advisory-committee-host-dec-3-virtual-meeting",
       "source": "SEC Press Releases",
@@ -1985,17 +1976,6 @@
       "summary": "The Securities and Exchange Commission today provided its enforcement results for the past fiscal year which ended September 30. Throughout the fiscal year, the SEC’s Division of Enforcement remained focused on its fundamental responsibility: protecting…",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Want to Rent an Internet Address at the White House?",
-      "link": "https://krebsonsecurity.com/2026/11/want-to-rent-an-internet-address-at-the-white-house/",
-      "source": "Krebs on Security",
-      "date": "2026-11-05T04:36:17+00:00",
-      "display_date": "Nov 05, 2026",
-      "summary": "Several staffers at the White House are using computers or mobile devices equipped with residential proxy services that render their internet address available for others to rent, security experts warned today. One of the proxy services is a Russian company whose founder's web ho...",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
