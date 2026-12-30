@@ -1,7 +1,84 @@
 {
-  "last_updated": "December 30, 2026 11:31 UTC",
-  "total_count": 195,
+  "last_updated": "December 30, 2026 23:18 UTC",
+  "total_count": 192,
   "articles": [
+    {
+      "title": "UK data regulator issues guidance on automated decision-making",
+      "link": "https://www.complianceweek.com/regulatory-policy/uk-data-regulator-issues-guidance-on-automated-decision-making/",
+      "source": "Compliance Week",
+      "date": "2026-12-30T22:21:44+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "The UK’s ICO has issued guidance to ensure companies understand what their legal obligations are if they are using automated decision-making technologies. The post UK data regulator issues guidance on automated decision-making appeared first on Compliance Week .",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "SEC Tells Anthropic: Use ‘SI,’ Not ‘AI’",
+      "link": "https://www.radicalcompliance.com/2026/12/30/sec-tells-anthropic-use-si-not-ai/",
+      "source": "Radical Compliance",
+      "date": "2026-12-30T21:58:49+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "Well this is nuts: the Securities and Exchange Commission ordered Anthropic last month to use the term “super intelligence” instead of “artificial intelligence” in the company’s IPO documents, in the latest example of President Trump strong-arming companies into adopting his pref...",
+      "topics": [
+        "Regulatory Change"
+      ]
+    },
+    {
+      "title": "Deloitte, Credibl Partner on Sustainability Reporting and Data Solution in Japan",
+      "link": "https://www.esgtoday.com/deloitte-credibl-partner-on-sustainability-reporting-and-data-solution-in-japan/?utm_source=rss&utm_medium=rss&utm_campaign=deloitte-credibl-partner-on-sustainability-reporting-and-data-solution-in-japan",
+      "source": "ESG Today",
+      "date": "2026-12-30T21:47:01+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "Global professional services firm Deloitte announced a new alliance between its Japanese audit and assurance […]",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-30T19:59:09+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says Reuters",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Oura Removes Pricing, Size from IPO Filing",
+      "link": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-30T18:39:00+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "The maker of biometric smart rings had previously aimed to raise as much as $2.2 billion in a listing that valued it at around $15.6 billion.",
+      "topics": [
+        "Data Privacy"
+      ]
+    },
+    {
+      "title": "OCC Reports Third Quarter 2026 Bank Trading Revenue",
+      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html",
+      "source": "Office of the Comptroller of the Currency",
+      "date": "2026-12-30T18:00:00+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "The Office of the Comptroller of the Currency (OCC) reported cumulative trading revenue of U.S. commercial banks and savings associations of $15.0 billion in the third quarter of 2026. The third quarter trading revenue was $6.7 billion, or 30.8%, less than in the previous quarter...",
+      "topics": [
+        "Operational & Enterprise Risk"
+      ]
+    },
+    {
+      "title": "CISA Adds Eight Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/30/cisa-adds-eight-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-30T12:00:00+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "CISA has added eight new vulnerabilities to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-13403 Trellix HX Console Server-Side Request Forgery Vulnerability CVE-2026-94182 PaperCut NG/MF Weak Authentication Vulnerability CV...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
     {
       "title": "Billionaire ‘feels like an idiot’ after losing nearly $700m in alleged bank fraud",
       "link": "https://www.smh.com.au/business/consumer-affairs/billionaire-feels-like-an-idiot-after-losing-nearly-700m-in-alleged-bank-fraud-20261230-p61pbt.html?ref=rss&utm_medium=rss&utm_source=rss_business",
@@ -11,17 +88,6 @@
       "summary": "Ricardo Salinas Pliego, one of Mexico’s richest people, alleges that fraudsters posed as Astor bankers to perpetrate “the perfect fraud”.",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "Key Tata Trust Gets Regulator Nod to Appoint Members by Jan. 15 - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOc0p0MmRUWkpvREVNdnpnQ1dXMGJfV1RDSGEtZVQ2MHloQXJjMTE1VExYXzkzNVdLa1NXekxnd1B0RG1TdENINEYwdmFLeTRaMHZJaWZjYm1RXzctNmhobkhrckFqQnl4QlNsRVYzVFRMQm9PMnFWT2laSEdTMzJKalpxN2RSUExyY0dxUGtLSTdKTnRETkZsYXQ4TjJzZV9lUUVsOW8tcWFFU084cEdwbUsyQQ?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-30T07:44:00+00:00",
-      "display_date": "Dec 30, 2026",
-      "summary": "Key Tata Trust Gets Regulator Nod to Appoint Members by Jan. 15 Bloomberg.com",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -36,17 +102,6 @@
       ]
     },
     {
-      "title": "Cyber incident leaves MyBudget clients locked out for more than a week - AFR",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOXZSMTNZdDlKdWVqRHA5T1Vqb2VGQ3N5VGtSX3FhazE0djRiS0N6Xzg5SmpfZVlBUHZVWkM1N0FYVURWVWstMUtERHJMS3VWbFhCSHBlX2d1OS1HQ1VHOU9rZ1V1bWpoaUIzMHZDbUVHbXAxYVl2SFhTdXhsOEZ1dFlTZHRZWmdwV2czTkowTUpIUjhRZ0lzMm5MNW9nRkl3b2lWYXlVcFlnVzVNT2l4RnpGTHI4STdXNnBodnUwaVdpZF9ieTkxUVQ5N01IMnkt?oc=5",
-      "source": "AFR",
-      "date": "2026-12-30T05:56:00+00:00",
-      "display_date": "Dec 30, 2026",
-      "summary": "Cyber incident leaves MyBudget clients locked out for more than a week AFR",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Prosecutor casts doubt on Elizabeth Holmes's fraud appeal",
       "link": "https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100",
       "source": "ABC News Business (AU)",
@@ -58,12 +113,12 @@
       ]
     },
     {
-      "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts - Bloomberg.com",
+      "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-30T01:32:00+00:00",
       "display_date": "Dec 30, 2026",
-      "summary": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts Bloomberg.com",
+      "summary": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts Bloomberg",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -115,12 +170,12 @@
       ]
     },
     {
-      "title": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets - Bloomberg.com",
+      "title": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaWZsNS1DSFN4Y3ZvdzJzWWQ0Rk9qZ3VEYV9Sb0lIcVpyMUZwLUpyRGpyRVZjcU04OHFEalB1TDdHejFkV0dyT0oycVBPYzdaRDloLTluTnNnQXc4TlljYWZPNGdjdjBkZk13aTdiakNkV1d1RGFHSVVpa2xzbTViT0RlQWVJQW0temwxQU03VEVJYTl1UXhtd0I4M1kwaTZFanlNY2xjOGRpUmlqd09SQlh3ZVF1SVN4Umx3?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-29T22:00:26+00:00",
       "display_date": "Dec 29, 2026",
-      "summary": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets Bloomberg.com",
+      "summary": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -171,12 +226,12 @@
       ]
     },
     {
-      "title": "US Slams EU Deforestation Rules Ahead of Policy’s Rollout - Bloomberg.com",
+      "title": "US Slams EU Deforestation Rules Ahead of Policy’s Rollout - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOZ1VxTlQ3LTZOV05NYTZ5b0IxZTNCYWJYVUlXcXY1N1RNNXZ4UW54eW50ZXFkUmRwTVZJVUlnRlU1dFFzdnc3Zm5HbXluWUNId1Z6MGJFN1pwSFByUm9lM0N6QUFFQ3k0YnVMektLOVZGYmpUYlkxMHlBQm1GaHEtQVlOckRRbXk1UDBycWFSU3pTcmRRLWN5YVJCZ0U1RmJjYlBmTzZlVHo0NVhw?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-29T18:40:12+00:00",
       "display_date": "Dec 29, 2026",
-      "summary": "US Slams EU Deforestation Rules Ahead of Policy’s Rollout Bloomberg.com",
+      "summary": "US Slams EU Deforestation Rules Ahead of Policy’s Rollout Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -185,7 +240,7 @@
       "title": "Are cyber protection software and apps worth your money? - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxNNzlYVVNVUHpZYU9wbjgyTDFfeEYzd3dCTHFVWE5jT2NxbVpGVGdPY2pvbjBiVUpkNnNXRzRKdDVDVG9ILVhOTDR0VktPMFFVWkJlMTIwNEFXT3dOQ3p4TGFUMmF1T1Q1ei1ieGhwSFgzb0ppUXJWRVVjajhNNkE5a1Btellaa1VCYXNPVnZ2ZF9nNGRIa09rX3dUWmdKemVtdk9JUnZkVTZCQzlFekNpclBIY3AxSXBJMFZqRDA3RXMwM0diS1ZINmRaVUVWQnFaak9qRzhodGZBVHBoN0VRRlhPVkJELWFPM1B3Z2NqZW4yd3dpMFN0VUZn?oc=5",
       "source": "The Australian",
-      "date": "2026-12-29T18:38:08+00:00",
+      "date": "2026-12-29T18:15:00+00:00",
       "display_date": "Dec 29, 2026",
       "summary": "Are cyber protection software and apps worth your money? The Australian",
       "topics": [
@@ -215,12 +270,12 @@
       ]
     },
     {
-      "title": "Ex-HKMA Chief’s Startup Fined Over Money Laundering Failures - Bloomberg.com",
+      "title": "Ex-HKMA Chief’s Startup Fined Over Money Laundering Failures - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxPNlBMRDA5WF9FSmdkamF0OHFlYm9FT09aVE9Ja2JXRzJISHE2cGhZbnUzUnp2U25aZ1gwV1hERG42cm01dlV1WjRUY0tDVzYyR2NTTm1oWUM2S2NNZng3d1hrTUVyMWtKXzRObnQ3eFhyV1pkZWlTTnl6ZmVMeTY5YWFfb2N1cWdBMWdwcGtmS0Q5dF9zSkRzOUNyYXJFbDNzNG5aT2I3VmZyNnZYc2NOYkF3?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-29T10:02:49+00:00",
       "display_date": "Dec 29, 2026",
-      "summary": "Ex-HKMA Chief’s Startup Fined Over Money Laundering Failures Bloomberg.com",
+      "summary": "Ex-HKMA Chief’s Startup Fined Over Money Laundering Failures Bloomberg",
       "topics": [
         "Enforcement Actions",
         "AML & Sanctions"
@@ -293,12 +348,12 @@
       ]
     },
     {
-      "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities - Bloomberg.com",
+      "title": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPQmFqMHNscUpBTUpFNUc3alRucnRfeDc5R3FNUVEzWElEdzlETEh1U0c4elo4Uk1nN1hWUHB3SnhlRFhuRUpFbm1Idk1uUkNUbl9EX3hMd3p2elRUX0pJRlZGMFdjNktBdldFR3NSRWI3MjhfbVF0OXhRUG5tWF9wOENKdXRtc0ZxNGhEc1VtYU1vay03WnBhX21Cc0RScHNyOGk2N0dSd1VWQ0tDZENuS2JrWmJqQQ?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-28T17:42:15+00:00",
       "display_date": "Dec 28, 2026",
-      "summary": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities Bloomberg.com",
+      "summary": "SEC Defends Ending Decades-Old Rule Backed by Citadel Securities Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -436,17 +491,6 @@
       ]
     },
     {
-      "title": "Bunnings facial recognition rollout on track despite data breaches",
-      "link": "https://www.abc.net.au/news/2026-12-27/bunnings-facial-recognition-privacy-commissioner-cybersecurity/107529558",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-26T21:02:18+00:00",
-      "display_date": "Dec 26, 2026",
-      "summary": "Despite recently losing the personal data of 70,000 customers, the hardware giant will continue to push the boundaries of privacy by introducing the technology in its stores from February.",
-      "topics": [
-        "Data Privacy"
-      ]
-    },
-    {
       "title": "FCA fines Equifax for wrongly sharing personal data with unauthorized firm",
       "link": "https://www.complianceweek.com/regulatory-enforcement/fca-fines-equifax-for-wrongly-sharing-personal-data-with-unauthorized-firm/",
       "source": "Compliance Week",
@@ -536,6 +580,17 @@
       ]
     },
     {
+      "title": "Dental clinic rocked by internal data breach - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxNZXlDT1N1Q1oxQ2JncTB1Q29JbUVBY1NzMlhmMGxXbnBoSkc1dTY5MTJzUGl3bnc1Slg2dzdocFNTYzVTdXNOVkIxaG11Qm9WYzQyLUtIZEo0aW5RTl83RndsaXl1X0xKUHV3MU1oaW8yMnh5Mk5XWjZGRnZOQmxBQ3U0dEFuNVpuQkR3QjF1Z3pxR19tX2p0ak4yeDgteWVLVkhpU2Rfb0dpSTQtQlBMeW5ULVFuSUhRUlFwZmRxbFdkWElxNFZRVUlQemZIandaMl9KazhHVUtFeGtsLVhSYUhoblBOYjlVREhIMEVDOElqOGVsWDZUSEF3ck9BNzR5NEE?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-24T03:13:00+00:00",
+      "display_date": "Dec 24, 2026",
+      "summary": "Dental clinic rocked by internal data breach The Australian",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "ASIC’s online shutdown puts squeeze on borrowers this Christmas break - AFR",
       "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOMEJLeWhPcjNKQVdodThVVzJXM25mcGhiY3NxWWpPU1dyWV9hOXFia3JqLWQ1dGtMOWphWGNSazFDZHNtUHpsNWdfRTVLdlloMXZRWnp6Rk41RVg0eXBTaDAyaTVDb2Noel9leVE0dEZjU05NWVMxYWQxZGpzTW5KeUhNbWVhaWF0cGkwTTZ4ckVRVDZ6cWJLQ05jUzU1dkJRY09MUE5oTWkzNlZWa2lLek9tTV9lMWJoSmJZZ19aN3ZWbTBKWC02RFMxcEQyUTQ?oc=5",
       "source": "AFR",
@@ -558,28 +613,6 @@
       ]
     },
     {
-      "title": "Important update regarding security incident for Powerwrap - AFR",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOM3VWMnBVdW56aTFySHp1RnJ5U1QzaHhRS1RIaGl1VmdnYmJZRk1ybHZnZ1NIQ2toX2dfMmhvUTZ4eFl6akpnSWZ5STR6RUtweGpCcmRPUUFPV0tBWUo1dkVDMC1JZXBTaElyb2lBbTJXX2lldlNabHAwdXZkSFBpdG9kQlBHZjJLdmpzNWNzcw?oc=5",
-      "source": "AFR",
-      "date": "2026-12-23T22:42:38+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "Important update regarding security incident for Powerwrap AFR",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "KKR’s $250 Million DOJ Antitrust Settlement Draws Judge Scrutiny - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOaXFfNUE2ZlFxQUREQVR6bVJfTzlHSEhLMWhDQWJDUHRCWWo0M0pCNmV4ZEFBZlZYWF9PUjdPUzRuWUpqRUZuTm9CZGt1VXBHa3N0bnR1UGxkOTBlbnIzUE1WRjVlVFJRbnI1ZVVZX3d3QjdiUGdjS3Z2ZUk5Y0VWX1loTXpqR3dkbEwzc0M1cUVfQmV3UEJGZFBtcVBiUWpGZWZCbjQwUkhteUlXcXJhXzFzVXI?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-23T19:44:37+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "KKR’s $250 Million DOJ Antitrust Settlement Draws Judge Scrutiny Bloomberg.com",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "That Justice Department AI Guidance",
       "link": "https://www.radicalcompliance.com/2026/12/23/that-justice-department-ai-guidance/",
       "source": "Radical Compliance",
@@ -597,17 +630,6 @@
       "date": "2026-12-23T16:55:25+00:00",
       "display_date": "Dec 23, 2026",
       "summary": "We have an early and abbreviated Compliance Jobs Report this week, our last of 2026! Anthropic is beefing up its corporate compliance team, NOV has promoted its chief compliance officer; and we have other news at TD Bank, DocuSign, Amazon, and even the Securities and Exchange Com...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
-      "title": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxOOUhNX1JNMk1XZkVHdDNCd0tGZ0lBRk9objc5eWVhTXp5a0UtWktrelJpZEV5NWpyaVFtQk84TTU5Zmt1a2w5MnZUenhHQlJYTUxnTkNBb1BvVVUtenRFOElKMFpORnY0c0ZVWnp0aDNNNkhUR0pmdkUyeTZEQ1A3dFZOel9PLUpubnp5a2NvSXJqMkd2RS1zcXdJUzUyQ0t5c2k2cHpJVGE1dWY0Rm1CLVQyUzV1ZmJFRDBvN3pNRllaX0NZ?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-23T13:10:05+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "India’s Foreign Investor Rule Reversal Is a Test of SEBI’s Credibility Bloomberg.com",
       "topics": [
         "Regulatory Change"
       ]
@@ -779,17 +801,6 @@
       ]
     },
     {
-      "title": "Enron at 25: Three corporate governance failures that still haunt compliance today",
-      "link": "https://www.complianceweek.com/opinion/enron-at-25-three-corporate-governance-failures-that-still-haunt-compliance-today/",
-      "source": "Compliance Week",
-      "date": "2026-12-22T02:51:51+00:00",
-      "display_date": "Dec 22, 2026",
-      "summary": "Twenty-five years after Enron’s spectacular implosion, its lessons are even more relevant amid the Nvidia scandal. Corporate America has not necessarily learned what it should have. The post Enron at 25: Three corporate governance failures that still haunt compliance today appear...",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "Alleged ShinyHunters Members Indicted as Murder-for-Hire Details Emerge",
       "link": "https://krebsonsecurity.com/2026/12/alleged-shinyhunters-members-indicted-as-murder-for-hire-details-emerge/",
       "source": "Krebs on Security",
@@ -822,17 +833,6 @@
       "summary": "The company agreed to invest at least $75 million in cybersecurity enhancements, make a voluntary contribution of $15 million to the U.S. Treasury and implement a rigorous compliance plan as part of the resolution.",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Catharos Launches with $68 Million to Cut the Cost of Carbon Removal",
-      "link": "https://www.esgtoday.com/catharos-raises-68-million-to-deploy-low-cost-electrochemical-carbon-removal-solution/?utm_source=rss&utm_medium=rss&utm_campaign=catharos-raises-68-million-to-deploy-low-cost-electrochemical-carbon-removal-solution",
-      "source": "ESG Today",
-      "date": "2026-12-21T17:02:02+00:00",
-      "display_date": "Dec 21, 2026",
-      "summary": "Carbon capture and energy storage technology developer Catharos announced that it has emerged from stealth […]",
-      "topics": [
-        "ESG & Sustainability"
       ]
     },
     {
@@ -1058,18 +1058,6 @@
       ]
     },
     {
-      "title": "LPD-MAX LPD-503",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-17T12:00:00+00:00",
-      "display_date": "Dec 17, 2026",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equip...",
-      "topics": [
-        "Cybersecurity Risk",
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
       "title": "Netis Systems MW5360",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-06",
       "source": "CISA Cybersecurity Advisories",
@@ -1089,6 +1077,18 @@
       "summary": "View CSAF Summary Successful exploitation of these vulnerabilities could allow an attacker to disclosure information and execute arbitrary code. The following versions of Oxford Instruments Imaris Viewer are affected: Imaris Viewer <=11.01 (CVE-2026-155310, CVE-2026-155311) CVSS ...",
       "topics": [
         "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "LPD-MAX LPD-503",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-04",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-17T12:00:00+00:00",
+      "display_date": "Dec 17, 2026",
+      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated attacker to view and modify the device's network and Modbus configuration. The following versions of LPD-MAX LPD-503 are affected: LPD-503 vers:all/* (CVE-2026-123793) CVSS Vendor Equip...",
+      "topics": [
+        "Cybersecurity Risk",
+        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -1269,69 +1269,15 @@
       ]
     },
     {
-      "title": "Siemens WIBU CodeMeter Runtime",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+      "title": "Schneider Electric Google Brotli Decoder",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected ...",
+      "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, inclu...",
       "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens SICAM FCM Configurator",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not y...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens SIMATIC S7-1500",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availa...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens SIMATIC S7 PLCs Web Server",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-14",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two HTTP request smuggling vulnerabilities in the integrated web server that could allow an unauthenticated remote attacker to cause HTTP request desynchronization when the affected devices are deployed behind an intermediate HTTP...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Advance Care IP Nurse Call System",
-      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-349-01",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Successful exploitation of this vulnerability could allow an unauthenticated remote attacker to modify the device settings. The following versions of Advance Care IP Nurse Call System are affected: IP Nurse Call System (web management interface) vers:all/* (CVE-...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Siemens Building X Access for Android/iOS",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Sieme...",
-      "topics": [
-        "Cybersecurity Risk"
+        "Cybersecurity Risk",
+        "Operational & Enterprise Risk"
       ]
     },
     {
@@ -1346,12 +1292,12 @@
       ]
     },
     {
-      "title": "Schneider Electric PowerLogic Engineering Suite",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
+      "title": "Siemens SIMATIC S7 PLCs Web Server",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment fo...",
+      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain multiple vulnerabilities in the integrated web server that could allow remote attackers to retain unauthorized access through active sessions or perform unintended PLC variable writes through cross-site request forgery. Successful...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1368,15 +1314,58 @@
       ]
     },
     {
-      "title": "Schneider Electric Google Brotli Decoder",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
+      "title": "Schneider Electric PowerLogic Engineering Suite",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-05",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, inclu...",
+      "summary": "View CSAF Summary Schneider Electric is aware of a vulnerability in its PowerLogic Engineering Suite (PLES) product The PowerLogic Engineering Suite (PLES) product is a configuration software for digital protection, metering and control devices, providing a unified environment fo...",
       "topics": [
-        "Cybersecurity Risk",
-        "Operational & Enterprise Risk"
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens WIBU CodeMeter Runtime",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-17",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected ...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Building X Access for Android/iOS",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-06",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary Building X Access app contains multiple vulnerabilities related to handling of OAuth authorization. These vulnerabilities could allow attackers to obtain access tokens and potentially gain unauthorized access to affected application functionality and data. Sieme...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens SIMATIC S7-1500",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-15",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary SIMATIC S7-1500 devices contain two vulnerabilities in PUT/GET and BRCV SFB that could allow an unauthenticated remote attacker to disclose unintended memory contents or cause a denial-of-service condition, potentially compromising the confidentiality and availa...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens SICAM FCM Configurator",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-12",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary SICAM FCM Configurator contains a Directory Path Traversal Vulnerability that allows an attacker to overwrite local files, which can lead to arbitrary code execution. Siemens is preparing fixes and recommends mitigations for products where fixes are not or not y...",
+      "topics": [
+        "Cybersecurity Risk"
       ]
     },
     {
@@ -1567,17 +1556,6 @@
       ]
     },
     {
-      "title": "Justice Dept. Plans FCPA Ramp-Up",
-      "link": "https://www.radicalcompliance.com/2026/12/10/justice-dept-plans-fcpa-ramp-up/",
-      "source": "Radical Compliance",
-      "date": "2026-12-10T17:35:54+00:00",
-      "display_date": "Dec 10, 2026",
-      "summary": "Brace yourselves, compliance officers! The Justice Department is hiring more FCPA prosecutors — like, nearly doubling the team in weeks to come, with even more hires after that — and plans to put those people to use in 2027 with a stepped up pipeline of cases, according to the Ju...",
-      "topics": [
-        "Regulatory Change"
-      ]
-    },
-    {
       "title": "Comptroller Gould Statement on Modernizing the Regulatory Capital Framework",
       "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-113.html",
       "source": "Office of the Comptroller of the Currency",
@@ -1761,17 +1739,6 @@
       "date": "2026-12-03T10:00:00+00:00",
       "display_date": "Dec 03, 2026",
       "summary": "Yesterday, we explained that we had identified weaknesses in the claims management market.Those weaknesses are being exploited through widespread poor practice and in some instances suspected criminality.Third-party litigation funding (litigation funding) provides the financial m...",
-      "topics": [
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "OCC Clarifies Bank Authority to Invest in Venture Capital Funds",
-      "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-110.html",
-      "source": "Office of the Comptroller of the Currency",
-      "date": "2026-12-02T21:00:00+00:00",
-      "display_date": "Dec 02, 2026",
-      "summary": "The Office of the Comptroller of the Currency (OCC) today confirmed national banks' authority to invest in certain venture capital funds.",
       "topics": [
         "Operational & Enterprise Risk"
       ]
