@@ -1,14 +1,47 @@
 {
-  "last_updated": "December 31, 2026 11:54 UTC",
-  "total_count": 197,
+  "last_updated": "December 31, 2026 19:29 UTC",
+  "total_count": 193,
   "articles": [
     {
-      "title": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems - Reuters",
+      "title": "Kering Scrapped 157,000 Unsold Luxury Products in 2025",
+      "link": "https://www.wsj.com/business/retail/kering-scrapped-157-000-unsold-luxury-products-in-2025-0aad2028?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2026-12-31T17:46:00+00:00",
+      "display_date": "Dec 31, 2026",
+      "summary": "The French company, which owns Gucci, Saint Laurent and Bottega Veneta, disclosed for the first time how many unsold products it discarded under a new European law seeking to hold companies responsible for their environmental impact.",
+      "topics": [
+        "ESG & Sustainability"
+      ]
+    },
+    {
+      "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-31T16:41:14+00:00",
+      "display_date": "Dec 31, 2026",
+      "summary": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "CISA Adds One Known Exploited Vulnerability to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/31/cisa-adds-one-known-exploited-vulnerability-catalog",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-31T12:00:00+00:00",
+      "display_date": "Dec 31, 2026",
+      "summary": "CISA has added one new vulnerability to its Known Exploited Vulnerabilities (KEV) Catalog , based on evidence of active exploitation. CVE-2026-160777 Halo Service Solutions HaloPSA Authentication Bypass Using an Alternate Path or Channel Vulnerability This type of vulnerability i...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed - Reuters",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxNQ3pzcnhVYWh0QWFrMkd1eURKUk9qdFNiSVBCekpCN3FrRURQZWVuZXZadHJYbFpZWllBamNYWTl1eFFCWk5vWWkweDBjMXkwSjJPeGRnZzBYTENleDJkNXFkLURjVGNKTW5BLVZMTUh4cy0xRjRvMlBaLUtkbEFGcEx5eWtRZUlSMDNTdGJkVWpLTDZ0VmhNTkxsY0FlYnJVdm1JNk9JYThIUlFraEpHLVo3bUVfV01SbkpuNVZRNjNzUzNwUDJWQ0l6dDE5anJtRnJ0aA?oc=5",
       "source": "Reuters",
-      "date": "2026-12-31T09:20:04+00:00",
+      "date": "2026-12-31T10:46:36+00:00",
       "display_date": "Dec 31, 2026",
-      "summary": "Turkey says US must lift sanctions, restrictions after removal of S-400 systems Reuters",
+      "summary": "Turkey expects US to start lifting sanctions, restrictions as Russian-made S-400s removed Reuters",
       "topics": [
         "AML & Sanctions"
       ]
@@ -25,12 +58,12 @@
       ]
     },
     {
-      "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-31T04:51:21+00:00",
+      "title": "Brian Johnson Sworn in as CFPB Director",
+      "link": "https://www.consumerfinance.gov/about-us/newsroom/brian-johnson-sworn-in-as-cfpb-director/",
+      "source": "CFPB Newsroom",
+      "date": "2026-12-31T05:00:00+00:00",
       "display_date": "Dec 31, 2026",
-      "summary": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges Reuters",
+      "summary": "Today, Brian Johnson was sworn in as the Director of the Consumer Financial Protection Bureau (CFPB). Mr. Johnson was appointed to head the CFPB by President Donald Trump. He previously served as the CFPB Deputy Director during President Trump’s first administration.",
       "topics": [
         "Enforcement Actions"
       ]
@@ -146,6 +179,17 @@
       ]
     },
     {
+      "title": "Specialist fee Medicare penalty plan masks government underinvestment in health - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcFJDQ29EcDdrQWF0TnFBWUNPN29VS2pBRXppdERSZk9IOEMwOFZ1Z29Jc1h6VDB1MW1LQlV5bUU4aEd4ajhkc2FUV0U4dkM2eDRReUd6R0VmUm02U3JfX3pVTFpXTXNNOEZfU3pnN2RLYmJsM0M0QlNiNm9jR1dxZHRNUTJRQlFYR21Sal9MLXN5NkYtUFU0ZWk5WnBkUWRVSmJMNy05d3lvazIyampSX19peS11cm5pajJSOVFZNDQ5NzMzX1ZkTmxMZDROOXcxZ0xnOENnM2JDN0gybWlOOEV2VUR3U1hTNXJUT0lFQ3htdw?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-30T18:05:49+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "Specialist fee Medicare penalty plan masks government underinvestment in health The Australian",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
       "title": "OCC Reports Third Quarter 2026 Bank Trading Revenue",
       "link": "https://www.occ.gov/news-issuances/news-releases/2026/nr-occ-2026-120.html",
       "source": "Office of the Comptroller of the Currency",
@@ -176,17 +220,6 @@
       "summary": "Ricardo Salinas Pliego, one of Mexico’s richest people, alleges that fraudsters posed as Astor bankers to perpetrate “the perfect fraud”.",
       "topics": [
         "Enforcement Actions"
-      ]
-    },
-    {
-      "title": "OncoSil Medical Submits EU and UK Regulatory Application for Percutaneous Administration and Use in Addition to Systemic Therapy - Key points - AFR",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPdUFOaHBrVE9QRXp2dlBiRlZnemFHWE1uLUFEQnVscFhfXzNldDNZSUtiOUhkRFcxbmZtRWhSMzVOcy1BTWJJYkFzTWx3SHJJTVpuZ2hhT0g1VEZtZ0ZrVDYxVGtuNVNLb3pNb0F5RWVGMUE3VWVpLUh2WmF4UGZ6Q3dmMHhRTHZ6Y25xcVd5bw?oc=5",
-      "source": "AFR",
-      "date": "2026-12-30T06:44:56+00:00",
-      "display_date": "Dec 30, 2026",
-      "summary": "OncoSil Medical Submits EU and UK Regulatory Application for Percutaneous Administration and Use in Addition to Systemic Therapy - Key points AFR",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -255,28 +288,6 @@
       "summary": "KrebsOnSecurity celebrates its 17th anniversary today! Congratulations on making it through a rather tumultuous year that ceaselessly tested us on nearly everything we've learned about security. Despite featuring far fewer stories than ever before, somehow this blog attracted a r...",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Google says hacker stole code of two Gemini AI models in data breach - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPTl9XaktTYjRCMlNwZ3Y4LXdkREFPTXpUY0tjYWQycjlrc3A2S1gyd0JDM29QbmdJUWJPMUMxMTJtb1lfVVZnQlZreXJUMUIyTGlMSXNjLTA5VkhmLW9OOE1qQ2E1emJ4Sjc4dG5EMy0xekpObzFpVEkwZVljV1pKS3NjTnJ4b2wwSDExZV9kYkFSeGhUSVhTQTBWVTAzWnpwTG9YZlZnN2NFZDRjUHNqREhLSVRReTM5R2ZJMGpLdEdmTEZy?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-29T22:13:28+00:00",
-      "display_date": "Dec 29, 2026",
-      "summary": "Google says hacker stole code of two Gemini AI models in data breach Reuters",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets - Bloomberg.com",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaWZsNS1DSFN4Y3ZvdzJzWWQ0Rk9qZ3VEYV9Sb0lIcVpyMUZwLUpyRGpyRVZjcU04OHFEalB1TDdHejFkV0dyT0oycVBPYzdaRDloLTluTnNnQXc4TlljYWZPNGdjdjBkZk13aTdiakNkV1d1RGFHSVVpa2xzbTViT0RlQWVJQW0temwxQU03VEVJYTl1UXhtd0I4M1kwaTZFanlNY2xjOGRpUmlqd09SQlh3ZVF1SVN4Umx3?oc=5",
-      "source": "Bloomberg.com",
-      "date": "2026-12-29T22:00:26+00:00",
-      "display_date": "Dec 29, 2026",
-      "summary": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets Bloomberg.com",
-      "topics": [
-        "Regulatory Change"
       ]
     },
     {
@@ -502,17 +513,6 @@
       ]
     },
     {
-      "title": "Singapore Charges Megaspeed Over Transfer of Servers With Nvidia AI Chips",
-      "link": "https://www.wsj.com/world/china/singapore-charges-megaspeed-over-transfer-of-servers-with-nvidia-ai-chips-e4704f84?mod=pls_whats_news_us_business_f",
-      "source": "Wall Street Journal",
-      "date": "2026-12-28T06:07:00+00:00",
-      "display_date": "Dec 28, 2026",
-      "summary": "Authorities said the company whose executive had an affair with Jensen Huang conspired to illegally transfer nearly $162 million worth of servers.",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQSWVHVGhNRHZnS0s2b0N4Unk4SVNKVlBPaHY4OHRRSHhqMm15TDhmbGt6aHZDMUdMaVo4ODdRTFVDbTZrWUhaaHhFS1Bla1BLdUVDVWZOM0I5ckhwNzV2aTlJMi1WUjZETkx2VURqTkd1X3B5SFVzYnJ5ZGVFcDRiX1pNZEdpRkpIMlRNdUVtdVgzTWZJV0JxaHczeFJGd0pvWW1hX3BwN0FXcXZR?oc=5",
       "source": "Bloomberg.com",
@@ -521,17 +521,6 @@
       "summary": "AI Supply Chain Firms Crowd Hong Kong’s Year-End IPO Rush Bloomberg.com",
       "topics": [
         "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "The card or cash dilemma in the cyber attack world",
-      "link": "https://www.abc.net.au/news/2026-12-28/cash-resurgence-following-more-cyber-attacks-and-online-outages/107513368",
-      "source": "ABC News Business (AU)",
-      "date": "2026-12-28T02:16:35+00:00",
-      "display_date": "Dec 28, 2026",
-      "summary": "While governments around the world are advising people to stock up on cash and food supplies, Australia's government was urging people not to panic in the lead-up to Christmas.",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -565,17 +554,6 @@
       "summary": "Contractor error triggers court data breach in India and New Zealand The Australian",
       "topics": [
         "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "NDIS crackdown ‘bearing fruit’ as fraud catchers record best year - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPcXUwb2lvSl9wUE5oWUlnN0ItZndscTdJOEhLaWhqNGdrT2taQ1VsOUZpTmFQMjlzb00xNEtBZm8zVXB0bk5KRnQ0MGZxaHloa3dpckZZMFFPZ2NJSWVRQk52b19rcG1iYjhubGVhZ1BzMG9TNUVDd3E0UFhpTDJSSXpBYzEwMWQ5N3hucVpqTWZXeUNVUlJLbV9wOG1WQWdmdWc1QzJINWhrZnI2S0xxNEtLNVdiNDh4dmlKODR1Rlc1a2VkaXdhSlJ4Y3dfUW5WY0VZdC1WX3BHQTVRcWZPdjQ4Z25oOXBPTkE?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-26T22:42:00+00:00",
-      "display_date": "Dec 26, 2026",
-      "summary": "NDIS crackdown ‘bearing fruit’ as fraud catchers record best year The Australian",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -1324,29 +1302,6 @@
       ]
     },
     {
-      "title": "Schneider Electric Google Brotli Decoder",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Schneider Electric is aware of a critical vulnerability, commonly referred to as Node2Shell, Brotli2Shell, HTTP2Shell, or Broccoli2Shell, affecting the Google Brotli decompression library. This vulnerability impacts several third-party software components, inclu...",
-      "topics": [
-        "Cybersecurity Risk",
-        "Operational & Enterprise Risk"
-      ]
-    },
-    {
-      "title": "Siemens debsbom",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
-      "source": "CISA Cybersecurity Advisories",
-      "date": "2026-12-15T12:00:00+00:00",
-      "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages...",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "Siemens SIMATIC S7 PLCs Web Server",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
       "source": "CISA Cybersecurity Advisories",
@@ -1358,12 +1313,12 @@
       ]
     },
     {
-      "title": "Siemens Tecnomatix Plant Simulation",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+      "title": "Siemens debsbom",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
       "source": "CISA Cybersecurity Advisories",
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
-      "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arb...",
+      "summary": "View CSAF Summary debsbom contains an improper checksum verification vulnerability in its download functionality that could allow an attacker to introduce modified source files without detection. Successful exploitation could compromise the integrity of downloaded source packages...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -1386,6 +1341,17 @@
       "date": "2026-12-15T12:00:00+00:00",
       "display_date": "Dec 15, 2026",
       "summary": "View CSAF Summary WIBU Systems published information about multiple vulnerabilities and associated fix releases of CodeMeter Runtime, a product provided by WIBU Systems and used in several Siemens industrial products. Siemens has released new versions for several of the affected ...",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Siemens Tecnomatix Plant Simulation",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-16",
+      "source": "CISA Cybersecurity Advisories",
+      "date": "2026-12-15T12:00:00+00:00",
+      "display_date": "Dec 15, 2026",
+      "summary": "View CSAF Summary Siemens Tecnomatix Plant Simulation contains two file parsing vulnerabilities that could be triggered when the application reads files in the SPP format. If a user is tricked into opening a malicious file, this could cause the application to crash or lead to arb...",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -2175,17 +2141,6 @@
       "topics": [
         "Enforcement Actions",
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "2024 HMDA Data on Mortgage Lending Now Available",
-      "link": "https://www.consumerfinance.gov/about-us/newsroom/2024-hmda-data-on-mortgage-lending-now-available/",
-      "source": "CFPB Newsroom",
-      "date": "2025-03-31T04:00:00+00:00",
-      "display_date": "Mar 31, 2025",
-      "summary": "The published data contain loan-level information filed by financial institutions and modified to protect consumer privacy.",
-      "topics": [
-        "Data Privacy"
       ]
     }
   ]
