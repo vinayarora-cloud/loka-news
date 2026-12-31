@@ -1,7 +1,29 @@
 {
-  "last_updated": "December 30, 2026 23:18 UTC",
-  "total_count": 192,
+  "last_updated": "December 31, 2026 00:52 UTC",
+  "total_count": 196,
   "articles": [
+    {
+      "title": "Woolworths sets January online return after cyber crisis - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxObE5JVjNidS1JbjRZLXotRUFYcmcweE9xTlNXQ1pSenEtcEtXT2JIYXdwVGk2YnpiMG9qLTU1NTdkVmRzR25MNDhvb29fNFg5Qmx5VTJyeV93ZzJ2ZVV1bWpONjBFSGVNQkZiUEo5ZWtqWVRSZi0wbWJTU0VUbHpveHJzb19fN0N3bnpjRlFMa1M1Wm9NTzNSUlhjRUNhVTg0RUdoRTlpYUtxQmE3a0ExZ1ZDam1RLW1qOE9pY0JTZGRqTWRLSzB5NGNYSEhjWFN2VmFSUVpvR3A2M1RCS3EtS0ZwV2lvVlhoN2hUMFJDeVVSVWFLU0tMeF9NYVdUUUNNeWtDM09weGRFZlYwN0xTSlMtTQ?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-30T23:57:46+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "Woolworths sets January online return after cyber crisis The Australian",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Update on Woolworths Group cyber incidents - AFR",
+      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTVN5T2NRczZkanB0cUFTTXl1S2JlWXBjaU9DVUkwdzRBY0NkMEtJb2EyQ3FNOHd0Y19WOUNDaXJFbE9WZE1uVjVFRnVEbEtsbEZDOUdsX1drd3NjVGZ4Q3hNMDVEOGNFYzl0UGh4akVWcG9BVHJNWU9jVHZiQ3IxYzlqcEh4VDRZVWtCeXgtTQ?oc=5",
+      "source": "AFR",
+      "date": "2026-12-30T22:53:06+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "Update on Woolworths Group cyber incidents AFR",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
     {
       "title": "UK data regulator issues guidance on automated decision-making",
       "link": "https://www.complianceweek.com/regulatory-policy/uk-data-regulator-issues-guidance-on-automated-decision-making/",
@@ -44,6 +66,17 @@
       "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, source says Reuters",
       "topics": [
         "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Anthropic pulls hidden tracking code after user backlash - AFR",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRTAyMmxFMEJJVHVBZmcxZG9zY2VrMzhSVklYMUNmVkV2NGVkSHFSZVdVZDQ2VjhBa3NiUTBqQXFlX0JxUnZuU21BYXpZNEwxVGo5cmVSLTZYektXSnJWWWRPdFhaUFctX0tWZnl5bnVsWS1yYkpqY3hqX0lPQ1diRExtN3BCazAwMDVqYVVnbFA0eHUzeGRoUWIycTN4LXFHNDNGbl9B?oc=5",
+      "source": "AFR",
+      "date": "2026-12-30T19:07:00+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "Anthropic pulls hidden tracking code after user backlash AFR",
+      "topics": [
+        "Data Privacy"
       ]
     },
     {
@@ -102,6 +135,17 @@
       ]
     },
     {
+      "title": "Cyber incident leaves MyBudget clients locked out for more than a week - AFR",
+      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPOXZSMTNZdDlKdWVqRHA5T1Vqb2VGQ3N5VGtSX3FhazE0djRiS0N6Xzg5SmpfZVlBUHZVWkM1N0FYVURWVWstMUtERHJMS3VWbFhCSHBlX2d1OS1HQ1VHOU9rZ1V1bWpoaUIzMHZDbUVHbXAxYVl2SFhTdXhsOEZ1dFlTZHRZWmdwV2czTkowTUpIUjhRZ0lzMm5MNW9nRkl3b2lWYXlVcFlnVzVNT2l4RnpGTHI4STdXNnBodnUwaVdpZF9ieTkxUVQ5N01IMnkt?oc=5",
+      "source": "AFR",
+      "date": "2026-12-30T05:56:00+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "Cyber incident leaves MyBudget clients locked out for more than a week AFR",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "Prosecutor casts doubt on Elizabeth Holmes's fraud appeal",
       "link": "https://www.abc.net.au/news/2026-12-30/elizabeth-holmes-appeal-court/107545100",
       "source": "ABC News Business (AU)",
@@ -113,12 +157,12 @@
       ]
     },
     {
-      "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts - Bloomberg",
+      "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-30T01:32:00+00:00",
       "display_date": "Dec 30, 2026",
-      "summary": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts Bloomberg",
+      "summary": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts Bloomberg.com",
       "topics": [
         "Cybersecurity Risk"
       ]
