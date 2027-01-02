@@ -1,24 +1,34 @@
 {
-  "last_updated": "January 01, 2027 21:56 UTC",
+  "last_updated": "January 02, 2027 04:45 UTC",
   "total_count": 199,
   "articles": [
     {
-      "title": "Anthropic to audit data practices, vendor ties after privacy incidents - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPaDBkVGJhR2kyXzlsWGZ2RFJKVmw0ek9nUjRMX0hpTkRfMm40LU9TT2RIVjFBVlVERUxWenFFb2tHX3JyX0hteXpXSnRHTGN3TDF0TWY0Tmt4ZGllT3k0b2J0elphQzVhWGlQLXRodVdQcTAtTjB2ZVRqbHZrSk9GZ3JhUzFPU2doaUJic0RNRWljelN4M0ZvSV9IU1pwSmtyNGpwQTh5SkhoSFlCQWdMWg?oc=5",
-      "source": "Reuters",
-      "date": "2027-01-01T14:07:09+00:00",
-      "display_date": "Jan 01, 2027",
-      "summary": "Anthropic to audit data practices, vendor ties after privacy incidents Reuters",
+      "title": "AI Companies Face Backlash Over Mishandling of User Data",
+      "link": "https://www.wsj.com/tech/ai/ai-companies-face-backlash-over-mishandling-of-user-data-e7187356?mod=pls_whats_news_us_business_f",
+      "source": "Wall Street Journal",
+      "date": "2027-01-02T04:22:00+00:00",
+      "display_date": "Jan 02, 2027",
+      "summary": "Privacy failures at Anthropic and OpenAI are prompting some developers to re-examine how cloud-based AI tools collect and share user data.",
       "topics": [
-        "Data Privacy",
-        "Operational & Enterprise Risk"
+        "Data Privacy"
+      ]
+    },
+    {
+      "title": "Compliance without a rulebook: How OKX is preparing for crypto regulation",
+      "link": "https://www.complianceweek.com/cryptocurrency-and-digital-assets/compliance-without-a-rulebook-how-okx-is-preparing-for-crypto-regulation/",
+      "source": "Compliance Week",
+      "date": "2027-01-02T01:55:01+00:00",
+      "display_date": "Jan 02, 2027",
+      "summary": "OKX compliance chief Jonathan Brockmeier explains how he builds programs for crypto rules that don’t exist yet and why trust matters more than minimum standards. The post Compliance without a rulebook: How OKX is preparing for crypto regulation appeared first on Compliance Week .",
+      "topics": [
+        "Regulatory Change"
       ]
     },
     {
       "title": "Cuban attack shows why Trump’s foreign policy causes concern - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxPT1V1ZWp3UjBXeFpuX0pSQ19oLW1ISGduV3RBbXVMa2VvYVBETWg0S3g1VjRiS1ByWl9ZdEZXeTNlT1ZzWWlFanljZGVEYm1Ga2tXSU0zN1NEczZ0ck5QLW5HTXF4dXBZNk03dEVPU0FUSlRfemZha1FUZmJmbjl5RTZ5dzAxM3NmYlAzbTNGQWpKbVUyazhRSUdlb0lPeUh6dlUydkNwSjdLV0did2tSY3gyd3dhQkFtMVdYT3RIYUczTnhodDY3RC1kcUJlYzBzRWZESW04Qkh1ZzA4N2lqdUlheUJvYks4Z0E?oc=5",
       "source": "The Australian",
-      "date": "2027-01-01T13:41:54+00:00",
+      "date": "2027-01-01T14:12:00+00:00",
       "display_date": "Jan 01, 2027",
       "summary": "Cuban attack shows why Trump’s foreign policy causes concern The Australian",
       "topics": [
@@ -51,7 +61,7 @@
       "title": "Are you hoarding too much data? Regulator warns big business - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV1hSNmN6SV84VUxLRzI1ZV8xTUhPc1VZNV9sdVViOVpDT2p0a1NXTVpUeVJ2eDVLTUJfWElwVVVyTlE1Mmo4ZjZwVEFtd2cxMHh6MVB2ZFVKeGFDMGp4N3NYUU5aSWxnSWZEeVV5ejM5X0RXNmx2Z2JIRW1uSFUzdjBhTk1PdmYxcDhmY1hiSXREcXZGbTB4RnJPQ0dnT3VZZWtfaHF4MHNZTnFqMEtTTlFrLUhwUVFVVkNLdlZiX29DeGctQnhQME41TnJfMXJZMzk2NnFmOU54MUR1bm03R1lYdGc2UQ?oc=5",
       "source": "The Australian",
-      "date": "2027-01-01T05:31:53+00:00",
+      "date": "2027-01-01T06:02:00+00:00",
       "display_date": "Jan 01, 2027",
       "summary": "Are you hoarding too much data? Regulator warns big business The Australian",
       "topics": [
@@ -65,17 +75,6 @@
       "date": "2027-01-01T05:30:00+00:00",
       "display_date": "Jan 01, 2027",
       "summary": "The pharmacy chain is the latest in a string of major retailers to suffer cybersecurity breaches, alongside Smiggle and Peter Alexander.",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
-      "title": "Chemist Warehouse customers hit by cybersecurity breach - AFR",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWJjSUZ3TzVwbGh3dEVGdkFlVDVEWDV2MXBVVGQzMjhsX2QxdTRWVldDVnpzSHlIOUJfSXpGRWg5NDFVV1VUbUlDZW1STWhfN0hIRFcxNnVHbGdOUUxaM1RLc1ZxQUNFMFVnS01UQ1ZOMmtzUnREUV83eThCR2J2ejctbTVCdWdpMEpBQ3VwcUc5OEhnSzItTmh2a1Q1c2FRVUlabEYxa2ZUTTEw?oc=5",
-      "source": "AFR",
-      "date": "2027-01-01T05:10:00+00:00",
-      "display_date": "Jan 01, 2027",
-      "summary": "Chemist Warehouse customers hit by cybersecurity breach AFR",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -103,12 +102,23 @@
       ]
     },
     {
-      "title": "China Sets Framework for Retaliation Against Financial Sanctions - Bloomberg",
+      "title": "Top cyber spy agency issues rare AI threat warning to business over vulnerable algorithms - AFR",
+      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEFTV0NpdXQzd2lmSjhsdm9MRmlWRm9jTVRkSFI0OE8zMGdoOXUtcVh4MGNNekxuWXVCSzdtVmpQTzJZNEtvRWY3OUxKMW9GbTMzXzlLRmFEUnZBSk9pR2RHWTQwWEFEWEw2ak5vWDRRY05LVXlZemFyUUhLN0pNZGpvZm0tQ0ZLdzI0OWFuSGM4NmNMVXNNVndHRXYtOUo4ZE5aZVdDaFhOcmFsckpFVFVxbElxdw?oc=5",
+      "source": "AFR",
+      "date": "2027-01-01T01:55:00+00:00",
+      "display_date": "Jan 01, 2027",
+      "summary": "Top cyber spy agency issues rare AI threat warning to business over vulnerable algorithms AFR",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "China Sets Framework for Retaliation Against Financial Sanctions - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc0ttaHd3Uld3Wno2akl1dHlGUTdyZUptUEdIRnJzTDNqOWw0R2hUOF83U2lRVHdnQ2NzSlFscG1XbmNpd2tqYlQya0tVSlRmdGNHV0M2ZXNOYlFzcGlpcDFpOUFVc0VNZEQzeF9QMTBkX25EcEgwWTNfQ3pNNFlPYjdlSkxLUHkyT2MyZ0x5LThfTzhSVjh3OUZsUQ?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-31T21:19:08+00:00",
       "display_date": "Dec 31, 2026",
-      "summary": "China Sets Framework for Retaliation Against Financial Sanctions Bloomberg",
+      "summary": "China Sets Framework for Retaliation Against Financial Sanctions Bloomberg.com",
       "topics": [
         "Regulatory Change",
         "AML & Sanctions"
@@ -214,17 +224,6 @@
       ]
     },
     {
-      "title": "Update on Woolworths Group cyber incidents - AFR",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxOTVN5T2NRczZkanB0cUFTTXl1S2JlWXBjaU9DVUkwdzRBY0NkMEtJb2EyQ3FNOHd0Y19WOUNDaXJFbE9WZE1uVjVFRnVEbEtsbEZDOUdsX1drd3NjVGZ4Q3hNMDVEOGNFYzl0UGh4akVWcG9BVHJNWU9jVHZiQ3IxYzlqcEh4VDRZVWtCeXgtTQ?oc=5",
-      "source": "AFR",
-      "date": "2026-12-30T22:53:06+00:00",
-      "display_date": "Dec 30, 2026",
-      "summary": "Update on Woolworths Group cyber incidents AFR",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "UK data regulator issues guidance on automated decision-making",
       "link": "https://www.complianceweek.com/regulatory-policy/uk-data-regulator-issues-guidance-on-automated-decision-making/",
       "source": "Compliance Week",
@@ -258,17 +257,6 @@
       ]
     },
     {
-      "title": "LVMH, Hermès heir Nicolas Puech reach settlement on lost Hermès shares - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNWWgzd2RoZmZUOTBwa203N3J0R0lWSmdiZnF0bGFsYmNWcVRIR2JUQ2pkYVBZUzV0NU9xMU9DaGZBT1NLTXpITXJBM2dJNkh6Y1V3bUdQTkx0TmMwRkp3SlBNSUQ0Zmw4eVpteFhkeGlncy1KTnNQaGRuNF9udks5WkJJNWtla29ZMWc1cmd0c3luZVVTTG11ZU03XzZCZkZzTGlvQTdIcXY0bXVGTWY0LUFUZkUyY1RBRFl6YVFEQXRiVnhjTGc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-30T20:36:48+00:00",
-      "display_date": "Dec 30, 2026",
-      "summary": "LVMH, Hermès heir Nicolas Puech reach settlement on lost Hermès shares Reuters",
-      "topics": [
-        "Enforcement Actions"
-      ]
-    },
-    {
       "title": "Anthropic pulls hidden tracking code after user backlash - AFR",
       "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRTAyMmxFMEJJVHVBZmcxZG9zY2VrMzhSVklYMUNmVkV2NGVkSHFSZVdVZDQ2VjhBa3NiUTBqQXFlX0JxUnZuU21BYXpZNEwxVGo5cmVSLTZYektXSnJWWWRPdFhaUFctX0tWZnl5bnVsWS1yYkpqY3hqX0lPQ1diRExtN3BCazAwMDVqYVVnbFA0eHUzeGRoUWIycTN4LXFHNDNGbl9B?oc=5",
       "source": "AFR",
@@ -299,6 +287,17 @@
       "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says Reuters",
       "topics": [
         "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Specialist fee Medicare penalty plan masks government underinvestment in health - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxQcFJDQ29EcDdrQWF0TnFBWUNPN29VS2pBRXppdERSZk9IOEMwOFZ1Z29Jc1h6VDB1MW1LQlV5bUU4aEd4ajhkc2FUV0U4dkM2eDRReUd6R0VmUm02U3JfX3pVTFpXTXNNOEZfU3pnN2RLYmJsM0M0QlNiNm9jR1dxZHRNUTJRQlFYR21Sal9MLXN5NkYtUFU0ZWk5WnBkUWRVSmJMNy05d3lvazIyampSX19peS11cm5pajJSOVFZNDQ5NzMzX1ZkTmxMZDROOXcxZ0xnOENnM2JDN0gybWlOOEV2VUR3U1hTNXJUT0lFQ3htdw?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-30T18:00:00+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "Specialist fee Medicare penalty plan masks government underinvestment in health The Australian",
+      "topics": [
+        "Enforcement Actions"
       ]
     },
     {
@@ -346,6 +345,17 @@
       ]
     },
     {
+      "title": "Woolworths revives Milkrun app after $1bn cyber attack - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVi0tTUZGaVRYbVF5NEk1Y1JqVVBEcGJkTWFPVllJQk52X0phTFhMMl9hUnE0T3FZNFJxT3Niem1WVnV1Yk9oVkI3ZFc0Y3I2YWRHYThvbFQyaUJFS3NVcEtDcGp0TjE5TXlzcHhrSTAzX3BNNHV3LWJHdnBBc2JxaDV0SzBXR0ktN19EZTN5aE9Cd2VSN2o2Y0dTNWdWYXRwVG1idU8waFJ1WVo5YzVQRjJGNmFxZjhqRmhGM3NUSmVWbVBpTjNiWjc5cUlnOGpTWldwR0dOR0JiUHJkVXUyejBkYktZM2l3R0taVGg5ZDJtWkF0NVU3Rm5kLVhPbFVka1dFRk5LZ2ljMlBjU2FOeExCaw?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-30T05:39:00+00:00",
+      "display_date": "Dec 30, 2026",
+      "summary": "Woolworths revives Milkrun app after $1bn cyber attack The Australian",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "‘Heavy lesson’: Bunnings, Woolworths and Kmart hacks to push Aussie cyber bill past $9bn - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQkRVWWpBUGV0MmRMWW1fUHE0X190WEZ6YnlBWkd6cGp3MUVob1M1WnFxTU1xWXEwNnM5aGVMeWZ1M2QtWTlTY1ZaS1lOejNKVUdZZG0ya3F6ZG1CVDduNlZtQVI5X21NYk9OX2hqOEhHanBTSFY1Qmp2cDMzU251VDJLV2FLYTRsUExkb19qem9KOEJsaUMwcDhIejJoZ0otdGxDYzFfVFVTMUlfMFFrbEYxdndPVVNscld1M2Q5Tnd2dDg1cGQ2YmFQZG5VRjVmS2VUSTVHNFlRZzBfOGZyWUdlcGM3TDh4ZE4zQURUaUJ5Vjg?oc=5",
       "source": "The Australian",
@@ -368,12 +378,12 @@
       ]
     },
     {
-      "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts - Bloomberg",
+      "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-30T01:32:00+00:00",
       "display_date": "Dec 30, 2026",
-      "summary": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts Bloomberg",
+      "summary": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts Bloomberg.com",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -425,12 +435,12 @@
       ]
     },
     {
-      "title": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets - Bloomberg",
+      "title": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets - Bloomberg.com",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaWZsNS1DSFN4Y3ZvdzJzWWQ0Rk9qZ3VEYV9Sb0lIcVpyMUZwLUpyRGpyRVZjcU04OHFEalB1TDdHejFkV0dyT0oycVBPYzdaRDloLTluTnNnQXc4TlljYWZPNGdjdjBkZk13aTdiakNkV1d1RGFHSVVpa2xzbTViT0RlQWVJQW0temwxQU03VEVJYTl1UXhtd0I4M1kwaTZFanlNY2xjOGRpUmlqd09SQlh3ZVF1SVN4Umx3?oc=5",
-      "source": "Bloomberg",
+      "source": "Bloomberg.com",
       "date": "2026-12-29T22:00:26+00:00",
       "display_date": "Dec 29, 2026",
-      "summary": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets Bloomberg",
+      "summary": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets Bloomberg.com",
       "topics": [
         "Regulatory Change"
       ]
@@ -778,17 +788,6 @@
       "summary": "The FCA is investigating Own Gold Global Limited, which has been offering loan note investments. A loan note or mini-bond usually involves lending money to a company for a set period in return for interest.The investigation covers 3 areas:Carrying out regulated activities without...",
       "topics": [
         "Regulatory Change"
-      ]
-    },
-    {
-      "title": "Compliance lessons from Nvidia as we close out 2026",
-      "link": "https://www.complianceweek.com/opinion/compliance-lessons-from-nvidia-as-we-close-out-2026/",
-      "source": "Compliance Week",
-      "date": "2026-12-23T08:10:43+00:00",
-      "display_date": "Dec 23, 2026",
-      "summary": "Those of us who write about compliance for a living know that the phrases “corporate compliance” and “corporate governance” pass the lips of ordinary people only on the rarest of occasions. This is one of them, thanks to Nvidia and its many challenges. The post Compliance lessons...",
-      "topics": [
-        "Operational & Enterprise Risk"
       ]
     },
     {
