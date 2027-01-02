@@ -1,6 +1,6 @@
 {
-  "last_updated": "January 02, 2027 04:45 UTC",
-  "total_count": 199,
+  "last_updated": "January 02, 2027 15:02 UTC",
+  "total_count": 198,
   "articles": [
     {
       "title": "AI Companies Face Backlash Over Mishandling of User Data",
@@ -36,21 +36,10 @@
       ]
     },
     {
-      "title": "Binance Wallet suspends crypto relay services after security incident - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOY1A3Z243Z19fU0Q3N0sxd0FCZ1NsZHVLcEkzOE54c2RDWFRGNEhDbDZ1bHFZZkl6bUtjM19MRmZZNFpDVm1ycm1YbFQxVU5SXzRZVFo4WV9kaFczclh6VEU4R1E4UFFBRFN5OFltN3ZPLUkwODcyQ3YtZkRkaU5xekJycnRFRTAxbWpyR0RiQ2dhMFY4N0Q1SGRkNy1xNlNtcU9WTjJtWmdDbEF6ZWdQNHBEUzVlQ2V3T2lDXzN4OA?oc=5",
-      "source": "Reuters",
-      "date": "2027-01-01T11:54:25+00:00",
-      "display_date": "Jan 01, 2027",
-      "summary": "Binance Wallet suspends crypto relay services after security incident Reuters",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "ASD cyber warning: Hackers impersonate government spy agency in scam - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdTFqRUxQcXI5VlVkc3ZncEgyZl9keTJfcFhpSDBJNTJ3bVBlWkpVRFhnekVKZWc0SC1HaS13VEFPY3BxRXd5Q0QyQkVlVWc3RDdfbFdZMFE0NnJVcTk4QmQyNjRnZGUtakJRRjE2dG1iRUZtekJLRDZwRDNGbW02VEgxRFBFekZmRTNkdU0za055YkVvTXJQZFQtdUxiaU9lWXZuaHhnTWQ2eUFTa3UtSURLTzc2aENueWVPWjlvbVJYeG9LdE4xZGhCNm1oWXlCU2lRVE05WF93R3pWcTNyekJQQVZYamM2a1M5RWVxaVJtaE12?oc=5",
       "source": "The Australian",
-      "date": "2027-01-01T08:55:27+00:00",
+      "date": "2027-01-01T08:52:00+00:00",
       "display_date": "Jan 01, 2027",
       "summary": "ASD cyber warning: Hackers impersonate government spy agency in scam The Australian",
       "topics": [
@@ -61,7 +50,7 @@
       "title": "Are you hoarding too much data? Regulator warns big business - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxPV1hSNmN6SV84VUxLRzI1ZV8xTUhPc1VZNV9sdVViOVpDT2p0a1NXTVpUeVJ2eDVLTUJfWElwVVVyTlE1Mmo4ZjZwVEFtd2cxMHh6MVB2ZFVKeGFDMGp4N3NYUU5aSWxnSWZEeVV5ejM5X0RXNmx2Z2JIRW1uSFUzdjBhTk1PdmYxcDhmY1hiSXREcXZGbTB4RnJPQ0dnT3VZZWtfaHF4MHNZTnFqMEtTTlFrLUhwUVFVVkNLdlZiX29DeGctQnhQME41TnJfMXJZMzk2NnFmOU54MUR1bm03R1lYdGc2UQ?oc=5",
       "source": "The Australian",
-      "date": "2027-01-01T06:02:00+00:00",
+      "date": "2027-01-01T05:30:00+00:00",
       "display_date": "Jan 01, 2027",
       "summary": "Are you hoarding too much data? Regulator warns big business The Australian",
       "topics": [
@@ -75,6 +64,17 @@
       "date": "2027-01-01T05:30:00+00:00",
       "display_date": "Jan 01, 2027",
       "summary": "The pharmacy chain is the latest in a string of major retailers to suffer cybersecurity breaches, alongside Smiggle and Peter Alexander.",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "Chemist Warehouse customers hit by cybersecurity breach - AFR",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQaWJjSUZ3TzVwbGh3dEVGdkFlVDVEWDV2MXBVVGQzMjhsX2QxdTRWVldDVnpzSHlIOUJfSXpGRWg5NDFVV1VUbUlDZW1STWhfN0hIRFcxNnVHbGdOUUxaM1RLc1ZxQUNFMFVnS01UQ1ZOMmtzUnREUV83eThCR2J2ejctbTVCdWdpMEpBQ3VwcUc5OEhnSzItTmh2a1Q1c2FRVUlabEYxa2ZUTTEw?oc=5",
+      "source": "AFR",
+      "date": "2027-01-01T05:10:00+00:00",
+      "display_date": "Jan 01, 2027",
+      "summary": "Chemist Warehouse customers hit by cybersecurity breach AFR",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -102,23 +102,34 @@
       ]
     },
     {
-      "title": "Top cyber spy agency issues rare AI threat warning to business over vulnerable algorithms - AFR",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPZEFTV0NpdXQzd2lmSjhsdm9MRmlWRm9jTVRkSFI0OE8zMGdoOXUtcVh4MGNNekxuWXVCSzdtVmpQTzJZNEtvRWY3OUxKMW9GbTMzXzlLRmFEUnZBSk9pR2RHWTQwWEFEWEw2ak5vWDRRY05LVXlZemFyUUhLN0pNZGpvZm0tQ0ZLdzI0OWFuSGM4NmNMVXNNVndHRXYtOUo4ZE5aZVdDaFhOcmFsckpFVFVxbElxdw?oc=5",
-      "source": "AFR",
-      "date": "2027-01-01T01:55:00+00:00",
-      "display_date": "Jan 01, 2027",
-      "summary": "Top cyber spy agency issues rare AI threat warning to business over vulnerable algorithms AFR",
+      "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-31T23:56:07+00:00",
+      "display_date": "Dec 31, 2026",
+      "summary": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges Reuters",
       "topics": [
-        "Cybersecurity Risk"
+        "Enforcement Actions"
       ]
     },
     {
-      "title": "China Sets Framework for Retaliation Against Financial Sanctions - Bloomberg.com",
+      "title": "New York sued over children's online safety law - Reuters",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPcGgwX3dqTjNYVzFuMnZ2N1ZYUl9GRzlpdUFYZnIyOHByN3RuWFFsRTdhcllDU2ZuWDlsVGdkSEJZaU14OGlEMjFjcXJmakVaN2hmZHhhOHVSTDk0T2E5ZEgyUEF4WWVHajlPa3BVdWhZWVhSU1JjUEZQUFdOdGVXZW1SRWlTMS1KY2ZNWmF1ZXQ0UQ?oc=5",
+      "source": "Reuters",
+      "date": "2026-12-31T22:33:43+00:00",
+      "display_date": "Dec 31, 2026",
+      "summary": "New York sued over children's online safety law Reuters",
+      "topics": [
+        "Enforcement Actions"
+      ]
+    },
+    {
+      "title": "China Sets Framework for Retaliation Against Financial Sanctions - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQNE1XYjNrenJIckgtY0tnM2tZanNRQUxGS05oc0ttaHd3Uld3Wno2akl1dHlGUTdyZUptUEdIRnJzTDNqOWw0R2hUOF83U2lRVHdnQ2NzSlFscG1XbmNpd2tqYlQya0tVSlRmdGNHV0M2ZXNOYlFzcGlpcDFpOUFVc0VNZEQzeF9QMTBkX25EcEgwWTNfQ3pNNFlPYjdlSkxLUHkyT2MyZ0x5LThfTzhSVjh3OUZsUQ?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-31T21:19:08+00:00",
       "display_date": "Dec 31, 2026",
-      "summary": "China Sets Framework for Retaliation Against Financial Sanctions Bloomberg.com",
+      "summary": "China Sets Framework for Retaliation Against Financial Sanctions Bloomberg",
       "topics": [
         "Regulatory Change",
         "AML & Sanctions"
@@ -133,17 +144,6 @@
       "summary": "The French company, which owns Gucci, Saint Laurent and Bottega Veneta, disclosed for the first time how many unsold products it discarded under a new European law seeking to hold companies responsible for their environmental impact.",
       "topics": [
         "ESG & Sustainability"
-      ]
-    },
-    {
-      "title": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNeUcxMm1BNy13RDBOaWJrMlhQQ0F2RXc2MlJHTjBrRU9ud25OTkc1SzJJdFNKTFZmdHh3bTBfdkpSVURReGNZZmlsWjlUbkpka2FzNEk2NXhPX3JoVzhVTFRGV3VmTXd3WGk3cnBuei12RndCZF92THNzVUQ4R3pqbVJURjRsVUZ5N3RNU3VITklpaUVnWWRDbFhPWDZiZHFpZ2oxSHIzV2ZtTHc5YWdySmdIcFU0c3EzMTBXV2twdm96dw?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-31T16:41:14+00:00",
-      "display_date": "Dec 31, 2026",
-      "summary": "Cambodia detains North Korean on $1.2 billion cryptocurrency fraud charges Reuters",
-      "topics": [
-        "Enforcement Actions"
       ]
     },
     {
@@ -202,6 +202,17 @@
       ]
     },
     {
+      "title": "Woolworths revives Milkrun app after $1bn cyber attack - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVi0tTUZGaVRYbVF5NEk1Y1JqVVBEcGJkTWFPVllJQk52X0phTFhMMl9hUnE0T3FZNFJxT3Niem1WVnV1Yk9oVkI3ZFc0Y3I2YWRHYThvbFQyaUJFS3NVcEtDcGp0TjE5TXlzcHhrSTAzX3BNNHV3LWJHdnBBc2JxaDV0SzBXR0ktN19EZTN5aE9Cd2VSN2o2Y0dTNWdWYXRwVG1idU8waFJ1WVo5YzVQRjJGNmFxZjhqRmhGM3NUSmVWbVBpTjNiWjc5cUlnOGpTWldwR0dOR0JiUHJkVXUyejBkYktZM2l3R0taVGg5ZDJtWkF0NVU3Rm5kLVhPbFVka1dFRk5LZ2ljMlBjU2FOeExCaw?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-31T01:11:00+00:00",
+      "display_date": "Dec 31, 2026",
+      "summary": "Woolworths revives Milkrun app after $1bn cyber attack The Australian",
+      "topics": [
+        "Cybersecurity Risk"
+      ]
+    },
+    {
       "title": "Woolworths suffers $1b sales hit as online shopping stays offline",
       "link": "https://www.smh.com.au/business/companies/woolworths-suffers-1b-sales-hit-as-online-shopping-stays-offline-20261231-p61phm.html?ref=rss&utm_medium=rss&utm_source=rss_business",
       "source": "The Sydney Morning Herald",
@@ -257,17 +268,6 @@
       ]
     },
     {
-      "title": "Anthropic pulls hidden tracking code after user backlash - AFR",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNRTAyMmxFMEJJVHVBZmcxZG9zY2VrMzhSVklYMUNmVkV2NGVkSHFSZVdVZDQ2VjhBa3NiUTBqQXFlX0JxUnZuU21BYXpZNEwxVGo5cmVSLTZYektXSnJWWWRPdFhaUFctX0tWZnl5bnVsWS1yYkpqY3hqX0lPQ1diRExtN3BCazAwMDVqYVVnbFA0eHUzeGRoUWIycTN4LXFHNDNGbl9B?oc=5",
-      "source": "AFR",
-      "date": "2026-12-30T19:07:00+00:00",
-      "display_date": "Dec 30, 2026",
-      "summary": "Anthropic pulls hidden tracking code after user backlash AFR",
-      "topics": [
-        "Data Privacy"
-      ]
-    },
-    {
       "title": "Oura Removes Pricing, Size from IPO Filing",
       "link": "https://www.wsj.com/business/oura-removes-pricing-size-from-ipo-filing-2b14c0cc?mod=pls_whats_news_us_business_f",
       "source": "Wall Street Journal",
@@ -276,17 +276,6 @@
       "summary": "The maker of biometric smart rings had previously aimed to raise as much as $2.2 billion in a listing that valued it at around $15.6 billion.",
       "topics": [
         "Data Privacy"
-      ]
-    },
-    {
-      "title": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says - Reuters",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNX05MT29RcFNrRTZMVUxnZ1FTaTdaSnJVZFU3UVdwU0xqdUNmUVF6OU5Md3Q4aTBGU2dueVJNNGpkSEpMM3VNOWNZUUk5emltUXZnNzVnSkNNZzdKdUZHY1hna2p1UHA3VTd3MVEteVFIWW1XMUxac01qWnJ2a0ZpbjhLWlFtRTdheXJNcVhHdFdJOThEZlNKOU1jeS0xb2NGNHVMYjBTZ2p3Sm9ESFRzNmxFYmJ2eUs2aDNhQ1hlMG1MNlQwcDRKTlBGdnBZRUFyRGc?oc=5",
-      "source": "Reuters",
-      "date": "2026-12-30T18:34:00+00:00",
-      "display_date": "Dec 30, 2026",
-      "summary": "EXCLUSIVE: Anthropic saw unsuccessful hacking attempts around same time as Google AI breach, person says Reuters",
-      "topics": [
-        "Cybersecurity Risk"
       ]
     },
     {
@@ -345,17 +334,6 @@
       ]
     },
     {
-      "title": "Woolworths revives Milkrun app after $1bn cyber attack - The Australian",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPVi0tTUZGaVRYbVF5NEk1Y1JqVVBEcGJkTWFPVllJQk52X0phTFhMMl9hUnE0T3FZNFJxT3Niem1WVnV1Yk9oVkI3ZFc0Y3I2YWRHYThvbFQyaUJFS3NVcEtDcGp0TjE5TXlzcHhrSTAzX3BNNHV3LWJHdnBBc2JxaDV0SzBXR0ktN19EZTN5aE9Cd2VSN2o2Y0dTNWdWYXRwVG1idU8waFJ1WVo5YzVQRjJGNmFxZjhqRmhGM3NUSmVWbVBpTjNiWjc5cUlnOGpTWldwR0dOR0JiUHJkVXUyejBkYktZM2l3R0taVGg5ZDJtWkF0NVU3Rm5kLVhPbFVka1dFRk5LZ2ljMlBjU2FOeExCaw?oc=5",
-      "source": "The Australian",
-      "date": "2026-12-30T05:39:00+00:00",
-      "display_date": "Dec 30, 2026",
-      "summary": "Woolworths revives Milkrun app after $1bn cyber attack The Australian",
-      "topics": [
-        "Cybersecurity Risk"
-      ]
-    },
-    {
       "title": "‘Heavy lesson’: Bunnings, Woolworths and Kmart hacks to push Aussie cyber bill past $9bn - The Australian",
       "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOQkRVWWpBUGV0MmRMWW1fUHE0X190WEZ6YnlBWkd6cGp3MUVob1M1WnFxTU1xWXEwNnM5aGVMeWZ1M2QtWTlTY1ZaS1lOejNKVUdZZG0ya3F6ZG1CVDduNlZtQVI5X21NYk9OX2hqOEhHanBTSFY1Qmp2cDMzU251VDJLV2FLYTRsUExkb19qem9KOEJsaUMwcDhIejJoZ0otdGxDYzFfVFVTMUlfMFFrbEYxdndPVVNscld1M2Q5Tnd2dDg1cGQ2YmFQZG5VRjVmS2VUSTVHNFlRZzBfOGZyWUdlcGM3TDh4ZE4zQURUaUJ5Vjg?oc=5",
       "source": "The Australian",
@@ -378,12 +356,12 @@
       ]
     },
     {
-      "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts - Bloomberg.com",
+      "title": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQZE5maU0ySG1yaDJUTlM5YWpINlM2Nk5JYzlxaEQwWnQ0bUY0RGcyeEJxbGZGZkNhdXQtTEROei1XUVpnaWxxYXRHdmVRU3RoaXBVQy1DT21zVjVmMElrc3NhTWVPYlBRQVlEazVzN3huQUFyOGotTDFuVXIzMnlwOVpxcWtUbGEzQmFUQW9JU183SU5iQ1lKRXdYcGI0ODlyYURjcS1RQ3FMVGw1M0ZRWWhEeHE?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-30T01:32:00+00:00",
       "display_date": "Dec 30, 2026",
-      "summary": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts Bloomberg.com",
+      "summary": "Google Says Hacker Stole Gemini AI Code, Alarming Security Experts Bloomberg",
       "topics": [
         "Cybersecurity Risk"
       ]
@@ -435,12 +413,12 @@
       ]
     },
     {
-      "title": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets - Bloomberg.com",
+      "title": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets - Bloomberg",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPaWZsNS1DSFN4Y3ZvdzJzWWQ0Rk9qZ3VEYV9Sb0lIcVpyMUZwLUpyRGpyRVZjcU04OHFEalB1TDdHejFkV0dyT0oycVBPYzdaRDloLTluTnNnQXc4TlljYWZPNGdjdjBkZk13aTdiakNkV1d1RGFHSVVpa2xzbTViT0RlQWVJQW0temwxQU03VEVJYTl1UXhtd0I4M1kwaTZFanlNY2xjOGRpUmlqd09SQlh3ZVF1SVN4Umx3?oc=5",
-      "source": "Bloomberg.com",
+      "source": "Bloomberg",
       "date": "2026-12-29T22:00:26+00:00",
       "display_date": "Dec 29, 2026",
-      "summary": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets Bloomberg.com",
+      "summary": "More Cheerleader Than Regulator: The Trump Appointee Unleashing the Prediction Markets Bloomberg",
       "topics": [
         "Regulatory Change"
       ]
@@ -643,6 +621,17 @@
       "summary": "Olympic Games make us a cyber target, businesses warn The Australian",
       "topics": [
         "Cybersecurity Risk"
+      ]
+    },
+    {
+      "title": "60-year nirvana of foreign policy - The Australian",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOYlBNdnhYNmd1UFFKUURWNDlzci1scVl6dkRCTnk1UnpLZ1ZHU21oZTl4NkVpRmJfdlNXQmVfbnllZEplcS1heTMtWHhLN1doM2dUWXg5ZmJpcTdJdnZUVW80SVFUZmo3WWV1dGNOZHhsRmYweFM3YnZGMHdQQlNtajRkOVFxQVFHRzVldjNzMmUtWXpxRDMzNVpVSEQ4ekZ4ZlU5dVZOMU1CTDMwQmQ2Q1V5R3Q5X3VMazdja3cwa3kwOHViX2t3?oc=5",
+      "source": "The Australian",
+      "date": "2026-12-28T08:31:00+00:00",
+      "display_date": "Dec 28, 2026",
+      "summary": "60-year nirvana of foreign policy The Australian",
+      "topics": [
+        "Regulatory Change"
       ]
     },
     {
